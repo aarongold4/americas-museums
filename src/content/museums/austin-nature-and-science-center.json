@@ -1,0 +1,48 @@
+{
+  "name": "Austin Nature & Science Center",
+  "short_name": "ANSC",
+  "city": "Austin",
+  "state": "TX",
+  "address": "2389 Stratford Dr, Austin, TX 78746",
+  "lat": 30.26729,
+  "lng": -97.77272,
+  "discipline": "Science",
+  "admission_from": 0,
+  "admission_text": "free",
+  "hours_summary": "Mon–Sat 9 AM – 5 PM · Sun 12 – 5 PM",
+  "hours_today": "12 – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Families with kids, hikers using Zilker trails",
+  "tagline": "A free Zilker Park nature center with rehabilitated wildlife and a fossil dig pit.",
+  "description": "Operated by Austin Parks and Recreation inside Zilker Metropolitan Park, this nature center hosts rehabilitated wildlife that can't be returned to the wild, hands-on natural history exhibits, and access to the Zilker Nature Preserve trails. Admission is free.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Exhibits and grounds are free; groups of 15+ need to register in advance."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "The Beverly S. Sheffield Education Center building is undergoing renovations."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Birds of Prey exhibit",
+      "item": "Rehabilitated raptors on permanent display"
+    },
+    {
+      "location": "Dino Pit",
+      "item": "Hands-on fossil dig for kids"
+    },
+    {
+      "location": "Trade Counter",
+      "item": "Trade in nature items and have your finds identified"
+    }
+  ],
+  "distance_landmark": "Inside Zilker Park, near Barton Springs and the Umlauf Sculpture Garden",
+  "affiliate": {
+    "network": "none"
+  }
+}

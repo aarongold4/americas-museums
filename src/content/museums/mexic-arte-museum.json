@@ -1,0 +1,43 @@
+{
+  "name": "Mexic-Arte Museum",
+  "city": "Austin",
+  "state": "TX",
+  "address": "419 Congress Ave, Austin, TX 78701",
+  "lat": 30.26627,
+  "lng": -97.74287,
+  "discipline": "Art",
+  "admission_from": 8,
+  "admission_text": "general admission (free Sundays)",
+  "hours_summary": "Mon–Thu 10 AM – 6 PM · Fri–Sat 10 AM – 5 PM · Sun 12 – 5 PM",
+  "hours_today": "12 – 5 PM",
+  "visit_time": "45 min – 1 hour",
+  "best_for": "Fans of Mexican, Latino, and Latin American art; Día de los Muertos visitors",
+  "tagline": "Downtown's official Mexican and Mexican-American fine art museum.",
+  "description": "Texas's official Mexican and Mexican American fine art museum, presenting rotating exhibitions of Mexican, Latino, and Latin American art alongside its permanent collection. The annual Viva la Vida Día de los Muertos festival is one of Austin's largest.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free every Sunday."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Permanent collection",
+      "item": "Works by Luis Jiménez, Manuel Carrillo, and Huichol yarn paintings"
+    },
+    {
+      "location": "Changarrito project",
+      "item": "Rotating artist-in-residence program highlighting emerging Latino/a artists"
+    }
+  ],
+  "distance_landmark": "On Congress Ave in downtown, 4 blocks south of the Capitol",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mexic-Arte_Museum_%2854986346552%29.jpg/1280px-Mexic-Arte_Museum_%2854986346552%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Mexic-Arte_Museum_%2854986346552%29.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Mexic-Arte Museum"
+}

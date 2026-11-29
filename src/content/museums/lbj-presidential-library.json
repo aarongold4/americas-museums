@@ -1,0 +1,43 @@
+{
+  "name": "LBJ Presidential Library",
+  "short_name": "LBJ Library",
+  "city": "Austin",
+  "state": "TX",
+  "address": "2313 Red River St, Austin, TX 78705",
+  "lat": 30.28565,
+  "lng": -97.72917,
+  "discipline": "History",
+  "admission_from": 16,
+  "admission_text": "general admission (half off Tuesdays)",
+  "hours_summary": "Daily 9 AM – 5 PM · closed Thanksgiving, Christmas, New Year's",
+  "hours_today": "9 AM – 5 PM",
+  "visit_time": "1.5–2.5 hours",
+  "best_for": "Presidential-history fans, political junkies",
+  "tagline": "LBJ's presidency in archives, a Great Society gallery, and a 7/8-scale Oval Office.",
+  "description": "Operated by the National Archives, it documents Lyndon B. Johnson's presidency through permanent and rotating exhibits, archival records, and oral histories. Its most-visited feature is a 7/8-scale replica of Johnson's Oval Office.",
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Tuesdays are half-price admission; free on many federal holidays and on LBJ's birthday (Aug 27)."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Anyone with 'Lyndon' or 'Claudia' in their name gets in free."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "10th floor",
+      "item": "7/8-scale replica of the Johnson-era Oval Office, with LBJ's actual desk"
+    }
+  ],
+  "distance_landmark": "On the east side of the UT campus, near the LBJ School of Public Affairs",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/LBJ_Presidential_LIbrary_-_UT_Austin_%2854984753236%29.jpg?width=1000",
+  "gallery_images": [],
+  "photo_credit": "via Wikimedia Commons / Lyndon Baines Johnson Library and Museum"
+}

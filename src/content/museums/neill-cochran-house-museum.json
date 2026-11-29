@@ -1,0 +1,46 @@
+{
+  "name": "Neill-Cochran House Museum",
+  "short_name": "NCHM",
+  "city": "Austin",
+  "state": "TX",
+  "address": "2310 San Gabriel St, Austin, TX 78705",
+  "lat": 30.28681,
+  "lng": -97.74612,
+  "discipline": "History",
+  "admission_from": 10,
+  "admission_text": "general admission (self-guided audio tour included)",
+  "hours_summary": "Wed–Sun 11 AM – 4 PM · closed Mon–Tue",
+  "hours_today": "11 AM – 4 PM",
+  "visit_time": "45 min – 1.5 hours",
+  "best_for": "History buffs, architecture fans, visitors interested in Austin's enslaved past",
+  "tagline": "An 1856 Greek Revival landmark with Austin's only intact slave quarters.",
+  "description": "An 1856 Greek Revival landmark that interprets Austin and Texas history from 1839 to 1930. Its grounds include Austin's only intact slave quarters, now interpreted through the 'Urban Enslavement in Austin' tour program.",
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "The Urban Enslavement in Austin guided tour of the slave quarters is offered one Saturday a month; book ahead."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "The second floor has no elevator access; interpretive materials are available on request."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Grounds",
+      "item": "Austin's only intact antebellum slave quarters"
+    },
+    {
+      "location": "First floor",
+      "item": "Period-furnished rooms interpreting Austin life from 1839 to 1930"
+    }
+  ],
+  "distance_landmark": "In West Campus, a short walk west of the UT Austin campus",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Neill_cochran_house_2007.jpg/1280px-Neill_cochran_house_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "photo_credit": "via Wikimedia Commons / Neill–Cochran House"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Blanton Museum of Art",
+  "short_name": "The Blanton",
+  "city": "Austin",
+  "state": "TX",
+  "address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712",
+  "lat": 30.28041,
+  "lng": -97.73781,
+  "discipline": "Art",
+  "founded": 1963,
+  "admission_from": 15,
+  "admission_text": "general admission (free Tuesdays, free with UT ID)",
+  "hours_summary": "Tue–Fri 10 AM – 5 PM · Sat 10 AM – 8 PM · Sun 10 AM – 5 PM · closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1.5–2 hours",
+  "best_for": "Art lovers, UT students",
+  "tagline": "UT Austin's flagship art museum, anchored by a standalone Ellsworth Kelly building.",
+  "description": "The primary art museum of the University of Texas at Austin, founded in 1963, holding one of the largest university art collections in the U.S. Its grounds include 'Austin,' the only freestanding building Ellsworth Kelly ever designed, which opened to the public in 2018.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free every Tuesday, courtesy of the Moody Family Free Day Endowment."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "UT Austin students, faculty, and staff get in free with ID."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Grounds",
+      "item": "'Austin' by Ellsworth Kelly — the artist's only designed building"
+    },
+    {
+      "location": "Rapoport Atrium",
+      "item": "'Stacked Waters' by Teresita Fernández, site-specific cast-acrylic installation"
+    },
+    {
+      "location": "European galleries",
+      "item": "Suida-Manning Collection of European Baroque paintings"
+    }
+  ],
+  "distance_landmark": "On the UT campus, across MLK Blvd from the State Capitol grounds",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg/1280px-Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_grounds_2025.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Exterior_grounds_and_plaza_designed_by_Sn%C3%B8hetta--Blanton_Museum_of_Art--Austin.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Blanton Museum of Art"
+}

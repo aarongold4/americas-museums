@@ -1,0 +1,46 @@
+{
+  "name": "Harry Ransom Center",
+  "short_name": "Ransom Center",
+  "city": "Austin",
+  "state": "TX",
+  "address": "300 W 21st St, Austin, TX 78712",
+  "lat": 30.28434,
+  "lng": -97.74093,
+  "discipline": "Specialized",
+  "admission_from": 0,
+  "admission_text": "free",
+  "hours_summary": "Galleries Tue–Fri 10 AM – 5 PM · Sat–Sun 12 – 5 PM · closed Mon",
+  "hours_today": "12 – 5 PM",
+  "visit_time": "1–1.5 hours",
+  "best_for": "Bibliophiles, writers, history buffs",
+  "tagline": "A humanities archive hiding a Gutenberg Bible and the world's first photograph.",
+  "description": "A humanities research library and museum at UT Austin known for literary manuscripts, rare books, photographs, and film archives. Rotating gallery exhibitions draw from collections spanning authors, photographers, and theater designers from around the world.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission to the galleries is free; no ticket required."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "First-floor permanent display",
+      "item": "Gutenberg Bible — one of only five complete copies in the U.S."
+    },
+    {
+      "location": "First-floor permanent display",
+      "item": "Niépce heliograph — the earliest surviving camera-made photograph"
+    }
+  ],
+  "distance_landmark": "On the UT campus, a few blocks west of the Blanton",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Harry_ransom_center_2012.jpg/1280px-Harry_ransom_center_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Harry_ransom_center_2012.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/First_photo.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/George_Aiken%27s_original_manuscript_for_his_stage_adaptation_of_Uncle_Tom%27s_Cabin.png?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Harry Ransom Center"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "George Washington Carver Museum, Cultural and Genealogy Center",
+  "short_name": "Carver Museum",
+  "city": "Austin",
+  "state": "TX",
+  "address": "1165 Angelina St, Austin, TX 78702",
+  "lat": 30.27329,
+  "lng": -97.729,
+  "discipline": "Specialized",
+  "founded": 1980,
+  "admission_from": 0,
+  "admission_text": "free",
+  "hours_summary": "Mon–Fri 10 AM – 9 PM · Sat 10 AM – 4 PM · Sun rentals only",
+  "hours_today": "closed Sunday (rentals only)",
+  "visit_time": "1 hour",
+  "best_for": "Visitors interested in Black history and Austin's African-American community",
+  "tagline": "The first African-American neighborhood museum in Texas, in East Austin.",
+  "description": "Opened in 1980, it was the first African-American neighborhood museum in Texas. Housed in Austin's original 1926 library building (relocated and later converted), it holds four galleries covering African-American history, art, and genealogy.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is always free."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Core galleries",
+      "item": "Permanent exhibits on African-American history in Austin"
+    },
+    {
+      "location": "Children's Gallery",
+      "item": "Interactive displays on African-American scientists and inventors"
+    }
+  ],
+  "distance_landmark": "In East Austin's historic Black cultural district, about 1 mile east of downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Washington_Carver_Museum_Austin_TX.jpg/1280px-George_Washington_Carver_Museum_Austin_TX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "photo_credit": "via Wikimedia Commons / George Washington Carver Museum and Cultural Center"
+}

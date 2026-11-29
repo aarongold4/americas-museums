@@ -1,0 +1,41 @@
+{
+  "name": "Umlauf Sculpture Garden and Museum",
+  "short_name": "Umlauf",
+  "city": "Austin",
+  "state": "TX",
+  "address": "605 Azie Morton Rd, Austin, TX 78704",
+  "lat": 30.26269,
+  "lng": -97.77072,
+  "discipline": "Art",
+  "admission_from": 8,
+  "admission_text": "general admission",
+  "hours_summary": "Tue–Fri 10 AM – 4 PM · Sat–Sun 11 AM – 4 PM · closed Mon",
+  "hours_today": "11 AM – 4 PM",
+  "visit_time": "1–1.5 hours",
+  "best_for": "Sculpture lovers, visitors pairing it with Zilker Park or Barton Springs",
+  "tagline": "A six-acre garden of Charles Umlauf's bronze sculptures beside Zilker Park.",
+  "description": "A six-acre outdoor sculpture garden and gallery dedicated to the work of Charles Umlauf, a longtime UT Austin sculpture professor. The Umlaufs donated their home, studio, and 168 sculptures to the City of Austin in 1985, forming the basis of the collection.",
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Outdoor bronze sculptures are washed and waxed so visitors (and blind/low-vision guests) may touch them; stone works may not be touched."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Outdoor garden",
+      "item": "Bronze and stone sculptures by Charles Umlauf across a six-acre hillside"
+    },
+    {
+      "location": "Indoor gallery",
+      "item": "Rotating exhibitions of 20th- and 21st-century art"
+    }
+  ],
+  "distance_landmark": "Across from Barton Springs Pool at the edge of Zilker Metropolitan Park",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Umlauf_garden1_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_credit": "via Wikimedia Commons / Umlauf Sculpture Garden and Museum"
+}

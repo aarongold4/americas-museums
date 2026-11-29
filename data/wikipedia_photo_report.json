@@ -1055,5 +1055,111 @@
     "article": "The Broad",
     "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nighttime_view_of_the_Broad_in_LA%2C_corner_dllu.jpg/1280px-Nighttime_view_of_the_Broad_in_LA%2C_corner_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "gallery": []
+  },
+  "blanton-museum-of-art": {
+    "status": "ok",
+    "name": "Blanton Museum of Art",
+    "article": "Blanton Museum of Art",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg/1280px-Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_grounds_2025.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Exterior_grounds_and_plaza_designed_by_Sn%C3%B8hetta--Blanton_Museum_of_Art--Austin.jpg?width=800"
+    ]
+  },
+  "harry-ransom-center": {
+    "status": "ok",
+    "name": "Harry Ransom Center",
+    "article": "Harry Ransom Center",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Harry_ransom_center_2012.jpg/1280px-Harry_ransom_center_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Harry_ransom_center_2012.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/First_photo.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/George_Aiken%27s_original_manuscript_for_his_stage_adaptation_of_Uncle_Tom%27s_Cabin.png?width=800"
+    ]
+  },
+  "bullock-texas-state-history-museum": {
+    "status": "ok",
+    "name": "Bullock Texas State History Museum",
+    "article": "Bullock Texas State History Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg/1280px-The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Relief_map_of_Texas.png?width=800"
+    ]
+  },
+  "thinkery": {
+    "status": "ok",
+    "name": "Thinkery",
+    "article": "Thinkery",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/The_thinkery_austin_2014.jpg/1280px-The_thinkery_austin_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/The_thinkery_austin_2014.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Flag_of_the_United_States_%2823px%29.png?width=800"
+    ]
+  },
+  "the-contemporary-austin": {
+    "status": "ok",
+    "name": "The Contemporary Austin",
+    "article": "The Contemporary Austin",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/4/40/Formal_OnTrans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_Jones_Center_%2854987519235%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_LagunaGloria.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Formal_OnTrans.jpg?width=800"
+    ]
+  },
+  "lbj-presidential-library": {
+    "status": "ok",
+    "name": "LBJ Presidential Library",
+    "article": "Lyndon Baines Johnson Library and Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Official_logo_of_the_LBJ_Presidential_Library.svg/1280px-Official_logo_of_the_LBJ_Presidential_Library.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/LBJ_Presidential_LIbrary_-_UT_Austin_%2854984753236%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/37_Lyndon_Johnson_3x4_%28cropped%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/University_of_Texas_Main_Building_Tower_3.jpg?width=800"
+    ]
+  },
+  "mexic-arte-museum": {
+    "status": "error",
+    "error": "maximum recursion depth exceeded"
+  },
+  "umlauf-sculpture-garden-and-museum": {
+    "status": "ok_fallback",
+    "name": "Umlauf Sculpture Garden and Museum",
+    "article": "Umlauf Sculpture Garden and Museum",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Umlauf_garden1_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": []
+  },
+  "texas-science-and-natural-history-museum": {
+    "status": "ok_fallback",
+    "name": "Texas Science and Natural History Museum",
+    "article": "Texas Science and Natural History Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg/1280px-Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": []
+  },
+  "george-washington-carver-museum-austin": {
+    "status": "ok_fallback",
+    "name": "George Washington Carver Museum, Cultural and Genealogy Center",
+    "article": "George Washington Carver Museum and Cultural Center",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Washington_Carver_Museum_Austin_TX.jpg/1280px-George_Washington_Carver_Museum_Austin_TX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": []
+  },
+  "austin-nature-and-science-center": {
+    "status": "needs_manual",
+    "name": "Austin Nature & Science Center",
+    "note": "Fallback matched the wrong museum (Texas Science and Natural History Museum); rejected."
+  },
+  "neill-cochran-house-museum": {
+    "status": "ok_fallback",
+    "name": "Neill-Cochran House Museum",
+    "article": "Neill–Cochran House",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Neill_cochran_house_2007.jpg/1280px-Neill_cochran_house_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": []
+  },
+  "texas-capitol-visitors-center": {
+    "status": "needs_manual",
+    "name": "Texas Capitol Visitors Center",
+    "note": "No Wikipedia article or Commons category found; needs manual swap"
   }
 }

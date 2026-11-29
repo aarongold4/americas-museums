@@ -1,0 +1,54 @@
+{
+  "name": "Bullock Texas State History Museum",
+  "short_name": "The Bullock",
+  "city": "Austin",
+  "state": "TX",
+  "address": "1800 N Congress Ave, Austin, TX 78701",
+  "lat": 30.28015,
+  "lng": -97.73831,
+  "discipline": "History",
+  "founded": 2001,
+  "admission_from": 22,
+  "admission_text": "general admission (museum only; theaters priced separately)",
+  "hours_summary": "Daily 10 AM – 5 PM · closed Thanksgiving, Christmas, New Year's, Easter",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Families, Texas history fans",
+  "tagline": "Three floors of Texas history with La Belle's hull and a six-story IMAX.",
+  "description": "Opened in 2001, this is Texas's official state history museum: three floors of permanent and traveling exhibitions covering the state from prehistory to the present, plus an IMAX theater and the special-effects Texas Spirit Theater.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Free First Sundays offer complimentary museum admission on the first Sunday of each month."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "IMAX and Spirit Theater tickets are sold separately from museum admission."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Texas History Galleries (1st floor)",
+      "item": "Hull of La Belle, the 340-year-old French colonial shipwreck from La Salle's expedition"
+    },
+    {
+      "location": "Texas Spirit Theater",
+      "item": "'Star of Destiny' and 'Shipwrecked' immersive special-effects films"
+    },
+    {
+      "location": "IMAX Theatre",
+      "item": "Six-story screen — one of the largest in Texas"
+    }
+  ],
+  "distance_landmark": "Across Congress Ave from the UT campus, just north of the Capitol",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg/1280px-The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Bullock Texas State History Museum"
+}

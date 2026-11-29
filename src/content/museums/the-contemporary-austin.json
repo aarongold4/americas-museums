@@ -1,0 +1,48 @@
+{
+  "name": "The Contemporary Austin",
+  "city": "Austin",
+  "state": "TX",
+  "address": "700 Congress Ave, Austin, TX 78701",
+  "lat": 30.26905,
+  "lng": -97.74278,
+  "discipline": "Art",
+  "admission_from": 10,
+  "admission_text": "general admission (free Thursdays, under 18 free)",
+  "hours_summary": "Jones Center: Wed 12–9 · Thu–Sun 12–6 · Laguna Gloria: Wed 9–3 · Thu 9–9 · Fri–Sun 9–3",
+  "hours_today": "Jones Center 12 – 6 PM · Laguna Gloria 9 AM – 3 PM",
+  "visit_time": "1–2 hours per location",
+  "best_for": "Contemporary-art fans wanting both a downtown gallery and a lakeside sculpture park",
+  "tagline": "One contemporary-art museum across a downtown gallery and a 14-acre lakeside sculpture park.",
+  "description": "Operates two sites: the downtown Jones Center on Congress Avenue and the 14-acre Laguna Gloria sculpture park on Lake Austin. A single admission covers both locations within seven days.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Both locations are free every Thursday, and everyone under 18 is always free."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Leashed pets are welcome on the Laguna Gloria grounds."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Jones Center",
+      "item": "Moody Rooftop with downtown views"
+    },
+    {
+      "location": "Laguna Gloria",
+      "item": "14-acre outdoor sculpture park along Lake Austin"
+    }
+  ],
+  "distance_landmark": "Jones Center is on Congress Ave downtown; Laguna Gloria is 10 minutes northwest on Lake Austin",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_Jones_Center_%2854987519235%29.jpg?width=1000",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_LagunaGloria.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / The Contemporary Austin"
+}

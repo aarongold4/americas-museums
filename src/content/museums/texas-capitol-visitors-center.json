@@ -35,5 +35,10 @@
   "distance_landmark": "On the southeast corner of the Texas State Capitol grounds, downtown",
   "affiliate": {
     "network": "none"
-  }
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/General_land_office_building_2006.jpg/1280px-General_land_office_building_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/General_land_office_building_2006.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / General Land Office Building (Austin, Texas)"
 }

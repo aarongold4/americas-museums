@@ -1,0 +1,40 @@
+{
+  "name": "Thinkery",
+  "city": "Austin",
+  "state": "TX",
+  "address": "1830 Simond Ave, Austin, TX 78723",
+  "lat": 30.30258,
+  "lng": -97.70531,
+  "discipline": "Children",
+  "founded": 1983,
+  "admission_from": 20,
+  "admission_text": "general admission",
+  "hours_summary": "Tue–Sun 10 AM – 5 PM · closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Families with kids under 10",
+  "tagline": "Austin's hands-on STEAM playground for kids, in Mueller.",
+  "description": "The city's children's museum, focused on hands-on STEAM learning. Formerly the Austin Children's Museum (founded 1983), it has operated from the Meredith Learning Lab in the Mueller neighborhood since 2013.",
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Baby Bloomers (Fri–Sat 8–10 AM) is a dedicated early session for the youngest visitors at a reduced $9 price."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Meredith Learning Lab",
+      "item": "Hands-on STEAM exhibits for ages 1 and up"
+    }
+  ],
+  "distance_landmark": "In the Mueller development, about 10 minutes northeast of downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/The_thinkery_austin_2014.jpg/1280px-The_thinkery_austin_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/The_thinkery_austin_2014.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Thinkery"
+}

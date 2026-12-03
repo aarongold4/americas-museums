@@ -1,0 +1,44 @@
+{
+  "name": "Texas Capitol Visitors Center",
+  "short_name": "Capitol Visitors Center",
+  "city": "Austin",
+  "state": "TX",
+  "address": "112 E 11th St, Austin, TX 78701",
+  "lat": 30.27332,
+  "lng": -97.73978,
+  "discipline": "History",
+  "admission_from": 0,
+  "admission_text": "free",
+  "hours_summary": "Mon–Sat 9 AM – 5 PM · Sun 12 – 5 PM · closed Easter, Thanksgiving, Christmas Eve/Day, New Year's",
+  "hours_today": "12 – 5 PM",
+  "visit_time": "30–60 min",
+  "best_for": "Visitors pairing a Capitol tour with Texas history",
+  "tagline": "Free exhibits inside Texas's oldest state office building on the Capitol grounds.",
+  "description": "Occupies the restored 1857 General Land Office building, the oldest state office building in Texas, on the southeast corner of the Capitol grounds. Houses free exhibits on Texas history and the Capitol complex, plus a gift shop.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is always free — a natural companion to a free Capitol tour next door."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Historic building",
+      "item": "The 1857 General Land Office — Texas's oldest state office building"
+    },
+    {
+      "location": "Ground-floor exhibits",
+      "item": "Historic Land Office photographs and Capitol-complex history displays"
+    }
+  ],
+  "distance_landmark": "On the southeast corner of the Texas State Capitol grounds, downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/General_land_office_building_2006.jpg/1280px-General_land_office_building_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/General_land_office_building_2006.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / General Land Office Building (Austin, Texas)"
+}

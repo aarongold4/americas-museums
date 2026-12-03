@@ -1,0 +1,36 @@
+{
+  "name": "Texas Science and Natural History Museum",
+  "short_name": "TSNH Museum",
+  "city": "Austin",
+  "state": "TX",
+  "address": "2400 Trinity St, Austin, TX 78712",
+  "lat": 30.28629,
+  "lng": -97.73552,
+  "discipline": "Natural History",
+  "admission_from": 10,
+  "admission_text": "general admission (free Fourth Sundays)",
+  "hours_summary": "Tue–Sat 10 AM – 5 PM · Sun 1 – 5 PM · closed Mon",
+  "hours_today": "1 – 5 PM",
+  "visit_time": "1–1.5 hours",
+  "best_for": "Families, dinosaur fans, UT campus visitors",
+  "tagline": "UT Austin's natural history museum, reborn after a multi-year renovation.",
+  "description": "Formerly the Texas Memorial Museum, this University of Texas natural history museum was rebranded and reopened in September 2023 after a multi-year closure for renovations. It focuses on Texas paleontology, geology, and biodiversity.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Free admission for everyone on the Fourth Sunday of each month, sponsored by H-E-B."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Card payment only; UT Austin students, staff, and faculty get in free with ID."
+    }
+  ],
+  "distance_landmark": "On the UT campus, a short walk from the LBJ Library and the Blanton",
+  "affiliate": {
+    "network": "none"
+  },
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg/1280px-Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "photo_credit": "via Wikimedia Commons / Texas Science and Natural History Museum"
+}

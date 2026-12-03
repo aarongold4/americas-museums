@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Austin Pending Approval — Americas Museums</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0; padding: 0; background: #f5f5f0; color: #222;
+  }
+  header {
+    position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #ddd;
+    padding: 16px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  }
+  header h1 { margin: 0; font-size: 20px; font-weight: 600; }
+  header .stats { font-size: 13px; color: #666; }
+  header .ok { color: #0a7; font-weight: 600; }
+  header .missing { color: #c33; font-weight: 600; }
+  header button {
+    margin-left: auto; padding: 8px 14px; font-size: 14px; background: #003B95;
+    color: #fff; border: none; border-radius: 4px; cursor: pointer;
+  }
+  h2.section {
+    padding: 20px 24px 8px; margin: 0; font-size: 16px; font-weight: 700;
+    letter-spacing: 0.02em; text-transform: uppercase; color: #555;
+  }
+  .intro { padding: 4px 24px 16px; color: #555; font-size: 14px; max-width: 900px; }
+  main {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 16px; padding: 0 24px 24px;
+  }
+  .card {
+    background: #fff; border: 1px solid #ddd; border-radius: 6px;
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .card--missing { border-color: #c33; background: #fff5f5; }
+  .card--flagged-src { border-color: #d97706; background: #fffaf0; }
+  .hero { aspect-ratio: 16/10; background: #eee; overflow: hidden; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .no-photo {
+    width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+    color: #c33; font-size: 13px; font-weight: 600; background: #fff5f5; text-align: center; padding: 20px;
+  }
+  .meta { padding: 12px 14px; }
+  .meta h2 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+  .loc { font-size: 12px; color: #666; margin-bottom: 6px; }
+  .src { font-size: 12px; margin-bottom: 4px; color: #555; }
+  .slug { font-size: 11px; color: #888; margin-bottom: 8px; }
+  .slug code { background: #eee; padding: 1px 4px; border-radius: 2px; }
+  .note { font-size: 12px; background: #fff3cd; padding: 8px; border-radius: 3px; margin-bottom: 8px; color: #665; }
+  .warn { color: #c33; }
+  .gallery {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 8px;
+  }
+  .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 2px; }
+  .flag { margin-top: 6px; font-size: 13px; }
+  .flag label { cursor: pointer; user-select: none; }
+  .flagged { outline: 3px solid #c33; }
+  #flagged-list {
+    position: fixed; bottom: 20px; right: 20px; z-index: 20; background: #fff;
+    border: 2px solid #c33; border-radius: 6px; padding: 12px 16px; max-width: 320px;
+    font-size: 13px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+  #flagged-list h3 { margin: 0 0 8px; font-size: 14px; }
+  #flagged-list textarea {
+    width: 100%; min-height: 100px; font-family: monospace; font-size: 12px;
+    border: 1px solid #ddd; border-radius: 3px; padding: 6px;
+  }
+  #flagged-list button {
+    margin-top: 6px; padding: 4px 10px; font-size: 12px; background: #003B95;
+    color: #fff; border: none; border-radius: 3px; cursor: pointer;
+  }
+  #flagged-list small { color: #888; display: block; margin-top: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Austin pending approval — Americas Museums</h1>
+  <div class="stats">
+    <span class="ok">11/13 Austin museums with hero</span>
+     · <span class="missing">2 missing</span>
+    · <span style="color:#d97706;font-weight:600">4 existing heroes flagged for swap</span>
+  </div>
+  <button onclick="document.getElementById('flagged-list').scrollIntoView({behavior:'smooth'})">Jump to flagged list</button>
+</header>
+
+<h2 class="section">New Austin museums (13)</h2>
+<p class="intro">Each is a fresh JSON entry on the <code>pending/2026-11-29-austin</code> branch. Reply <strong>approve all</strong>, <strong>approve except &lt;slug1&gt;, &lt;slug2&gt;</strong>, or <strong>discard</strong>. Red cards have no hero (swatch fallback). Yellow cards are existing museums where I'm flagging the current hero as wrong — a swap also needs your OK.</p>
+<main>
+
+<div class="card  " id="lbj-presidential-library">
+  <div class="hero"><img src="https://en.wikipedia.org/wiki/Special:FilePath/LBJ_Presidential_LIbrary_-_UT_Austin_%2854984753236%29.jpg?width=1000" alt="LBJ Presidential Library" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>LBJ Presidential Library</h2>
+    <div class="loc">Austin, TX · History</div>
+    <div class="src">via Wikimedia Commons / Lyndon Baines Johnson Library and Museum</div>
+    <div class="slug">slug: <code>lbj-presidential-library</code></div>
+    
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="lbj-presidential-library" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="blanton-museum-of-art">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg/1280px-Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Blanton Museum of Art" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Blanton Museum of Art</h2>
+    <div class="loc">Austin, TX · Art</div>
+    <div class="src">via Wikipedia / Blanton Museum of Art</div>
+    <div class="slug">slug: <code>blanton-museum-of-art</code></div>
+    
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_grounds_2025.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_grounds_2025.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg?width=800" alt="alt 2" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Exterior_grounds_and_plaza_designed_by_Sn%C3%B8hetta--Blanton_Museum_of_Art--Austin.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Exterior_grounds_and_plaza_designed_by_Sn%C3%B8hetta--Blanton_Museum_of_Art--Austin.jpg?width=800" alt="alt 3" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="blanton-museum-of-art" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="bullock-texas-state-history-museum">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg/1280px-The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Bullock Texas State History Museum" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Bullock Texas State History Museum</h2>
+    <div class="loc">Austin, TX · History</div>
+    <div class="src">via Wikipedia / Bullock Texas State History Museum</div>
+    <div class="slug">slug: <code>bullock-texas-state-history-museum</code></div>
+    
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/The_Bullock_Texas_State_History_Museum_%2854985038510%29.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="bullock-texas-state-history-museum" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="harry-ransom-center">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Harry_ransom_center_2012.jpg/1280px-Harry_ransom_center_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Harry Ransom Center" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Harry Ransom Center</h2>
+    <div class="loc">Austin, TX · Specialized</div>
+    <div class="src">via Wikipedia / Harry Ransom Center</div>
+    <div class="slug">slug: <code>harry-ransom-center</code></div>
+    
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Harry_ransom_center_2012.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Harry_ransom_center_2012.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/First_photo.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/First_photo.jpg?width=800" alt="alt 2" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/George_Aiken%27s_original_manuscript_for_his_stage_adaptation_of_Uncle_Tom%27s_Cabin.png?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/George_Aiken%27s_original_manuscript_for_his_stage_adaptation_of_Uncle_Tom%27s_Cabin.png?width=800" alt="alt 3" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="harry-ransom-center" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="thinkery">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/The_thinkery_austin_2014.jpg/1280px-The_thinkery_austin_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Thinkery" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Thinkery</h2>
+    <div class="loc">Austin, TX · Children</div>
+    <div class="src">via Wikipedia / Thinkery</div>
+    <div class="slug">slug: <code>thinkery</code></div>
+    
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/The_thinkery_austin_2014.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/The_thinkery_austin_2014.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="thinkery" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="the-contemporary-austin">
+  <div class="hero"><img src="https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_Jones_Center_%2854987519235%29.jpg?width=1000" alt="The Contemporary Austin" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>The Contemporary Austin</h2>
+    <div class="loc">Austin, TX · Art</div>
+    <div class="src">via Wikipedia / The Contemporary Austin</div>
+    <div class="slug">slug: <code>the-contemporary-austin</code></div>
+    
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_LagunaGloria.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/The_Contemporary_Austin_-_LagunaGloria.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="the-contemporary-austin" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="umlauf-sculpture-garden-and-museum">
+  <div class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Umlauf_garden1_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" alt="Umlauf Sculpture Garden and Museum" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Umlauf Sculpture Garden and Museum</h2>
+    <div class="loc">Austin, TX · Art</div>
+    <div class="src">via Wikimedia Commons / Umlauf Sculpture Garden and Museum</div>
+    <div class="slug">slug: <code>umlauf-sculpture-garden-and-museum</code></div>
+    
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="umlauf-sculpture-garden-and-museum" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="mexic-arte-museum">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mexic-Arte_Museum_%2854986346552%29.jpg/1280px-Mexic-Arte_Museum_%2854986346552%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Mexic-Arte Museum" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Mexic-Arte Museum</h2>
+    <div class="loc">Austin, TX · Art</div>
+    <div class="src">via Wikipedia / Mexic-Arte Museum</div>
+    <div class="slug">slug: <code>mexic-arte-museum</code></div>
+    
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Mexic-Arte_Museum_%2854986346552%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Mexic-Arte_Museum_%2854986346552%29.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="mexic-arte-museum" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="texas-science-and-natural-history-museum">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg/1280px-Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Texas Science and Natural History Museum" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Texas Science and Natural History Museum</h2>
+    <div class="loc">Austin, TX · Natural History</div>
+    <div class="src">via Wikimedia Commons / Texas Science and Natural History Museum</div>
+    <div class="slug">slug: <code>texas-science-and-natural-history-museum</code></div>
+    
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="texas-science-and-natural-history-museum" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="george-washington-carver-museum-austin">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Washington_Carver_Museum_Austin_TX.jpg/1280px-George_Washington_Carver_Museum_Austin_TX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="George Washington Carver Museum, Cultural and Genealogy Center" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>George Washington Carver Museum, Cultural and Genealogy Center</h2>
+    <div class="loc">Austin, TX · Specialized</div>
+    <div class="src">via Wikimedia Commons / George Washington Carver Museum and Cultural Center</div>
+    <div class="slug">slug: <code>george-washington-carver-museum-austin</code></div>
+    
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="george-washington-carver-museum-austin" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="neill-cochran-house-museum">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Neill_cochran_house_2007.jpg/1280px-Neill_cochran_house_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Neill-Cochran House Museum" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Neill-Cochran House Museum</h2>
+    <div class="loc">Austin, TX · History</div>
+    <div class="src">via Wikimedia Commons / Neill–Cochran House</div>
+    <div class="slug">slug: <code>neill-cochran-house-museum</code></div>
+    
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="neill-cochran-house-museum" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card card--missing " id="austin-nature-and-science-center">
+  <div class="hero"><div class="no-photo">No photo — swatch fallback will render on site</div></div>
+  <div class="meta">
+    <h2>Austin Nature & Science Center</h2>
+    <div class="loc">Austin, TX · Science</div>
+    <div class="src"><span class="warn">no credit</span></div>
+    <div class="slug">slug: <code>austin-nature-and-science-center</code></div>
+    <div class="note">No Wikipedia photo was found. Site will render a discipline-color swatch until you supply one.</div>
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="austin-nature-and-science-center" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card card--missing " id="texas-capitol-visitors-center">
+  <div class="hero"><div class="no-photo">No photo — swatch fallback will render on site</div></div>
+  <div class="meta">
+    <h2>Texas Capitol Visitors Center</h2>
+    <div class="loc">Austin, TX · History</div>
+    <div class="src"><span class="warn">no credit</span></div>
+    <div class="slug">slug: <code>texas-capitol-visitors-center</code></div>
+    <div class="note">No Wikipedia photo was found. Site will render a discipline-color swatch until you supply one.</div>
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="texas-capitol-visitors-center" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+</main>
+
+<h2 class="section">Existing museums — proposed hero swaps (4)</h2>
+<p class="intro">Found by this run's whole-site audit. Each current hero has the wrong subject (city skyline, generic city scene, or a portrait of the museum's namesake). I did NOT replace them; flag which ones you want me to source a proper building photo for and I'll stage replacements next week.</p>
+<main>
+
+<div class="card  " id="asian-art-museum-of-san-francisco">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Zeppelin-ride-020100925-195_%285029394846%29.jpg/1280px-Zeppelin-ride-020100925-195_%285029394846%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Asian Art Museum of San Francisco" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Asian Art Museum of San Francisco</h2>
+    <div class="loc">San Francisco, CA · Art</div>
+    <div class="src">via Wikipedia / San Francisco</div>
+    <div class="slug">slug: <code>asian-art-museum-of-san-francisco</code></div>
+    <div class="note">Hero file is 'Zeppelin-ride-020100925'. The photo_credit article is a bare 'San Francisco' — the fetcher matched the city article, not the museum.</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/2019_San_Francisco_Carnaval_Grand_Parade_431_%2849490263633%29_%28cropped%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/2019_San_Francisco_Carnaval_Grand_Parade_431_%2849490263633%29_%28cropped%29.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/A_view_of_Yerba_Buena_%28San_Francisco%29._On_July_9%2C_1846%2C_Capt._Montgomery_of_the_Sloop_of_War_Portsmouth%2C_raised_the_American_Flag_in_the_plaza_and_seized_the_region_of_the_United_States_LCCN2004666425.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/A_view_of_Yerba_Buena_%28San_Francisco%29._On_July_9%2C_1846%2C_Capt._Montgomery_of_the_Sloop_of_War_Portsmouth%2C_raised_the_American_Flag_in_the_plaza_and_seized_the_region_of_the_United_States_LCCN2004666425.jpg?width=800" alt="alt 2" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Aerial_view_of_San_Francisco%2C_30_Jun_2018_%28cropped%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Aerial_view_of_San_Francisco%2C_30_Jun_2018_%28cropped%29.jpg?width=800" alt="alt 3" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="asian-art-museum-of-san-francisco" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="atlanta-contemporary">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A2ATL20250614-0721_%28cropped%29.jpg/1280px-A2ATL20250614-0721_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Atlanta Contemporary" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Atlanta Contemporary</h2>
+    <div class="loc">Atlanta, GA · Art</div>
+    <div class="src">via Wikipedia / Atlanta</div>
+    <div class="slug">slug: <code>atlanta-contemporary</code></div>
+    <div class="note">Hero file is 'A2ATL20250614-0721'. The photo_credit article is a bare 'Atlanta' — probably an Atlanta-scene photo, not the museum.</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/2013.01.26.113234_Aquarium_Atlanta_Georgia.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/2013.01.26.113234_Aquarium_Atlanta_Georgia.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Atlanta%2C_Georgia_Skyline.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Atlanta%2C_Georgia_Skyline.jpg?width=800" alt="alt 2" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Atlanta-metroclean.png?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Atlanta-metroclean.png?width=800" alt="alt 3" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="atlanta-contemporary" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  " id="museum-of-science-boston">
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ISH_WC_Boston4.jpg/1280px-ISH_WC_Boston4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Museum of Science Boston" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Museum of Science Boston</h2>
+    <div class="loc">Boston, MA · Science</div>
+    <div class="src">via Wikipedia / Boston</div>
+    <div class="slug">slug: <code>museum-of-science-boston</code></div>
+    <div class="note">Hero file is 'ISH_WC_Boston4'. The photo_credit article is a bare 'Boston'. Needs a building photo swap.</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Museum_of_Fine_Arts_Boston%2C_Huntington_Ave_entrance_at_night.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Museum_of_Fine_Arts_Boston%2C_Huntington_Ave_entrance_at_night.jpg?width=800" alt="alt 1" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Armenian-Americans-Boston-1908.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Armenian-Americans-Boston-1908.jpg?width=800" alt="alt 2" loading="lazy" referrerpolicy="no-referrer" /></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Boston%2C_1775bsmall1.png?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Boston%2C_1775bsmall1.png?width=800" alt="alt 3" loading="lazy" referrerpolicy="no-referrer" /></a></div>
+    <div class="flag">
+      <label><input type="checkbox" data-slug="museum-of-science-boston" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+<div class="card  card--flagged-src" id="solomon-r-guggenheim-museum">
+  <div class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/S._R._Guggenheim_portrait_by_Pirie_MacDonald.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" alt="Solomon R. Guggenheim Museum" loading="lazy" referrerpolicy="no-referrer" /></div>
+  <div class="meta">
+    <h2>Solomon R. Guggenheim Museum</h2>
+    <div class="loc">New York, NY · Art</div>
+    <div class="src">via Wikimedia Commons / Solomon R. Guggenheim</div>
+    <div class="slug">slug: <code>solomon-r-guggenheim-museum</code></div>
+    <div class="note">Hero is 'S._R._Guggenheim_portrait_by_Pirie_MacDonald' — a portrait of the person Solomon R. Guggenheim, not the museum building.</div>
+    
+    <div class="flag">
+      <label><input type="checkbox" data-slug="solomon-r-guggenheim-museum" /> Flag this entry</label>
+    </div>
+  </div>
+</div>
+</main>
+
+<div id="flagged-list">
+  <h3>Flagged slugs</h3>
+  <textarea readonly id="flagged-text" placeholder="Tick cards to collect slugs here"></textarea>
+  <button onclick="copyFlagged()">Copy to clipboard</button>
+  <small>Paste into your reply: &quot;approve except &lt;slugs&gt;&quot; or &quot;swap heroes for &lt;slugs&gt;&quot;</small>
+</div>
+
+<script>
+  const flagged = new Set();
+  document.querySelectorAll('.flag input').forEach(cb => {
+    cb.addEventListener('change', e => {
+      const slug = e.target.dataset.slug;
+      const card = document.getElementById(slug);
+      if (e.target.checked) { flagged.add(slug); card.classList.add('flagged'); }
+      else { flagged.delete(slug); card.classList.remove('flagged'); }
+      document.getElementById('flagged-text').value = [...flagged].join(', ');
+    });
+  });
+  function copyFlagged() {
+    const t = document.getElementById('flagged-text');
+    t.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    if (navigator.clipboard) { navigator.clipboard.writeText(t.value).catch(()=>{}); }
+  }
+</script>
+</body>
+</html>

@@ -16,13 +16,31 @@
   "tagline": "Atlanta's center for Jewish history and the Southern Jewish experience.",
   "description": "Officially the William Breman Jewish Heritage Museum, The Breman is Atlanta's cultural center for Jewish history and the arts. Its permanent exhibition Absence of Humanity: The Holocaust Years, 1933–1945 anchors the collection, and the archives hold more than a million artifacts, documents, and oral histories about Southern Jewish life.",
   "tips": [
-    {"tag": "TIP", "tone": "warn", "text": "Only open Wed–Fri and Sun — plan around the three-day closure."},
-    {"tag": "TIP", "tone": "warn", "text": "A short walk from MARTA's Arts Center station on the North–South line."}
+    {
+      "tag": "TIP",
+      "tone": "warn",
+      "text": "Only open Wed–Fri and Sun — plan around the three-day closure."
+    },
+    {
+      "tag": "TIP",
+      "tone": "warn",
+      "text": "A short walk from MARTA's Arts Center station on the North–South line."
+    }
   ],
   "highlights": [
-    {"location": "PERMANENT GALLERY", "item": "Absence of Humanity: The Holocaust Years, 1933–1945"},
-    {"location": "CURRENT SPECIAL", "item": "History with Chutzpah — 250+ artifacts on Southern Jewish life"},
-    {"location": "CUBA FAMILY ARCHIVES", "item": "One of the largest collections on Southern Jewish history"}
+    {
+      "location": "PERMANENT GALLERY",
+      "item": "Absence of Humanity: The Holocaust Years, 1933–1945"
+    },
+    {
+      "location": "CURRENT SPECIAL",
+      "item": "History with Chutzpah — 250+ artifacts on Southern Jewish life"
+    },
+    {
+      "location": "CUBA FAMILY ARCHIVES",
+      "item": "One of the largest collections on Southern Jewish history"
+    }
   ],
-  "distance_landmark": "In Midtown, near MARTA Arts Center station"
+  "distance_landmark": "In Midtown, near MARTA Arts Center station",
+  "city_rank": 13
 }

@@ -38,5 +38,6 @@
     "network": "none"
   },
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Washington_Carver_Museum_Austin_TX.jpg/1280px-George_Washington_Carver_Museum_Austin_TX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "photo_credit": "via Wikimedia Commons / George Washington Carver Museum and Cultural Center"
+  "photo_credit": "via Wikimedia Commons / George Washington Carver Museum and Cultural Center",
+  "city_rank": 5
 }

@@ -37,5 +37,6 @@
     "network": "none"
   },
   "hero_image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Umlauf_garden1_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "photo_credit": "via Wikimedia Commons / Umlauf Sculpture Garden and Museum"
+  "photo_credit": "via Wikimedia Commons / Umlauf Sculpture Garden and Museum",
+  "city_rank": 11
 }

@@ -42,5 +42,6 @@
     "network": "none"
   },
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Neill_cochran_house_2007.jpg/1280px-Neill_cochran_house_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "photo_credit": "via Wikimedia Commons / Neill–Cochran House"
+  "photo_credit": "via Wikimedia Commons / Neill–Cochran House",
+  "city_rank": 7
 }

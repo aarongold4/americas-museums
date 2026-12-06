@@ -1,698 +1,698 @@
 {
-  "run_at": "2026-11-29",
+  "run_at": "2026-12-06",
   "auto_fixed": [
     {
       "slug": "adler-planetarium",
       "name": "Adler Planetarium",
       "changes": [
-        "reviews 3,329 -> 3,349"
+        "reviews 3,349 -> 3,361"
+      ]
+    },
+    {
+      "slug": "african-american-museum-in-philadelphia",
+      "name": "African American Museum in Philadelphia",
+      "changes": [
+        "reviews 1,520 -> 1,523"
       ]
     },
     {
       "slug": "american-museum-of-natural-history",
       "name": "American Museum of Natural History",
       "changes": [
-        "reviews 27,285 -> 27,291"
+        "reviews 27,291 -> 27,422"
       ]
     },
     {
       "slug": "apex-museum",
       "name": "APEX Museum",
       "changes": [
-        "reviews 634 -> 635"
+        "reviews 635 -> 636"
       ]
     },
     {
       "slug": "art-institute-of-chicago",
       "name": "Art Institute of Chicago",
       "changes": [
-        "reviews 38,846 -> 38,886"
+        "reviews 38,886 -> 38,925"
       ]
     },
     {
       "slug": "asian-art-museum-of-san-francisco",
       "name": "Asian Art Museum of San Francisco",
       "changes": [
-        "rating 4.7 -> 4.6",
-        "reviews 4,411 -> 4,414"
+        "rating 4.6 -> 4.7",
+        "reviews 4,414 -> 4,408"
+      ]
+    },
+    {
+      "slug": "atlanta-contemporary",
+      "name": "Atlanta Contemporary",
+      "changes": [
+        "reviews 320 -> 321"
       ]
     },
     {
       "slug": "atlanta-history-center",
       "name": "Atlanta History Center",
       "changes": [
-        "reviews 1,238 -> 1,250"
+        "reviews 1,250 -> 1,255"
       ]
     },
     {
       "slug": "barnes-foundation",
       "name": "Barnes Foundation",
       "changes": [
-        "reviews 4,793 -> 4,794"
+        "reviews 4,794 -> 4,798"
       ]
     },
     {
       "slug": "boston-childrens-museum",
       "name": "Boston Children's Museum",
       "changes": [
-        "reviews 6,810 -> 6,816"
+        "reviews 6,816 -> 6,823"
       ]
     },
     {
       "slug": "brooklyn-museum",
       "name": "Brooklyn Museum",
       "changes": [
-        "reviews 10,528 -> 10,555"
+        "reviews 10,555 -> 10,575"
       ]
     },
     {
       "slug": "burke-museum-of-natural-history-and-culture",
       "name": "Burke Museum of Natural History and Culture",
       "changes": [
-        "reviews 1,211 -> 1,213"
+        "reviews 1,213 -> 1,218"
       ]
     },
     {
       "slug": "cable-car-museum",
       "name": "Cable Car Museum",
       "changes": [
-        "reviews 7,266 -> 7,274"
+        "reviews 7,274 -> 7,282"
       ]
     },
     {
       "slug": "california-academy-of-sciences",
       "name": "California Academy of Sciences",
       "changes": [
-        "reviews 6,605 -> 6,645"
+        "reviews 6,645 -> 6,664"
       ]
     },
     {
       "slug": "california-science-center",
       "name": "California Science Center",
       "changes": [
-        "reviews 20,752 -> 20,816"
+        "reviews 20,816 -> 20,833"
       ]
     },
     {
       "slug": "center-for-puppetry-arts",
       "name": "Center for Puppetry Arts",
       "changes": [
-        "reviews 3,195 -> 3,202"
-      ]
-    },
-    {
-      "slug": "center-for-wooden-boats",
-      "name": "Center for Wooden Boats",
-      "changes": [
-        "reviews 476 -> 477"
+        "reviews 3,202 -> 3,210"
       ]
     },
     {
       "slug": "chicago-history-museum",
       "name": "Chicago History Museum",
       "changes": [
-        "reviews 2,860 -> 2,863"
+        "reviews 2,863 -> 2,865"
       ]
     },
     {
       "slug": "chihuly-garden-and-glass",
       "name": "Chihuly Garden and Glass",
       "changes": [
-        "reviews 25,479 -> 25,493"
+        "reviews 25,493 -> 25,511"
       ]
     },
     {
       "slug": "childrens-museum-of-atlanta",
       "name": "Children's Museum of Atlanta",
       "changes": [
-        "reviews 3,306 -> 3,309"
+        "reviews 3,309 -> 3,310"
       ]
     },
     {
       "slug": "cooper-hewitt-smithsonian-design-museum",
       "name": "Cooper Hewitt, Smithsonian Design Museum",
       "changes": [
-        "reviews 3,187 -> 3,188"
+        "reviews 3,188 -> 3,191"
       ]
     },
     {
       "slug": "de-young-museum",
       "name": "de Young Museum",
       "changes": [
-        "reviews 9,994 -> 10,015"
+        "reviews 10,015 -> 10,032"
       ]
     },
     {
       "slug": "driehaus-museum",
       "name": "Driehaus Museum",
       "changes": [
-        "reviews 1,342 -> 1,347"
+        "reviews 1,347 -> 1,351"
       ]
     },
     {
       "slug": "dusable-black-history-museum",
       "name": "DuSable Black History Museum",
       "changes": [
-        "reviews 2,216 -> 2,218"
+        "reviews 2,218 -> 2,217"
       ]
     },
     {
       "slug": "eastern-state-penitentiary",
       "name": "Eastern State Penitentiary",
       "changes": [
-        "reviews 2,563 -> 2,574"
+        "reviews 2,574 -> 2,584"
       ]
     },
     {
       "slug": "exploratorium",
       "name": "Exploratorium",
       "changes": [
-        "reviews 8,856 -> 8,869"
+        "reviews 8,869 -> 8,878"
       ]
     },
     {
       "slug": "fernbank-museum",
       "name": "Fernbank Museum",
       "changes": [
-        "reviews 9,082 -> 9,097"
+        "reviews 9,097 -> 9,109"
       ]
     },
     {
       "slug": "field-museum",
       "name": "Field Museum",
       "changes": [
-        "reviews 32,491 -> 32,544"
+        "reviews 32,544 -> 32,600"
       ]
     },
     {
       "slug": "franklin-institute",
       "name": "Franklin Institute",
       "changes": [
-        "reviews 14,105 -> 14,118"
+        "reviews 14,118 -> 14,132"
       ]
     },
     {
       "slug": "frick-collection",
       "name": "Frick Collection",
       "changes": [
-        "reviews 5,274 -> 5,282"
+        "reviews 5,282 -> 5,303"
       ]
     },
     {
       "slug": "frye-art-museum",
       "name": "Frye Art Museum",
       "changes": [
-        "reviews 1,873 -> 1,874"
+        "reviews 1,874 -> 1,875"
       ]
     },
     {
       "slug": "getty-center",
       "name": "Getty Center",
       "changes": [
-        "reviews 37,845 -> 37,896"
+        "reviews 37,896 -> 37,942"
       ]
     },
     {
       "slug": "getty-villa",
       "name": "Getty Villa",
       "changes": [
-        "reviews 12,126 -> 12,142"
+        "reviews 12,142 -> 12,156"
+      ]
+    },
+    {
+      "slug": "hammer-museum",
+      "name": "Hammer Museum",
+      "changes": [
+        "reviews 2,189 -> 2,191"
       ]
     },
     {
       "slug": "harvard-art-museums",
       "name": "Harvard Art Museums",
       "changes": [
-        "reviews 3,938 -> 3,947"
+        "reviews 3,947 -> 3,955"
       ]
     },
     {
       "slug": "high-museum-of-art",
       "name": "High Museum of Art",
       "changes": [
-        "reviews 6,244 -> 6,258"
+        "reviews 6,258 -> 6,268"
       ]
     },
     {
       "slug": "hirshhorn-museum-and-sculpture-garden",
       "name": "Hirshhorn Museum and Sculpture Garden",
       "changes": [
-        "reviews 6,347 -> 6,354"
+        "reviews 6,354 -> 6,364"
       ]
     },
     {
       "slug": "huntington-library",
       "name": "Huntington Library, Art Museum, and Botanical Gardens",
       "changes": [
-        "reviews 8,643 -> 8,663"
+        "reviews 8,663 -> 8,679"
       ]
     },
     {
       "slug": "independence-seaport-museum",
       "name": "Independence Seaport Museum",
       "changes": [
-        "reviews 1,871 -> 1,872"
+        "reviews 1,872 -> 1,874"
       ]
     },
     {
       "slug": "institute-of-contemporary-art-boston",
       "name": "Institute of Contemporary Art Boston",
       "changes": [
-        "reviews 4,568 -> 4,576"
+        "reviews 4,576 -> 4,579"
       ]
     },
     {
       "slug": "international-spy-museum",
       "name": "International Spy Museum",
       "changes": [
-        "reviews 18,302 -> 18,322"
+        "reviews 18,322 -> 18,338"
       ]
     },
     {
       "slug": "intrepid-sea-air-and-space-museum",
       "name": "Intrepid Sea, Air & Space Museum",
       "changes": [
-        "reviews 47,874 -> 47,909"
+        "reviews 47,909 -> 47,954"
       ]
     },
     {
       "slug": "isabella-stewart-gardner-museum",
       "name": "Isabella Stewart Gardner Museum",
       "changes": [
-        "reviews 11,534 -> 11,559"
+        "reviews 11,559 -> 11,571"
       ]
     },
     {
       "slug": "jimmy-carter-presidential-library-and-museum",
       "name": "Jimmy Carter Presidential Library and Museum",
       "changes": [
-        "reviews 736 -> 738"
+        "reviews 738 -> 740"
       ]
     },
     {
       "slug": "john-f-kennedy-presidential-library-and-museum",
       "name": "John F. Kennedy Presidential Library and Museum",
       "changes": [
-        "reviews 1,346 -> 1,354"
-      ]
-    },
-    {
-      "slug": "klondike-gold-rush-national-historical-park",
-      "name": "Klondike Gold Rush National Historical Park",
-      "changes": [
-        "reviews 1,651 -> 1,654"
+        "reviews 1,354 -> 1,359"
       ]
     },
     {
       "slug": "la-brea-tar-pits-and-museum",
       "name": "La Brea Tar Pits and Museum",
       "changes": [
-        "reviews 15,457 -> 15,459"
+        "reviews 15,459 -> 15,460"
       ]
     },
     {
       "slug": "legion-of-honor",
       "name": "Legion of Honor",
       "changes": [
-        "reviews 5,338 -> 5,348"
+        "reviews 5,348 -> 5,356"
       ]
     },
     {
       "slug": "los-angeles-county-museum-of-art",
       "name": "Los Angeles County Museum of Art",
       "changes": [
-        "reviews 21,340 -> 21,361"
-      ]
-    },
-    {
-      "slug": "mary-baker-eddy-library",
-      "name": "Mary Baker Eddy Library",
-      "changes": [
-        "reviews 377 -> 378"
+        "reviews 21,361 -> 21,379"
       ]
     },
     {
       "slug": "met-cloisters",
       "name": "The Met Cloisters",
       "changes": [
-        "reviews 9,269 -> 9,284"
+        "reviews 9,284 -> 9,288"
       ]
     },
     {
       "slug": "metropolitan-museum-of-art",
       "name": "Metropolitan Museum of Art",
       "changes": [
-        "reviews 95,615 -> 95,742"
+        "reviews 95,742 -> 95,857"
       ]
     },
     {
       "slug": "michael-c-carlos-museum",
       "name": "Michael C. Carlos Museum",
       "changes": [
-        "reviews 945 -> 946"
+        "reviews 946 -> 947"
       ]
     },
     {
       "slug": "mit-museum",
       "name": "MIT Museum",
       "changes": [
-        "reviews 4,154 -> 4,160"
+        "reviews 4,160 -> 4,168"
       ]
     },
     {
       "slug": "museum-of-contemporary-art-chicago",
       "name": "Museum of Contemporary Art Chicago",
       "changes": [
-        "reviews 6,758 -> 6,764"
+        "reviews 6,764 -> 6,769"
       ]
     },
     {
       "slug": "museum-of-contemporary-art-los-angeles",
       "name": "Museum of Contemporary Art Los Angeles",
       "changes": [
-        "reviews 2,600 -> 2,604"
+        "reviews 2,604 -> 2,605"
+      ]
+    },
+    {
+      "slug": "museum-of-design-atlanta",
+      "name": "Museum of Design Atlanta",
+      "changes": [
+        "reviews 523 -> 525"
       ]
     },
     {
       "slug": "museum-of-fine-arts-boston",
       "name": "Museum of Fine Arts, Boston",
       "changes": [
-        "reviews 20,310 -> 20,344"
+        "reviews 20,344 -> 20,375"
       ]
     },
     {
       "slug": "museum-of-flight",
       "name": "Museum of Flight",
       "changes": [
-        "reviews 18,853 -> 18,871"
+        "reviews 18,871 -> 18,893"
       ]
     },
     {
       "slug": "museum-of-modern-art",
       "name": "Museum of Modern Art",
       "changes": [
-        "reviews 61,788 -> 61,896"
+        "reviews 61,896 -> 61,991"
       ]
     },
     {
       "slug": "museum-of-pop-culture",
       "name": "Museum of Pop Culture",
       "changes": [
-        "reviews 19,507 -> 19,521"
+        "reviews 19,521 -> 19,529"
       ]
     },
     {
       "slug": "museum-of-science-and-industry",
       "name": "Museum of Science and Industry",
       "changes": [
-        "reviews 36,390 -> 36,415"
+        "reviews 36,415 -> 36,411"
       ]
     },
     {
       "slug": "museum-of-science-boston",
       "name": "Museum of Science Boston",
       "changes": [
-        "reviews 23,742 -> 23,760"
+        "reviews 23,760 -> 23,782"
       ]
     },
     {
       "slug": "museum-of-the-african-diaspora",
       "name": "Museum of the African Diaspora",
       "changes": [
-        "reviews 528 -> 530"
+        "reviews 530 -> 532"
       ]
     },
     {
       "slug": "mutter-museum",
       "name": "Mütter Museum",
       "changes": [
-        "reviews 6,744 -> 6,750"
+        "reviews 6,750 -> 6,752"
       ]
     },
     {
       "slug": "national-air-and-space-museum",
       "name": "National Air and Space Museum",
       "changes": [
-        "reviews 50,167 -> 50,289"
+        "reviews 50,289 -> 50,326"
       ]
     },
     {
       "slug": "national-center-for-civil-and-human-rights",
       "name": "National Center for Civil and Human Rights",
       "changes": [
-        "reviews 4,058 -> 4,065"
+        "reviews 4,065 -> 4,072"
       ]
     },
     {
       "slug": "national-constitution-center",
       "name": "National Constitution Center",
       "changes": [
-        "reviews 2,733 -> 2,738"
+        "reviews 2,738 -> 2,739"
       ]
     },
     {
       "slug": "national-gallery-of-art",
       "name": "National Gallery of Art",
       "changes": [
-        "reviews 20,955 -> 20,981"
-      ]
-    },
-    {
-      "slug": "national-hellenic-museum",
-      "name": "National Hellenic Museum",
-      "changes": [
-        "reviews 195 -> 196"
+        "reviews 20,981 -> 20,987"
       ]
     },
     {
       "slug": "national-museum-of-african-american-history-and-culture",
       "name": "National Museum of African American History and Culture",
       "changes": [
-        "reviews 31,171 -> 31,191"
+        "reviews 31,191 -> 31,210"
       ]
     },
     {
       "slug": "national-museum-of-american-history",
       "name": "National Museum of American History",
       "changes": [
-        "reviews 28,287 -> 28,321"
+        "reviews 28,321 -> 28,346"
       ]
     },
     {
       "slug": "national-museum-of-mexican-art",
       "name": "National Museum of Mexican Art",
       "changes": [
-        "reviews 3,900 -> 3,907"
+        "reviews 3,907 -> 3,912"
       ]
     },
     {
       "slug": "national-museum-of-natural-history",
       "name": "National Museum of Natural History",
       "changes": [
-        "reviews 59,322 -> 59,411"
+        "reviews 59,411 -> 59,398"
       ]
     },
     {
       "slug": "national-museum-of-the-american-indian",
       "name": "National Museum of the American Indian",
       "changes": [
-        "reviews 11,401 -> 11,415"
+        "reviews 11,415 -> 11,424"
       ]
     },
     {
       "slug": "national-nordic-museum",
       "name": "National Nordic Museum",
       "changes": [
-        "reviews 2,444 -> 2,452"
+        "reviews 2,452 -> 2,458"
       ]
     },
     {
       "slug": "national-portrait-gallery",
       "name": "National Portrait Gallery",
       "changes": [
-        "reviews 13,780 -> 13,796"
+        "reviews 13,796 -> 13,820"
       ]
     },
     {
       "slug": "natural-history-museum-of-la-county",
       "name": "Natural History Museum of Los Angeles County",
       "changes": [
-        "reviews 14,901 -> 14,924"
+        "reviews 14,924 -> 14,925"
       ]
     },
     {
       "slug": "new-england-aquarium",
       "name": "New England Aquarium",
       "changes": [
-        "reviews 29,222 -> 29,257"
+        "reviews 29,257 -> 29,276"
       ]
     },
     {
       "slug": "new-york-historical-society",
       "name": "New-York Historical Society",
       "changes": [
-        "reviews 817 -> 819"
+        "reviews 819 -> 820"
       ]
     },
     {
       "slug": "norton-simon-museum",
       "name": "Norton Simon Museum",
       "changes": [
-        "reviews 3,551 -> 3,561"
+        "reviews 3,561 -> 3,563"
       ]
     },
     {
       "slug": "pacific-science-center",
       "name": "Pacific Science Center",
       "changes": [
-        "reviews 7,724 -> 7,730"
+        "reviews 7,730 -> 7,739"
+      ]
+    },
+    {
+      "slug": "peabody-museum-of-archaeology-and-ethnology",
+      "name": "Peabody Museum of Archaeology and Ethnology",
+      "changes": [
+        "reviews 690 -> 692"
       ]
     },
     {
       "slug": "penn-museum",
       "name": "Penn Museum",
       "changes": [
-        "reviews 3,006 -> 3,008"
+        "reviews 3,008 -> 3,016"
       ]
     },
     {
       "slug": "petersen-automotive-museum",
       "name": "Petersen Automotive Museum",
       "changes": [
-        "reviews 14,240 -> 14,293"
+        "reviews 14,293 -> 14,316"
       ]
     },
     {
       "slug": "philadelphia-museum-of-art",
       "name": "Philadelphia Museum of Art",
       "changes": [
-        "reviews 23,803 -> 23,831"
+        "reviews 23,831 -> 23,847"
       ]
     },
     {
       "slug": "phillips-collection",
       "name": "Phillips Collection",
       "changes": [
-        "reviews 2,334 -> 2,336"
+        "reviews 2,336 -> 2,339"
       ]
     },
     {
       "slug": "please-touch-museum",
       "name": "Please Touch Museum",
       "changes": [
-        "reviews 7,426 -> 7,439"
+        "reviews 7,439 -> 7,442"
       ]
     },
     {
       "slug": "rodin-museum",
       "name": "Rodin Museum",
       "changes": [
-        "reviews 1,998 -> 2,004"
+        "reviews 2,004 -> 2,008"
       ]
     },
     {
       "slug": "san-francisco-museum-of-modern-art",
       "name": "San Francisco Museum of Modern Art",
       "changes": [
-        "reviews 16,764 -> 16,788"
+        "reviews 16,788 -> 16,806"
       ]
     },
     {
       "slug": "seattle-art-museum",
       "name": "Seattle Art Museum",
       "changes": [
-        "reviews 7,538 -> 7,544"
+        "reviews 7,544 -> 7,549"
       ]
     },
     {
       "slug": "seattle-asian-art-museum",
       "name": "Seattle Asian Art Museum",
       "changes": [
-        "reviews 1,156 -> 1,157"
+        "reviews 1,157 -> 1,159"
       ]
     },
     {
       "slug": "smart-museum-of-art",
       "name": "Smart Museum of Art",
       "changes": [
-        "reviews 469 -> 471"
+        "reviews 471 -> 473"
       ]
     },
     {
       "slug": "smithsonian-american-art-museum",
       "name": "Smithsonian American Art Museum",
       "changes": [
-        "reviews 3,871 -> 3,877"
+        "reviews 3,877 -> 3,883"
       ]
     },
     {
       "slug": "solomon-r-guggenheim-museum",
       "name": "Solomon R. Guggenheim Museum",
       "changes": [
-        "reviews 27,092 -> 27,122"
+        "reviews 27,122 -> 27,152"
       ]
     },
     {
       "slug": "tenement-museum",
       "name": "Tenement Museum",
       "changes": [
-        "reviews 6,106 -> 6,111"
+        "reviews 6,111 -> 6,124"
       ]
     },
     {
       "slug": "the-broad",
       "name": "The Broad",
       "changes": [
-        "reviews 18,459 -> 18,481"
+        "reviews 18,481 -> 18,502"
       ]
     },
     {
       "slug": "united-states-holocaust-memorial-museum",
       "name": "United States Holocaust Memorial Museum",
       "changes": [
-        "reviews 17,538 -> 17,550"
+        "reviews 17,550 -> 17,548"
       ]
     },
     {
       "slug": "uss-constitution-museum",
       "name": "USS Constitution Museum",
       "changes": [
-        "reviews 8,594 -> 8,602"
+        "reviews 8,602 -> 8,605"
       ]
     },
     {
       "slug": "walt-disney-family-museum",
       "name": "Walt Disney Family Museum",
       "changes": [
-        "reviews 4,273 -> 4,276"
+        "reviews 4,276 -> 4,278"
       ]
     },
     {
       "slug": "weitzman-national-museum-of-american-jewish-history",
       "name": "Weitzman National Museum of American Jewish History",
       "changes": [
-        "reviews 1,343 -> 1,346"
+        "reviews 1,346 -> 1,348"
       ]
     },
     {
       "slug": "whitney-museum-of-american-art",
       "name": "Whitney Museum of American Art",
       "changes": [
-        "reviews 15,386 -> 15,415"
-      ]
-    },
-    {
-      "slug": "wing-luke-museum",
-      "name": "Wing Luke Museum",
-      "changes": [
-        "reviews 804 -> 807"
+        "reviews 15,415 -> 15,443"
       ]
     },
     {
       "slug": "world-of-coca-cola",
       "name": "World of Coca-Cola",
       "changes": [
-        "reviews 37,161 -> 37,247"
+        "reviews 37,247 -> 37,273"
       ]
     }
   ],
@@ -716,7 +716,81 @@
       "detail": "Google reports business_status=CLOSED_TEMPORARILY"
     }
   ],
-  "unreachable": [],
-  "missing_place_id": [],
-  "rerank_changes": []
+  "unreachable": [
+    "wing-luke-museum"
+  ],
+  "missing_place_id": [
+    {
+      "slug": "austin-nature-and-science-center",
+      "name": "Austin Nature & Science Center"
+    },
+    {
+      "slug": "blanton-museum-of-art",
+      "name": "Blanton Museum of Art"
+    },
+    {
+      "slug": "bullock-texas-state-history-museum",
+      "name": "Bullock Texas State History Museum"
+    },
+    {
+      "slug": "george-washington-carver-museum-austin",
+      "name": "George Washington Carver Museum, Cultural and Genealogy Center"
+    },
+    {
+      "slug": "harry-ransom-center",
+      "name": "Harry Ransom Center"
+    },
+    {
+      "slug": "lbj-presidential-library",
+      "name": "LBJ Presidential Library"
+    },
+    {
+      "slug": "mexic-arte-museum",
+      "name": "Mexic-Arte Museum"
+    },
+    {
+      "slug": "neill-cochran-house-museum",
+      "name": "Neill-Cochran House Museum"
+    },
+    {
+      "slug": "texas-capitol-visitors-center",
+      "name": "Texas Capitol Visitors Center"
+    },
+    {
+      "slug": "texas-science-and-natural-history-museum",
+      "name": "Texas Science and Natural History Museum"
+    },
+    {
+      "slug": "the-breman-museum",
+      "name": "The Breman Museum"
+    },
+    {
+      "slug": "the-contemporary-austin",
+      "name": "The Contemporary Austin"
+    },
+    {
+      "slug": "thinkery",
+      "name": "Thinkery"
+    },
+    {
+      "slug": "umlauf-sculpture-garden-and-museum",
+      "name": "Umlauf Sculpture Garden and Museum"
+    }
+  ],
+  "rerank_changes": [
+    "LBJ Presidential Library (Austin): rank -> 1",
+    "Blanton Museum of Art (Austin): rank -> 2",
+    "Harry Ransom Center (Austin): rank -> 3",
+    "Thinkery (Austin): rank -> 4",
+    "George Washington Carver Museum, Cultural and Genealogy Center (Austin): rank -> 5",
+    "The Contemporary Austin (Austin): rank -> 6",
+    "Neill-Cochran House Museum (Austin): rank -> 7",
+    "Mexic-Arte Museum (Austin): rank -> 8",
+    "Texas Science and Natural History Museum (Austin): rank -> 9",
+    "Texas Capitol Visitors Center (Austin): rank -> 10",
+    "Umlauf Sculpture Garden and Museum (Austin): rank -> 11",
+    "Austin Nature & Science Center (Austin): rank -> 12",
+    "Bullock Texas State History Museum (Austin): rank -> 13",
+    "The Breman Museum (Atlanta): rank -> 13"
+  ]
 }

@@ -1,17 +1,5 @@
 [
   {
-    "slug": "portland",
-    "city": "Portland",
-    "state": "OR",
-    "notes": "Portland Art Museum, OMSI, Oregon Historical Society, Lan Su Chinese Garden, Japanese Garden, Pittock Mansion"
-  },
-  {
-    "slug": "nashville",
-    "city": "Nashville",
-    "state": "TN",
-    "notes": "Frist Art Museum, Country Music Hall of Fame, Johnny Cash Museum, Parthenon, Tennessee State Museum, National Museum of African American Music"
-  },
-  {
     "slug": "st-louis",
     "city": "St. Louis",
     "state": "MO",

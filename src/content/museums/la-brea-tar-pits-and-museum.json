@@ -44,5 +44,11 @@
   "photo_credit": "via Wikimedia Commons / La Brea Tar Pits",
   "google_place_id": "ChIJ_yD1_SK5woARmWLyCit3znQ",
   "business_status": "CLOSED_TEMPORARILY",
-  "city_rank": 8
+  "city_rank": 8,
+  "badges": [
+    {
+      "label": "Temporarily closed",
+      "tone": "warn"
+    }
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "name": "Portland Police Museum",
+  "city": "Portland",
+  "state": "OR",
+  "address": "1111 SW 2nd Ave, Portland, OR 97204",
+  "lat": 45.51506,
+  "lng": -122.67654,
+  "discipline": "Specialized",
+  "admission_from": 0,
+  "admission_text": "free",
+  "visit_time": "45 minutes",
+  "best_for": "Law-enforcement history, true-crime buffs",
+  "tagline": "Free museum tracing the Portland Police Bureau's history, inside the Justice Center.",
+  "description": "Operated by the Portland Police Historical Society, this free museum inside the downtown Justice Center documents the Portland Police Bureau's history with uniforms, weapons, vehicles, and case artifacts. Photo ID is required to enter the building.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "The museum is inside the Justice Center; adults must show a photo ID at the lobby."
+    }
+  ],
+  "distance_landmark": "Inside the Justice Center, downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 13,
+  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Museum_btn.png?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Portland Police Museum"
+}

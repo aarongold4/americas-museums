@@ -1,0 +1,30 @@
+{
+  "name": "Oregon Jewish Museum and Center for Holocaust Education",
+  "short_name": "OJMCHE",
+  "city": "Portland",
+  "state": "OR",
+  "address": "724 NW Davis St, Portland, OR 97209",
+  "lat": 45.52363,
+  "lng": -122.68107,
+  "discipline": "History",
+  "founded": 1989,
+  "admission_from": 10,
+  "admission_text": "general admission",
+  "hours_summary": "Wed–Sun 11 AM – 4 PM · closed Mon–Tue",
+  "hours_today": "11 AM – 4 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Oregon Jewish history, Holocaust education",
+  "tagline": "Oregon Jewish history and Holocaust remembrance in the Pearl District.",
+  "description": "Founded in 1989, OJMCHE preserves and shares Oregon Jewish history alongside Holocaust education. It is the only museum in Oregon dedicated to both subjects, with core exhibitions on Oregon Jewish stories and the Holocaust complemented by rotating art and history shows.",
+  "distance_landmark": "In the Pearl District, near Powell's City of Books",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 7,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg/1280px-Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_4.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Oregon Jewish Museum"
+}

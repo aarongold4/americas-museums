@@ -1,0 +1,28 @@
+{
+  "name": "Japanese American Museum of Oregon",
+  "short_name": "JAMO",
+  "city": "Portland",
+  "state": "OR",
+  "address": "411 NW Flanders St, Portland, OR 97209",
+  "lat": 45.52611,
+  "lng": -122.67472,
+  "discipline": "History",
+  "admission_from": 8,
+  "admission_text": "general admission",
+  "visit_time": "1 hour",
+  "best_for": "Japanese American history, WWII incarceration",
+  "tagline": "The story of Oregon's Japanese American community, in Old Town's historic Nihonmachi.",
+  "description": "The Japanese American Museum of Oregon, formerly the Oregon Nikkei Legacy Center, tells the history of Japanese immigration to Oregon and the WWII incarceration of Japanese Americans. It reopened in its current Old Town Chinatown home — the heart of Portland's historic Nihonmachi (Japantown) — in 2021.",
+  "distance_landmark": "In Old Town Chinatown, historic Japantown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 6,
+  "hero_image": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Congregation_of_the_Japanese_Methodist_Episcopal_Mission._Portland%2C_Oregon%2C_1903.jpg?width=800",
+  "gallery_images": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Railroad_Camp%2C_Masaburo_Matsushima_%28sitting_center%29._Location_unknown%2C_ca._1895._%28Courtesy_of_Y._Matsushima%2C_Japanese_American_National_Museum_%2892.200.6%29%29.jpg?width=800",
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Buddhist_Church_at_N.W._10th_near_Everett_Honoring_Daika_Sonyu_Ohtani_from_Japan_Portland%2C_Oregon%2C_ca._1925.jpg?width=800",
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Postcard_to_Roy_Fukuda_from_Y._Koda._Portland%2C_Oregon%2C_1914.jpg?width=800"
+  ],
+  "photo_credit": "via Wikimedia Commons: 'Japanese American Museum of Oregon'"
+}

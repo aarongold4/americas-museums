@@ -1,0 +1,45 @@
+{
+  "name": "World Forestry Center Discovery Museum",
+  "short_name": "WFC",
+  "city": "Portland",
+  "state": "OR",
+  "address": "4033 SW Canyon Rd, Portland, OR 97221",
+  "lat": 45.51064,
+  "lng": -122.7179,
+  "discipline": "Natural History",
+  "founded": 1971,
+  "admission_from": 10,
+  "admission_text": "general admission",
+  "hours_summary": "Tue–Sun 10 AM – 5 PM · closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Families, forests and sustainability",
+  "tagline": "Hands-on exhibits about Pacific Northwest and world forests in Washington Park.",
+  "description": "Opened in 1971 next to the Oregon Zoo, the World Forestry Center's Discovery Museum reopened in 2005 with interactive exhibits on forest ecology and sustainability in the Pacific Northwest and around the world. On the grounds sits 'Peggy,' a 1909 Shay steam locomotive that once worked in Northwest logging.",
+  "highlights": [
+    {
+      "location": "Discovery Museum",
+      "item": "Interactive exhibits on Pacific Northwest and world forests"
+    },
+    {
+      "location": "Leadership Hall of Fame",
+      "item": "Portraits of nearly 200 forestry leaders in Black Walnut chests"
+    },
+    {
+      "location": "Grounds",
+      "item": "'Peggy,' a 1909 Shay steam logging locomotive"
+    }
+  ],
+  "distance_landmark": "In Washington Park, next to the Oregon Zoo",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 5,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pdx_washpark_forestrycentermainentrance.jpeg/1280px-Pdx_washpark_forestrycentermainentrance.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Locomotive_%22Peggy%22_at_the_World_Forestry_Center-Discovery_Museum_in_Washington_Park%2C_Oregon_-_November_2014_-_01.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/World_Forestry_Center.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Forestry_Building_at_Lewis_and_Clark_Exposition.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / World Forestry Center"
+}

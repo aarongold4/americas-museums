@@ -1,0 +1,44 @@
+{
+  "name": "Oregon Rail Heritage Center",
+  "short_name": "ORHC",
+  "city": "Portland",
+  "state": "OR",
+  "address": "2250 SE Water Ave, Portland, OR 97214",
+  "lat": 45.50731,
+  "lng": -122.66172,
+  "discipline": "Specialized",
+  "founded": 2012,
+  "admission_text": "Suggested donation for museum entry; train rides ticketed separately",
+  "hours_summary": "Thu–Sun 1 PM – 5 PM (verify before visit)",
+  "hours_today": "1 PM – 5 PM",
+  "visit_time": "1 hour",
+  "best_for": "Train enthusiasts, families",
+  "tagline": "Portland's historic steam and diesel locomotives, next door to OMSI.",
+  "description": "Opened in 2012 just south of OMSI, the Oregon Rail Heritage Center houses the City of Portland's historic locomotive collection, including the operational SP 4449 and SP&S 700 steam engines. Vintage trolley rides on the adjacent Willamette Shore line run seasonally.",
+  "highlights": [
+    {
+      "location": "Main Enginehouse",
+      "item": "Southern Pacific 4449, a Lima 4-8-4 'Daylight' locomotive"
+    },
+    {
+      "location": "Main Enginehouse",
+      "item": "Spokane, Portland & Seattle 700, a Baldwin 4-8-4 on the National Register"
+    },
+    {
+      "location": "Shop",
+      "item": "OR&N 197, a 1905 Baldwin 4-6-2 under restoration"
+    }
+  ],
+  "distance_landmark": "Directly south of OMSI on the east bank",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 8,
+  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Nickel_Plate_Road_Alco_RSD-5_No._324_at_the_Oregon_Rail_Heritage_Center_-_May_2013_-_01.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Rail_Heritage_Center_with_UP_caboose_in_front_%282016%29.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Oregon Rail Heritage Center"
+}

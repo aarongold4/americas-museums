@@ -1,0 +1,17 @@
+{
+  "name": "Oregon Maritime Museum",
+  "city": "Portland",
+  "state": "OR",
+  "address": "Foot of SW Pine St at Tom McCall Waterfront Park, Portland, OR 97204",
+  "lat": 45.52028,
+  "lng": -122.66972,
+  "discipline": "Specialized",
+  "best_for": "Maritime history, unique boat-based museum",
+  "tagline": "A museum aboard the last steam-powered sternwheel tug built in the U.S.",
+  "description": "The Oregon Maritime Museum is housed aboard the steam sternwheeler Portland, moored on the Willamette at Waterfront Park between the Morrison and Burnside bridges. Built in 1947 by Northwest Marine Iron Works, the Portland is believed to be the last steam-powered sternwheel tug built in the United States and is listed on the National Register of Historic Places.",
+  "distance_landmark": "At the Willamette River seawall in downtown Waterfront Park",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 9
+}

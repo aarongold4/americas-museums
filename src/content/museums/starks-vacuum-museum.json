@@ -1,0 +1,27 @@
+{
+  "name": "Stark's Vacuum Museum",
+  "city": "Portland",
+  "state": "OR",
+  "address": "107 NE Grand Ave, Portland, OR 97232",
+  "lat": 45.52392,
+  "lng": -122.66099,
+  "discipline": "Specialized",
+  "admission_from": 0,
+  "admission_text": "free",
+  "visit_time": "20–30 minutes",
+  "best_for": "Oddities seekers, design history buffs",
+  "tagline": "Over 100 vacuum cleaners from the late 1800s to the 1960s — inside a working vacuum store.",
+  "description": "Tucked into a corner of Stark's Vacuums on NE Grand, this free museum displays more than 100 vacuum cleaners dating from the late 1800s through the 1960s. Highlights include a 1930s cardboard model, a ceiling-mounted Duntley Pneumatic, an Electrolux on runners, and several hand-pumped vacuums.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free — the museum lives inside the Stark's Vacuums retail store."
+    }
+  ],
+  "distance_landmark": "Inside Stark's Vacuums on the Central Eastside",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 12
+}

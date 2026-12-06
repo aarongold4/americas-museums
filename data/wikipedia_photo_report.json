@@ -1161,5 +1161,124 @@
     "status": "needs_manual",
     "name": "Texas Capitol Visitors Center",
     "note": "No Wikipedia article or Commons category found; needs manual swap"
+  },
+  "oregon-maritime-museum": {
+    "status": "no_lead_image",
+    "name": "Oregon Maritime Museum",
+    "article": "Portland (sternwheeler)"
+  },
+  "architectural-heritage-center": {
+    "status": "no_lead_image",
+    "name": "Architectural Heritage Center",
+    "article": "Architectural Heritage Center"
+  },
+  "oregon-museum-of-science-and-industry": {
+    "status": "ok_fallback",
+    "name": "Oregon Museum of Science and Industry",
+    "article": "Wikimedia Commons: 'Oregon Museum of Science and Industry'",
+    "hero": "https://commons.wikimedia.org/wiki/Special:FilePath/OMSI_entrance_outside_-_Portland%2C_Oregon.JPG?width=800",
+    "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_93630c1149864fdad94962145a6c270c.jpg?width=800",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_29e4feb66049c0248105cf120a6c678d.jpg?width=800",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_d43df0d90f1ef630d169f9d1dc430ca6.jpg?width=800"
+    ]
+  },
+  "portland-chinatown-museum": {
+    "status": "ok",
+    "name": "Portland Chinatown Museum",
+    "article": "Portland Chinatown Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg/1280px-Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?width=800"
+    ]
+  },
+  "starks-vacuum-museum": {
+    "status": "no_lead_image",
+    "name": "Stark's Vacuum Museum",
+    "article": "Stark's Vacuums"
+  },
+  "pittock-mansion": {
+    "status": "ok",
+    "name": "Pittock Mansion",
+    "article": "Pittock Mansion",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rear_of_Pittock_Mansion.jpeg/1280px-Rear_of_Pittock_Mansion.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Interior_of_the_Pittock_Mansion_%281%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Portland_from_Pittock_Mansion_October_2019_001.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Rear_of_Pittock_Mansion.jpeg?width=800"
+    ]
+  },
+  "japanese-american-museum-of-oregon": {
+    "status": "ok_fallback",
+    "name": "Japanese American Museum of Oregon",
+    "article": "Wikimedia Commons: 'Japanese American Museum of Oregon'",
+    "hero": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Congregation_of_the_Japanese_Methodist_Episcopal_Mission._Portland%2C_Oregon%2C_1903.jpg?width=800",
+    "gallery": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Railroad_Camp%2C_Masaburo_Matsushima_%28sitting_center%29._Location_unknown%2C_ca._1895._%28Courtesy_of_Y._Matsushima%2C_Japanese_American_National_Museum_%2892.200.6%29%29.jpg?width=800",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Buddhist_Church_at_N.W._10th_near_Everett_Honoring_Daika_Sonyu_Ohtani_from_Japan_Portland%2C_Oregon%2C_ca._1925.jpg?width=800",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Postcard_to_Roy_Fukuda_from_Y._Koda._Portland%2C_Oregon%2C_1914.jpg?width=800"
+    ]
+  },
+  "oregon-jewish-museum-and-center-for-holocaust-education": {
+    "status": "ok_fallback",
+    "name": "Oregon Jewish Museum and Center for Holocaust Education",
+    "article": "Oregon Jewish Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg/1280px-Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_4.jpg?width=800"
+    ]
+  },
+  "world-forestry-center-discovery-museum": {
+    "status": "ok",
+    "name": "World Forestry Center Discovery Museum",
+    "article": "World Forestry Center",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pdx_washpark_forestrycentermainentrance.jpeg/1280px-Pdx_washpark_forestrycentermainentrance.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Locomotive_%22Peggy%22_at_the_World_Forestry_Center-Discovery_Museum_in_Washington_Park%2C_Oregon_-_November_2014_-_01.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/World_Forestry_Center.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Forestry_Building_at_Lewis_and_Clark_Exposition.JPG?width=800"
+    ]
+  },
+  "portland-art-museum": {
+    "status": "ok",
+    "name": "Portland Art Museum",
+    "article": "Portland Art Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg/1280px-Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_Mark_Building_-_Oregon.JPG?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_interior_%28September_2013%29_-_1.JPG?width=800"
+    ]
+  },
+  "oregon-historical-society-museum": {
+    "status": "ok",
+    "name": "Oregon Historical Society Museum",
+    "article": "Oregon Historical Society",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/OregonHistoricalSociety1845Logo.png/1280px-OregonHistoricalSociety1845Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Sovereign_Hotel_Oregon_Historical_Society_-_Portland_Oregon.jpg?width=800"
+    ]
+  },
+  "portland-police-museum": {
+    "status": "ok",
+    "name": "Portland Police Museum",
+    "article": "Portland Police Museum",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Museum_btn.png?width=800"
+    ]
+  },
+  "oregon-rail-heritage-center": {
+    "status": "ok",
+    "name": "Oregon Rail Heritage Center",
+    "article": "Oregon Rail Heritage Center",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/6/67/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Nickel_Plate_Road_Alco_RSD-5_No._324_at_the_Oregon_Rail_Heritage_Center_-_May_2013_-_01.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Rail_Heritage_Center_with_UP_caboose_in_front_%282016%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?width=800"
+    ]
   }
 }

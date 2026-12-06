@@ -1,0 +1,49 @@
+{
+  "name": "Tennessee State Museum",
+  "short_name": "TN State Museum",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "1000 Rosa L. Parks Blvd, Nashville, TN 37208",
+  "lat": 36.1725,
+  "lng": -86.79,
+  "discipline": "History",
+  "founded": 1937,
+  "admission_from": 0,
+  "admission_text": "free",
+  "visit_time": "2 hours",
+  "best_for": "Tennessee history, families, free-day travelers",
+  "tagline": "Free state history museum covering Tennessee from prehistory through the 20th century, with Civil War flags, uniforms and weapons.",
+  "description": "Founded in 1937 and moved in October 2018 to a purpose-built facility at Bicentennial Capitol Mall, the Tennessee State Museum tells the state's story from prehistory onward, free of charge. Its holdings include a nationally significant Civil War collection and a hands-on children's gallery.",
+  "highlights": [
+    {
+      "location": "Main chronological galleries",
+      "item": "Tennessee Time Tunnel walk-through history of the state"
+    },
+    {
+      "location": "Civil War galleries",
+      "item": "Collection of Civil War uniforms, battle flags and weapons"
+    },
+    {
+      "location": "Family wing",
+      "item": "Hands-on children's gallery and digital learning center"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is always free."
+    }
+  ],
+  "distance_landmark": "North end of Bicentennial Capitol Mall",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 6,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/New_Tennessee_State_Museum.jpg/1280px-New_Tennessee_State_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/New_Tennessee_State_Museum.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Tennessee_State_Museum_2022i.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Tennessee State Museum"
+}

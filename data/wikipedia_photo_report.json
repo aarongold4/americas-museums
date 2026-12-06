@@ -1161,5 +1161,152 @@
     "status": "needs_manual",
     "name": "Texas Capitol Visitors Center",
     "note": "No Wikipedia article or Commons category found; needs manual swap"
+  },
+  "cheekwood-estate-and-gardens": {
+    "status": "ok",
+    "name": "Cheekwood Estate and Gardens",
+    "article": "Cheekwood Botanical Garden and Museum of Art",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/WTN_PeepHoles_082.JPG/1280px-WTN_PeepHoles_082.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Polemonium_reptans_2009.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Reverie_%28Young_Woman_with_Violin_and_Rose%29_by_Theodore_Robinson.png?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/WTN_PeepHoles_082.JPG?width=800"
+    ]
+  },
+  "the-hermitage": {
+    "status": "ok",
+    "name": "The Hermitage",
+    "article": "The Hermitage (Nashville, Tennessee)",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Hermitage_by_Jim_Bowen.jpg/1280px-The_Hermitage_by_Jim_Bowen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/EnslavedMemorialFlowerLaying-Hermitage.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_Tornado_Damage_1998.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_plantation_stamp.JPG?width=800"
+    ]
+  },
+  "johnny-cash-museum": {
+    "status": "ok",
+    "name": "Johnny Cash Museum",
+    "article": "Johnny Cash Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Johnny_Cash_Museum%2C_Nashville.JPG/1280px-Johnny_Cash_Museum%2C_Nashville.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Johnny_Cash_Museum%2C_Nashville.JPG?width=800"
+    ]
+  },
+  "belmont-mansion": {
+    "status": "ok",
+    "name": "Belmont Mansion",
+    "article": "Belmont Mansion (Tennessee)",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mansion_Front_2010.JPG/1280px-Mansion_Front_2010.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Entry_Hall%2C_Belmont_Mansion%2C_Nashville._Nov._2025.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Belmont_Principal_Bedroom.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Belmont_library_with_uniforms_on_chairs.jpg?width=800"
+    ]
+  },
+  "musicians-hall-of-fame-and-museum": {
+    "status": "ok_manual",
+    "name": "Musicians Hall of Fame and Museum",
+    "article": "Musicians Hall of Fame and Museum",
+    "hero": "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800"
+    ]
+  },
+  "country-music-hall-of-fame-and-museum": {
+    "status": "ok",
+    "name": "Country Music Hall of Fame and Museum",
+    "article": "Country Music Hall of Fame and Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Country_Music_Hall_of_Fame_2022a.jpg/1280px-Country_Music_Hall_of_Fame_2022a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_and_Museum_Rotunda.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Inside_Country_Music_Hall_of_Fame_and_museum_Exibits.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_2022a.jpg?width=800"
+    ]
+  },
+  "patsy-cline-museum": {
+    "status": "ok",
+    "name": "Patsy Cline Museum",
+    "article": "Patsy Cline Museum",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Patsy_Cline_at_the_Mint_Casino_in_Las_Vegas%2C_Nevada._Circa_1962.jpg?width=800"
+    ]
+  },
+  "tennessee-state-museum": {
+    "status": "ok",
+    "name": "Tennessee State Museum",
+    "article": "Tennessee State Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/New_Tennessee_State_Museum.jpg/1280px-New_Tennessee_State_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/New_Tennessee_State_Museum.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Tennessee_State_Museum_2022i.jpg?width=800"
+    ]
+  },
+  "frist-art-museum": {
+    "status": "ok",
+    "name": "Frist Art Museum",
+    "article": "Frist Art Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Frist_Art_Museum.jpg/1280px-Frist_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Frist_Art_Museum.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/U.S._Post_Office_-_Nashville_02.jpg?width=800"
+    ]
+  },
+  "adventure-science-center": {
+    "status": "no_lead_image",
+    "name": "Adventure Science Center",
+    "article": "Adventure Science Center"
+  },
+  "belle-meade-historic-site-and-winery": {
+    "status": "ok",
+    "name": "Belle Meade Historic Site and Winery",
+    "article": "Belle Meade Plantation",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/6/62/Belle_Meade_Plantation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation_during_snowstorm_on_January_22%2C_2016.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_horse_gravestone.JPG?width=800"
+    ]
+  },
+  "lane-motor-museum": {
+    "status": "ok",
+    "name": "Lane Motor Museum",
+    "article": "Lane Motor Museum",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lane_Motor_Museum.jpg/1280px-Lane_Motor_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Lane_Motor_Museum.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Line_of_four_Micro_Cars_%28Lane_Motor_Museum%29.jpg?width=800"
+    ]
+  },
+  "the-parthenon": {
+    "status": "ok",
+    "name": "The Parthenon",
+    "article": "Parthenon (Nashville)",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Parthenon_Nashville.png/1280px-Parthenon_Nashville.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Nashville_Parthenon_at_night_at_night_2024.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Parthenon_Nashville.png?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Statues_%28center%29_at_Parthenon%2C_Nashville%2C_TN%2C_US.jpg?width=800"
+    ]
+  },
+  "national-museum-of-african-american-music": {
+    "status": "ok",
+    "name": "National Museum of African American Music",
+    "article": "National Museum of African American Music",
+    "hero": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg/1280px-National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": []
+  },
+  "travellers-rest-historic-house-museum": {
+    "status": "ok",
+    "name": "Travellers Rest Historic House Museum",
+    "article": "Travellers Rest (Nashville, Tennessee)",
+    "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg/1280px-Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://en.wikipedia.org/wiki/Special:FilePath/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?width=800",
+      "https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800"
+    ]
   }
 }

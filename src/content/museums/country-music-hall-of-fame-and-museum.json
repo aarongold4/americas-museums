@@ -1,0 +1,48 @@
+{
+  "name": "Country Music Hall of Fame and Museum",
+  "short_name": "Country Music Hall of Fame",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "222 Rep. John Lewis Way S, Nashville, TN 37203",
+  "lat": 36.15806,
+  "lng": -86.77611,
+  "discipline": "Specialized",
+  "founded": 1967,
+  "visit_time": "2–3 hours",
+  "best_for": "Country-music fans, music history",
+  "tagline": "The Smithsonian of country music: plaques for every inductee, Hank Williams' Nudie suit, and the Hatch Show Print letterpress shop.",
+  "description": "Chartered in 1964 and opened in 1967, the museum preserves and interprets the history of country music through its core 'Sing Me Back Home: A Journey Through Country Music' exhibition. Its downtown building, opened in 2001 and expanded in 2014, houses the Hall of Fame Rotunda, the ACM Gallery, and the working Hatch Show Print letterpress shop.",
+  "highlights": [
+    {
+      "location": "Hall of Fame Rotunda",
+      "item": "Plaques for every inductee since 1961, with Thomas Hart Benton's mural 'The Sources of Country Music'"
+    },
+    {
+      "location": "Core exhibition",
+      "item": "'Sing Me Back Home: A Journey Through Country Music'"
+    },
+    {
+      "location": "On-site shop",
+      "item": "Hatch Show Print working letterpress poster shop"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "COMBO",
+      "tone": "info",
+      "text": "Add-on guided tour of historic RCA Studio B on Music Row is sold through the museum."
+    }
+  ],
+  "distance_landmark": "Downtown, across from Bridgestone Arena",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 1,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Country_Music_Hall_of_Fame_2022a.jpg/1280px-Country_Music_Hall_of_Fame_2022a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_and_Museum_Rotunda.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Inside_Country_Music_Hall_of_Fame_and_museum_Exibits.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_2022a.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Country Music Hall of Fame and Museum"
+}

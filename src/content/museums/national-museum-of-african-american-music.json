@@ -1,0 +1,36 @@
+{
+  "name": "National Museum of African American Music",
+  "short_name": "NMAAM",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "510 Broadway, Nashville, TN 37203",
+  "lat": 36.15917,
+  "lng": -86.77889,
+  "discipline": "Specialized",
+  "founded": 2021,
+  "visit_time": "1.5–2 hours",
+  "best_for": "Music history fans, first-time Nashville visitors",
+  "tagline": "The only museum dedicated to the full breadth of Black musical genres, from African roots through gospel, blues, jazz, R&B and hip-hop.",
+  "description": "Opened to the public in January 2021 inside the Fifth + Broadway development, NMAAM traces more than 50 musical genres rooted in or influenced by African Americans. Its signature 'Rivers of Rhythm' corridor branches into five chronological galleries after an introductory film in the Roots Theater.",
+  "highlights": [
+    {
+      "location": "Central corridor",
+      "item": "Rivers of Rhythm interactive touchscreen table"
+    },
+    {
+      "location": "Introductory theater",
+      "item": "Roots Theater immersive film on West and Central African musical origins"
+    },
+    {
+      "location": "Religious music gallery",
+      "item": "Wade in the Water gallery (spirituals through 1960s gospel)"
+    }
+  ],
+  "distance_landmark": "Downtown, at Fifth + Broadway",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 5,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg/1280px-National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "photo_credit": "via Wikipedia / National Museum of African American Music"
+}

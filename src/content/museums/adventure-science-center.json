@@ -1,0 +1,30 @@
+{
+  "name": "Adventure Science Center",
+  "short_name": "Adventure Science Center",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "800 Fort Negley Blvd, Nashville, TN 37203",
+  "lat": 36.14677,
+  "lng": -86.77546,
+  "discipline": "Science",
+  "founded": 1945,
+  "visit_time": "2–3 hours",
+  "best_for": "Families with kids, planetarium-goers",
+  "tagline": "Nashville's hands-on science museum: 175+ interactive exhibits, a 75-foot Adventure Tower, and the Sudekum Planetarium.",
+  "description": "Founded in 1945 and located on the slope beneath Fort Negley just south of downtown, Adventure Science Center has more than 175 hands-on exhibits across biology, physics, perception and more. It is also home to the Sudekum Planetarium and the climbable six-story Adventure Tower.",
+  "highlights": [
+    {
+      "location": "Central atrium",
+      "item": "75-foot Adventure Tower"
+    },
+    {
+      "location": "Planetarium wing",
+      "item": "Sudekum Planetarium dome shows"
+    }
+  ],
+  "distance_landmark": "Beneath Fort Negley, south of downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 10
+}

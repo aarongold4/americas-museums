@@ -1,0 +1,48 @@
+{
+  "name": "Patsy Cline Museum",
+  "short_name": "Patsy Cline Museum",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "119 3rd Ave S, Nashville, TN 37201",
+  "lat": 36.1609,
+  "lng": -86.77861,
+  "discipline": "Specialized",
+  "founded": 2017,
+  "hours_summary": "Open daily except Thanksgiving and Christmas",
+  "visit_time": "1 hour",
+  "best_for": "Classic country fans, Patsy Cline fans",
+  "tagline": "Costumes, letters and household artifacts tracing Patsy Cline from Winchester, Virginia to her 1963 Nashville plane-crash death.",
+  "description": "Opened April 7, 2017 on the second floor above the Johnny Cash Museum, the Patsy Cline Museum collects the largest public display of Cline artifacts in the country. Highlights include stage costumes, handwritten letters, a recreated Nashville dining room, and a working Norge refrigerator from her home.",
+  "highlights": [
+    {
+      "location": "Costume gallery",
+      "item": "Sequined dress worn at Cline's 1962 Mint Casino shows in Las Vegas"
+    },
+    {
+      "location": "Memorabilia gallery",
+      "item": "Elgin watch she was wearing at the time of her death"
+    },
+    {
+      "location": "Home recreation",
+      "item": "Recreated Nashville dining room with her Filter Queen vacuum"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "COMBO",
+      "tone": "info",
+      "text": "Shares a building with the Johnny Cash Museum — combo tickets are typically available."
+    }
+  ],
+  "distance_landmark": "Above the Johnny Cash Museum on 3rd Ave S",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 14,
+  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Patsy_Cline_at_the_Mint_Casino_in_Las_Vegas%2C_Nevada._Circa_1962.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Patsy Cline Museum"
+}

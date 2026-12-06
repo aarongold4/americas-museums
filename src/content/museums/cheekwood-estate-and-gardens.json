@@ -1,0 +1,44 @@
+{
+  "name": "Cheekwood Estate and Gardens",
+  "short_name": "Cheekwood",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "1200 Forrest Park Dr, Nashville, TN 37205",
+  "lat": 36.08667,
+  "lng": -86.87389,
+  "discipline": "Art",
+  "founded": 1960,
+  "visit_time": "2–3 hours",
+  "best_for": "Garden lovers, families, art visitors, seasonal festivals",
+  "tagline": "A 1929 Georgian-style Cheek family estate reopened in 1960 as a 55-acre botanical garden and art museum.",
+  "description": "The 30,000-square-foot Georgian mansion was built in 1929 for the Maxwell House coffee heirs Leslie and Mabel Cheek and opened to the public in 1960 as a botanical garden and art museum. Today it combines formal gardens, woodland trails, the historic mansion and rotating art exhibitions on one of Nashville's most-visited cultural campuses.",
+  "highlights": [
+    {
+      "location": "Estate house",
+      "item": "1929 Georgian-style Cheekwood mansion"
+    },
+    {
+      "location": "Grounds",
+      "item": "55-acre botanical garden and sculpture trail"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "SEASONAL",
+      "tone": "info",
+      "text": "Signature seasonal events include Cheekwood in Bloom (spring tulips), Cheekwood Harvest, and Holiday LIGHTS."
+    }
+  ],
+  "distance_landmark": "Belle Meade area, southwest of downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 7,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/WTN_PeepHoles_082.JPG/1280px-WTN_PeepHoles_082.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Polemonium_reptans_2009.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Reverie_%28Young_Woman_with_Violin_and_Rose%29_by_Theodore_Robinson.png?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/WTN_PeepHoles_082.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Cheekwood Botanical Garden and Museum of Art"
+}

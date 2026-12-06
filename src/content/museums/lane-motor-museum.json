@@ -1,0 +1,47 @@
+{
+  "name": "Lane Motor Museum",
+  "short_name": "Lane Motor Museum",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "702 Murfreesboro Pike, Nashville, TN 37210",
+  "lat": 36.14026,
+  "lng": -86.73421,
+  "discipline": "Specialized",
+  "founded": 2002,
+  "visit_time": "1.5–2 hours",
+  "best_for": "Car and engineering enthusiasts, quirky-museum fans",
+  "tagline": "One of the largest collections of European cars in North America — microcars, amphibious vehicles, three-wheelers and a wall of Czech Tatras.",
+  "description": "Founded by Jeff Lane as a 501(c)(3) non-profit in October 2002, the Lane Motor Museum occupies the former Sunbeam Bread factory and specializes in European, Asian and unusual American vehicles that other museums overlook. The collection includes microcars, propeller-driven and amphibious vehicles, military vehicles and one of the world's largest holdings of Tatra automobiles.",
+  "highlights": [
+    {
+      "location": "Main floor",
+      "item": "European microcars and three-wheelers"
+    },
+    {
+      "location": "Main floor",
+      "item": "Collection of Czech Tatra automobiles"
+    },
+    {
+      "location": "Basement Vault",
+      "item": "Weekend-only guided tours of the storage vault"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "The Vault tour of the basement storage collection is offered on weekends only."
+    }
+  ],
+  "distance_landmark": "Southeast of downtown on Murfreesboro Pike",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 12,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lane_Motor_Museum.jpg/1280px-Lane_Motor_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Lane_Motor_Museum.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Line_of_four_Micro_Cars_%28Lane_Motor_Museum%29.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Lane Motor Museum"
+}

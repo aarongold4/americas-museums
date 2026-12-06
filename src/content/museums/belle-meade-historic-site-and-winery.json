@@ -1,0 +1,41 @@
+{
+  "name": "Belle Meade Historic Site and Winery",
+  "short_name": "Belle Meade",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "5025 Harding Pike, Nashville, TN 37205",
+  "lat": 36.10556,
+  "lng": -86.865,
+  "discipline": "History",
+  "founded": 1807,
+  "visit_time": "1.5–2 hours",
+  "best_for": "Horse-racing history fans, winery visitors, history buffs",
+  "tagline": "The 1853 Greek Revival mansion of the Harding and Jackson families, built on the land that produced Thoroughbred sire Bonnie Scotland.",
+  "description": "Founded in 1807 and expanded into the 1853 Greek Revival mansion that stands today, Belle Meade was one of the most famous Thoroughbred horse-breeding farms in 19th-century America. Now a 30-acre museum complex, it includes the mansion, original outbuildings, the on-site Belle Meade Winery, and the Belle Meade Meat and Three restaurant.",
+  "highlights": [
+    {
+      "location": "Main house",
+      "item": "1853 Greek Revival mansion"
+    },
+    {
+      "location": "Harding-Jackson outbuildings",
+      "item": "Original carriage house, dairy, smokehouse and slave cabin"
+    },
+    {
+      "location": "Visitor complex",
+      "item": "Belle Meade Winery (Nashville's first winery)"
+    }
+  ],
+  "distance_landmark": "West Nashville, Harding Pike",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 9,
+  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Belle_Meade_Plantation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation_during_snowstorm_on_January_22%2C_2016.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_horse_gravestone.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Belle Meade Plantation"
+}

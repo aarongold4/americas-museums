@@ -1,0 +1,40 @@
+{
+  "name": "Johnny Cash Museum",
+  "short_name": "Johnny Cash Museum",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "119 3rd Ave S, Nashville, TN 37201",
+  "lat": 36.16111,
+  "lng": -86.77583,
+  "discipline": "Specialized",
+  "founded": 2013,
+  "hours_summary": "Open daily except Thanksgiving and Christmas",
+  "visit_time": "1–1.5 hours",
+  "best_for": "Johnny Cash fans, Sun Records fans",
+  "tagline": "The world's largest Johnny Cash collection, from the 'I Walk the Line' gold record to a wall of Cash's Martin guitars.",
+  "description": "Opened in May 2013 by Bill and Shannon Miller, this downtown museum holds the largest and most comprehensive collection of Cash artifacts in the world. Exhibits trace his career from Sun Records through his Folsom and San Quentin prison concerts to the 'Hurt' video that closes the visit.",
+  "highlights": [
+    {
+      "location": "Sun Records section",
+      "item": "Artifacts from Cash, Elvis, Jerry Lee Lewis, Roy Orbison, and Carl Perkins"
+    },
+    {
+      "location": "Memorabilia wall",
+      "item": "Gold record for 'I Walk the Line'"
+    },
+    {
+      "location": "Film room",
+      "item": "Final 'Hurt' music video installation"
+    }
+  ],
+  "distance_landmark": "Downtown, half a block off Broadway",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 4,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Johnny_Cash_Museum%2C_Nashville.JPG/1280px-Johnny_Cash_Museum%2C_Nashville.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Johnny_Cash_Museum%2C_Nashville.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Johnny Cash Museum"
+}

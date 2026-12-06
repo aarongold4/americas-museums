@@ -1,0 +1,25 @@
+{
+  "name": "Musicians Hall of Fame and Museum",
+  "short_name": "Musicians Hall of Fame",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "401 Gay St, Nashville, TN 37219",
+  "lat": 36.16694,
+  "lng": -86.78083,
+  "discipline": "Specialized",
+  "founded": 2006,
+  "visit_time": "1–1.5 hours",
+  "best_for": "Music-industry fans, session-musician aficionados",
+  "tagline": "The only museum honoring the session players and side musicians behind the hits, across every genre and instrument.",
+  "description": "Founded in 2006, the Musicians Hall of Fame and Museum recognizes session players and side musicians across all genres and instruments. Since 2013 it has been located in the lower level of the Nashville Municipal Auditorium downtown; inductees are nominated by American Federation of Musicians members and other industry professionals.",
+  "distance_landmark": "Inside the Nashville Municipal Auditorium, downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 13,
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Musicians Hall of Fame and Museum"
+}

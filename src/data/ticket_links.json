@@ -15,6 +15,10 @@
     "url": "https://www.getyourguide.com/s/?q=APEX+Museum+Atlanta",
     "network": "getyourguide-search"
   },
+  "architectural-heritage-center": {
+    "url": "https://www.getyourguide.com/s/?q=Architectural+Heritage+Center+Portland",
+    "network": "getyourguide-search"
+  },
   "art-institute-of-chicago": {
     "url": "https://www.getyourguide.com/s/?q=Art+Institute+of+Chicago+Chicago",
     "network": "getyourguide-search"
@@ -183,6 +187,10 @@
     "url": "https://www.getyourguide.com/s/?q=Isabella+Stewart+Gardner+Museum+Boston",
     "network": "getyourguide-search"
   },
+  "japanese-american-museum-of-oregon": {
+    "url": "https://www.getyourguide.com/s/?q=Japanese+American+Museum+of+Oregon+Portland",
+    "network": "getyourguide-search"
+  },
   "jimmy-carter-presidential-library-and-museum": {
     "url": "https://www.getyourguide.com/s/?q=Jimmy+Carter+Presidential+Library+and+Museum+Atlanta",
     "network": "getyourguide-search"
@@ -335,6 +343,26 @@
     "url": "https://www.getyourguide.com/s/?q=Norton+Simon+Museum+Los+Angeles",
     "network": "getyourguide-search"
   },
+  "oregon-historical-society-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Oregon+Historical+Society+Museum+Portland",
+    "network": "getyourguide-search"
+  },
+  "oregon-jewish-museum-and-center-for-holocaust-education": {
+    "url": "https://www.getyourguide.com/s/?q=Oregon+Jewish+Museum+and+Center+for+Holocaust+Education+Portland",
+    "network": "getyourguide-search"
+  },
+  "oregon-maritime-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Oregon+Maritime+Museum+Portland",
+    "network": "getyourguide-search"
+  },
+  "oregon-museum-of-science-and-industry": {
+    "url": "https://www.getyourguide.com/s/?q=Oregon+Museum+of+Science+and+Industry+Portland",
+    "network": "getyourguide-search"
+  },
+  "oregon-rail-heritage-center": {
+    "url": "https://www.getyourguide.com/s/?q=Oregon+Rail+Heritage+Center+Portland",
+    "network": "getyourguide-search"
+  },
   "pacific-science-center": {
     "url": "https://www.getyourguide.com/s/?q=Pacific+Science+Center+Seattle",
     "network": "getyourguide-search"
@@ -359,8 +387,24 @@
     "url": "https://www.getyourguide.com/s/?q=Phillips+Collection+Washington",
     "network": "getyourguide-search"
   },
+  "pittock-mansion": {
+    "url": "https://www.getyourguide.com/s/?q=Pittock+Mansion+Portland",
+    "network": "getyourguide-search"
+  },
   "please-touch-museum": {
     "url": "https://www.getyourguide.com/s/?q=Please+Touch+Museum+Philadelphia",
+    "network": "getyourguide-search"
+  },
+  "portland-art-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Portland+Art+Museum+Portland",
+    "network": "getyourguide-search"
+  },
+  "portland-chinatown-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Portland+Chinatown+Museum+Portland",
+    "network": "getyourguide-search"
+  },
+  "portland-police-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Portland+Police+Museum+Portland",
     "network": "getyourguide-search"
   },
   "rodin-museum": {
@@ -389,6 +433,10 @@
   },
   "solomon-r-guggenheim-museum": {
     "url": "https://www.getyourguide.com/s/?q=Solomon+R.+Guggenheim+Museum+New+York",
+    "network": "getyourguide-search"
+  },
+  "starks-vacuum-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Stark%27s+Vacuum+Museum+Portland",
     "network": "getyourguide-search"
   },
   "tenement-museum": {
@@ -421,6 +469,10 @@
   },
   "wing-luke-museum": {
     "url": "https://www.getyourguide.com/s/?q=Wing+Luke+Museum+Seattle",
+    "network": "getyourguide-search"
+  },
+  "world-forestry-center-discovery-museum": {
+    "url": "https://www.getyourguide.com/s/?q=World+Forestry+Center+Discovery+Museum+Portland",
     "network": "getyourguide-search"
   },
   "world-of-coca-cola": {

@@ -1,0 +1,28 @@
+{
+  "name": "Architectural Heritage Center",
+  "short_name": "AHC",
+  "city": "Portland",
+  "state": "OR",
+  "address": "701 SE Grand Ave, Portland, OR 97214",
+  "lat": 45.51863,
+  "lng": -122.66068,
+  "discipline": "Specialized",
+  "founded": 2005,
+  "hours_summary": "Thu–Sat 11 AM – 5 PM (verify before visit)",
+  "hours_today": "11 AM – 5 PM",
+  "visit_time": "1 hour",
+  "best_for": "Historic architecture, salvage, Povey Brothers art glass",
+  "tagline": "A museum of Portland architectural salvage in the restored West's Block.",
+  "description": "Run by the Bosco-Milligan Foundation, the Architectural Heritage Center occupies the restored 1880s West's Block on SE Grand. Its galleries display salvaged pieces of Portland buildings — stained glass, hardware, doors, light fixtures, and tiles — with a special focus on the Povey Brothers Studio art glass that defined turn-of-the-century Portland interiors.",
+  "highlights": [
+    {
+      "location": "Main Galleries",
+      "item": "Povey Brothers Studio stained glass collection"
+    }
+  ],
+  "distance_landmark": "On SE Grand in the Central Eastside",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 11
+}

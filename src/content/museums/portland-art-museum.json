@@ -1,0 +1,57 @@
+{
+  "name": "Portland Art Museum",
+  "short_name": "PAM",
+  "city": "Portland",
+  "state": "OR",
+  "address": "1219 SW Park Ave, Portland, OR 97205",
+  "lat": 45.51621,
+  "lng": -122.68352,
+  "discipline": "Art",
+  "founded": 1892,
+  "admission_from": 27,
+  "admission_text": "general admission (17 and under free)",
+  "hours_summary": "Tue–Sun 10 AM – 5 PM · closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Art lovers, Native American and Pacific Northwest art",
+  "tagline": "The Pacific Northwest's oldest art museum, on the South Park Blocks downtown.",
+  "description": "Founded in 1892, the Portland Art Museum is the oldest art museum in the Pacific Northwest and one of the oldest in the United States. Its campus spans the Main Building (1932) and the former Masonic temple known as the Mark Building, linked by the Mark Rothko Pavilion that opened as part of the 2025 expansion.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Free admission for everyone 10 AM – 7 PM on the first Thursday of each month."
+    },
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Children 17 and under are always free with a ticketed adult."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Jubitz Center",
+      "item": "Six floors of modern and contemporary art in the Mark Building"
+    },
+    {
+      "location": "Hoffman Wing",
+      "item": "Center for Native American Art and Schnitzer Center for Northwest Art"
+    },
+    {
+      "location": "Gilkey Center",
+      "item": "Center for Graphic Arts (works on paper)"
+    }
+  ],
+  "distance_landmark": "On the South Park Blocks, downtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 1,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg/1280px-Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_Mark_Building_-_Oregon.JPG?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_interior_%28September_2013%29_-_1.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Portland Art Museum"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Portland Chinatown Museum",
+  "city": "Portland",
+  "state": "OR",
+  "address": "127 NW 3rd Ave, Portland, OR 97209",
+  "lat": 45.52428,
+  "lng": -122.67367,
+  "discipline": "History",
+  "founded": 2018,
+  "best_for": "Chinese American history, Old Town walking tours",
+  "tagline": "The story of Portland's Chinese immigrant community in historic Old Town Chinatown.",
+  "description": "Opened in 2018 in Portland's historic Old Town Chinatown, the Portland Chinatown Museum documents the experience of Chinese immigrants to Portland and the Pacific Northwest and shows work by contemporary Asian American artists. Docent-led tours of the neighborhood can be arranged by reservation.",
+  "distance_landmark": "In Old Town Chinatown near the Chinatown Gate",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 10,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg/1280px-Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Portland Chinatown Museum"
+}

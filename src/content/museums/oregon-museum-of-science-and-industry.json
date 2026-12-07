@@ -1,0 +1,57 @@
+{
+  "name": "Oregon Museum of Science and Industry",
+  "short_name": "OMSI",
+  "city": "Portland",
+  "state": "OR",
+  "address": "1945 SE Water Ave, Portland, OR 97214",
+  "lat": 45.50833,
+  "lng": -122.66556,
+  "discipline": "Science",
+  "founded": 1944,
+  "admission_from": 26,
+  "admission_text": "general museum admission (ages 14+)",
+  "hours_summary": "Tue–Sun 9:30 AM – 5:30 PM (Sat to 7 PM) · closed Mon",
+  "hours_today": "9:30 AM – 5:30 PM",
+  "visit_time": "3–4 hours",
+  "best_for": "Families, hands-on science, submarine tours",
+  "tagline": "Hands-on science on the Willamette, with a real submarine docked out front.",
+  "description": "OMSI is a hands-on science museum on the east bank of the Willamette River, founded in 1944. The campus includes the Kendall Planetarium, the large-format Empirical Theater, and the USS Blueback (SS-581) submarine, moored alongside and open for guided tours.",
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "The USS Blueback submarine tour is ticketed separately from general admission."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Saturdays stay open until 7 PM; most other days close at 5:30 PM."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Riverfront Pier",
+      "item": "USS Blueback submarine (SS-581), the Navy's last diesel-electric fast-attack sub"
+    },
+    {
+      "location": "Kendall Planetarium",
+      "item": "Astronomy shows and laser light shows"
+    },
+    {
+      "location": "Empirical Theater",
+      "item": "Four-story large-format screen"
+    }
+  ],
+  "distance_landmark": "East bank of the Willamette, just south of the Tilikum Crossing",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 2,
+  "hero_image": "https://commons.wikimedia.org/wiki/Special:FilePath/OMSI_entrance_outside_-_Portland%2C_Oregon.JPG?width=800",
+  "gallery_images": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_93630c1149864fdad94962145a6c270c.jpg?width=800",
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_29e4feb66049c0248105cf120a6c678d.jpg?width=800",
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_d43df0d90f1ef630d169f9d1dc430ca6.jpg?width=800"
+  ],
+  "photo_credit": "via Wikimedia Commons: 'Oregon Museum of Science and Industry'"
+}

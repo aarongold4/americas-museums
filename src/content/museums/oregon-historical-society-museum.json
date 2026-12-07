@@ -1,0 +1,41 @@
+{
+  "name": "Oregon Historical Society Museum",
+  "short_name": "OHS",
+  "city": "Portland",
+  "state": "OR",
+  "address": "1200 SW Park Ave, Portland, OR 97205",
+  "lat": 45.5159,
+  "lng": -122.68219,
+  "discipline": "History",
+  "founded": 1898,
+  "admission_from": 10,
+  "admission_text": "general admission (free to Multnomah County residents)",
+  "hours_summary": "Open daily; check current hours",
+  "visit_time": "1–2 hours",
+  "best_for": "Oregon history, first-time visitors to the state",
+  "tagline": "The state's history museum on the South Park Blocks, free to Multnomah County residents.",
+  "description": "Operated by the Oregon Historical Society since 1898, the museum occupies the Oregon History Center directly across the Park Blocks from the Portland Art Museum. Its flagship permanent exhibit, 'Oregon My Oregon,' uses roughly 7,000 square feet of galleries to trace the state's story from pre-contact to the present.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free for Multnomah County residents (bring ID) thanks to county funding."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Main Hall",
+      "item": "'Oregon My Oregon' permanent exhibit, with a ship's-hull reproduction and a 9,000-year-old sandal"
+    }
+  ],
+  "distance_landmark": "On the South Park Blocks, across from the Portland Art Museum",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 3,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/OregonHistoricalSociety1845Logo.png/1280px-OregonHistoricalSociety1845Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Sovereign_Hotel_Oregon_Historical_Society_-_Portland_Oregon.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Oregon Historical Society"
+}

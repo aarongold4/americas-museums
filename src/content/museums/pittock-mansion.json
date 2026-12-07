@@ -1,0 +1,56 @@
+{
+  "name": "Pittock Mansion",
+  "city": "Portland",
+  "state": "OR",
+  "address": "3229 NW Pittock Dr, Portland, OR 97210",
+  "lat": 45.525,
+  "lng": -122.71639,
+  "discipline": "History",
+  "founded": 1914,
+  "admission_from": 18,
+  "admission_text": "mansion admission (grounds are free)",
+  "hours_summary": "Daily 9 AM – 4 PM (Tue opens noon) · last entry 30 min before close",
+  "hours_today": "9 AM – 4 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Panoramic city views, Edwardian historic-house tour",
+  "tagline": "A 1914 French Renaissance château with Portland's postcard view.",
+  "description": "Completed in 1914 for newspaper publisher Henry Pittock, this 46-room, 16,000-square-foot mansion sits 1,000 feet above the city in the West Hills. The Portland Parks bureau has operated it as a house museum since 1965, and the grounds give one of the city's most famous views of downtown with Mount Hood beyond.",
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "The grounds and viewpoint are free to visit even without a mansion ticket."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Closed annually for maintenance in January; also closed Thanksgiving, Christmas, New Year's Day, MLK Day, and Juneteenth."
+    }
+  ],
+  "highlights": [
+    {
+      "location": "Main House",
+      "item": "Edwardian interiors with original Pittock furnishings"
+    },
+    {
+      "location": "Grounds",
+      "item": "Terrace viewpoint over downtown Portland and the Cascades"
+    },
+    {
+      "location": "Gate Lodge",
+      "item": "Restored gatekeeper's cottage, included with admission"
+    }
+  ],
+  "distance_landmark": "1,000 feet above downtown in the West Hills",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 4,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rear_of_Pittock_Mansion.jpeg/1280px-Rear_of_Pittock_Mansion.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Interior_of_the_Pittock_Mansion_%281%29.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Portland_from_Pittock_Mansion_October_2019_001.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Rear_of_Pittock_Mansion.jpeg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Pittock Mansion"
+}

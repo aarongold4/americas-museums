@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portland — Americas Museums draft</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f5f5f0; color: #222; line-height: 1.5; }
+  header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #ddd; padding: 16px 24px; }
+  header h1 { margin: 0; font-size: 20px; font-weight: 600; }
+  header .sub { font-size: 13px; color: #666; margin-top: 4px; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; padding: 24px; max-width: 1600px; margin: 0 auto; }
+  .card { position: relative; background: #fff; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; }
+  .card--missing { border-color: #d97706; background: #fffbeb; }
+  .img-err { background: repeating-linear-gradient(45deg, #fee, #fee 10px, #fdd 10px, #fdd 20px); }
+  .rank { position: absolute; top: 10px; left: 10px; z-index: 2; background: #003B95; color: white; padding: 4px 10px; border-radius: 12px; font-weight: 600; font-size: 13px; }
+  .hero { aspect-ratio: 16/9; background: #eee; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .no-photo { width:100%; height:100%; display:flex; align-items:center; justify-content:center; color:#c33; font-weight:600; background:#fff5f5; }
+  .meta { padding: 14px 16px; }
+  .meta h2 { margin: 0 0 4px; font-size: 16px; font-weight: 700; }
+  .loc { font-size: 12px; color: #555; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 8px; }
+  .tagline { font-size: 13.5px; color: #444; font-style: italic; margin-bottom: 10px; }
+  .facts { font-size: 12.5px; color: #333; margin-bottom: 8px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .hours { font-size: 12px; color: #666; margin-bottom: 8px; }
+  .desc { font-size: 13px; color: #333; margin-bottom: 10px; }
+  .addr { font-size: 11.5px; color: #777; margin-bottom: 8px; }
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 10px; }
+  .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; }
+  .src { font-size: 11.5px; color: #888; display: flex; justify-content: space-between; border-top: 1px dashed #eee; padding-top: 8px; }
+  .src a { color: #003B95; }
+  .slug code { background: #eee; padding: 1px 4px; border-radius: 2px; font-size: 11px; }
+  .warn { color: #d97706; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Portland — 13 museum draft for review</h1>
+  <div class="sub">Build: 2026-12-06. Ordered as drafted. Any photo marked in amber has no hero image yet — the live site falls back to a discipline-colored swatch.</div>
+</header>
+<main>
+
+<div class="card " id="portland-art-museum">
+  <div class="rank">#1</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg/1280px-Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Portland Art Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Portland Art Museum</h2>
+    <div class="loc">Art · Portland, OR</div>
+    <div class="tagline">The Pacific Northwest's oldest art museum, on the South Park Blocks downtown.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $27</span>
+      <span><strong>Visit:</strong> 2–3 hours</span>
+      <span>Founded 1892</span>
+    </div>
+    <div class="hours">Tue–Sun 10 AM – 5 PM · closed Mon</div>
+    <div class="desc">Founded in 1892, the Portland Art Museum is the oldest art museum in the Pacific Northwest and one of the oldest in the United States. Its campus spans the Main Building (1932) and the former Masonic temple known as the Mark Building, linked by the Mark Rothko Pavilion that opened as part of the 2025 expansion.</div>
+    <div class="addr">1219 SW Park Ave, Portland, OR 97205</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_Mark_Building_-_Oregon.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_Mark_Building_-_Oregon.JPG?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_interior_%28September_2013%29_-_1.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_interior_%28September_2013%29_-_1.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Portland_Art_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>portland-art-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="oregon-museum-of-science-and-industry">
+  <div class="rank">#2</div>
+  <div class="hero"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/OMSI_entrance_outside_-_Portland%2C_Oregon.JPG?width=800" alt="Oregon Museum of Science and Industry" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Oregon Museum of Science and Industry</h2>
+    <div class="loc">Science · Portland, OR</div>
+    <div class="tagline">Hands-on science on the Willamette, with a real submarine docked out front.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $26</span>
+      <span><strong>Visit:</strong> 3–4 hours</span>
+      <span>Founded 1944</span>
+    </div>
+    <div class="hours">Tue–Sun 9:30 AM – 5:30 PM (Sat to 7 PM) · closed Mon</div>
+    <div class="desc">OMSI is a hands-on science museum on the east bank of the Willamette River, founded in 1944. The campus includes the Kendall Planetarium, the large-format Empirical Theater, and the USS Blueback (SS-581) submarine, moored alongside and open for guided tours.</div>
+    <div class="addr">1945 SE Water Ave, Portland, OR 97214</div>
+    <div class="gallery"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_93630c1149864fdad94962145a6c270c.jpg?width=800" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_93630c1149864fdad94962145a6c270c.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_29e4feb66049c0248105cf120a6c678d.jpg?width=800" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_29e4feb66049c0248105cf120a6c678d.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_d43df0d90f1ef630d169f9d1dc430ca6.jpg?width=800" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_d43df0d90f1ef630d169f9d1dc430ca6.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Wikimedia_Commons:_'Oregon_Museum_of_Science_and_Industry'" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>oregon-museum-of-science-and-industry</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="oregon-historical-society-museum">
+  <div class="rank">#3</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/OregonHistoricalSociety1845Logo.png/1280px-OregonHistoricalSociety1845Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Oregon Historical Society Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Oregon Historical Society Museum</h2>
+    <div class="loc">History · Portland, OR</div>
+    <div class="tagline">The state's history museum on the South Park Blocks, free to Multnomah County residents.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $10</span>
+      <span><strong>Visit:</strong> 1–2 hours</span>
+      <span>Founded 1898</span>
+    </div>
+    <div class="hours">Open daily; check current hours</div>
+    <div class="desc">Operated by the Oregon Historical Society since 1898, the museum occupies the Oregon History Center directly across the Park Blocks from the Portland Art Museum. Its flagship permanent exhibit, 'Oregon My Oregon,' uses roughly 7,000 square feet of galleries to trace the state's story from pre-contact to the present.</div>
+    <div class="addr">1200 SW Park Ave, Portland, OR 97205</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Sovereign_Hotel_Oregon_Historical_Society_-_Portland_Oregon.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Sovereign_Hotel_Oregon_Historical_Society_-_Portland_Oregon.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Oregon_Historical_Society" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>oregon-historical-society-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="pittock-mansion">
+  <div class="rank">#4</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rear_of_Pittock_Mansion.jpeg/1280px-Rear_of_Pittock_Mansion.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Pittock Mansion" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Pittock Mansion</h2>
+    <div class="loc">History · Portland, OR</div>
+    <div class="tagline">A 1914 French Renaissance château with Portland's postcard view.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $18</span>
+      <span><strong>Visit:</strong> 1–2 hours</span>
+      <span>Founded 1914</span>
+    </div>
+    <div class="hours">Daily 9 AM – 4 PM (Tue opens noon) · last entry 30 min before close</div>
+    <div class="desc">Completed in 1914 for newspaper publisher Henry Pittock, this 46-room, 16,000-square-foot mansion sits 1,000 feet above the city in the West Hills. The Portland Parks bureau has operated it as a house museum since 1965, and the grounds give one of the city's most famous views of downtown with Mount Hood beyond.</div>
+    <div class="addr">3229 NW Pittock Dr, Portland, OR 97210</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Interior_of_the_Pittock_Mansion_%281%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Interior_of_the_Pittock_Mansion_%281%29.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Portland_from_Pittock_Mansion_October_2019_001.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Portland_from_Pittock_Mansion_October_2019_001.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Rear_of_Pittock_Mansion.jpeg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Rear_of_Pittock_Mansion.jpeg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Pittock_Mansion" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>pittock-mansion</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="world-forestry-center-discovery-museum">
+  <div class="rank">#5</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pdx_washpark_forestrycentermainentrance.jpeg/1280px-Pdx_washpark_forestrycentermainentrance.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="World Forestry Center Discovery Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>World Forestry Center Discovery Museum</h2>
+    <div class="loc">Natural History · Portland, OR</div>
+    <div class="tagline">Hands-on exhibits about Pacific Northwest and world forests in Washington Park.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $10</span>
+      <span><strong>Visit:</strong> 1–2 hours</span>
+      <span>Founded 1971</span>
+    </div>
+    <div class="hours">Tue–Sun 10 AM – 5 PM · closed Mon</div>
+    <div class="desc">Opened in 1971 next to the Oregon Zoo, the World Forestry Center's Discovery Museum reopened in 2005 with interactive exhibits on forest ecology and sustainability in the Pacific Northwest and around the world. On the grounds sits 'Peggy,' a 1909 Shay steam locomotive that once worked in Northwest logging.</div>
+    <div class="addr">4033 SW Canyon Rd, Portland, OR 97221</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Locomotive_%22Peggy%22_at_the_World_Forestry_Center-Discovery_Museum_in_Washington_Park%2C_Oregon_-_November_2014_-_01.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Locomotive_%22Peggy%22_at_the_World_Forestry_Center-Discovery_Museum_in_Washington_Park%2C_Oregon_-_November_2014_-_01.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/World_Forestry_Center.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/World_Forestry_Center.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Forestry_Building_at_Lewis_and_Clark_Exposition.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Forestry_Building_at_Lewis_and_Clark_Exposition.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/World_Forestry_Center" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>world-forestry-center-discovery-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="japanese-american-museum-of-oregon">
+  <div class="rank">#6</div>
+  <div class="hero"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/First_Congregation_of_the_Japanese_Methodist_Episcopal_Mission._Portland%2C_Oregon%2C_1903.jpg?width=800" alt="Japanese American Museum of Oregon" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Japanese American Museum of Oregon</h2>
+    <div class="loc">History · Portland, OR</div>
+    <div class="tagline">The story of Oregon's Japanese American community, in Old Town's historic Nihonmachi.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $8</span>
+      <span><strong>Visit:</strong> 1 hour</span>
+      
+    </div>
+    <div class="hours"></div>
+    <div class="desc">The Japanese American Museum of Oregon, formerly the Oregon Nikkei Legacy Center, tells the history of Japanese immigration to Oregon and the WWII incarceration of Japanese Americans. It reopened in its current Old Town Chinatown home — the heart of Portland's historic Nihonmachi (Japantown) — in 2021.</div>
+    <div class="addr">411 NW Flanders St, Portland, OR 97209</div>
+    <div class="gallery"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Railroad_Camp%2C_Masaburo_Matsushima_%28sitting_center%29._Location_unknown%2C_ca._1895._%28Courtesy_of_Y._Matsushima%2C_Japanese_American_National_Museum_%2892.200.6%29%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Railroad_Camp%2C_Masaburo_Matsushima_%28sitting_center%29._Location_unknown%2C_ca._1895._%28Courtesy_of_Y._Matsushima%2C_Japanese_American_National_Museum_%2892.200.6%29%29.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Buddhist_Church_at_N.W._10th_near_Everett_Honoring_Daika_Sonyu_Ohtani_from_Japan_Portland%2C_Oregon%2C_ca._1925.jpg?width=800" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Buddhist_Church_at_N.W._10th_near_Everett_Honoring_Daika_Sonyu_Ohtani_from_Japan_Portland%2C_Oregon%2C_ca._1925.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Postcard_to_Roy_Fukuda_from_Y._Koda._Portland%2C_Oregon%2C_1914.jpg?width=800" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Postcard_to_Roy_Fukuda_from_Y._Koda._Portland%2C_Oregon%2C_1914.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Wikimedia_Commons:_'Japanese_American_Museum_of_Oregon'" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>japanese-american-museum-of-oregon</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="oregon-jewish-museum-and-center-for-holocaust-education">
+  <div class="rank">#7</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg/1280px-Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Oregon Jewish Museum and Center for Holocaust Education" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Oregon Jewish Museum and Center for Holocaust Education</h2>
+    <div class="loc">History · Portland, OR</div>
+    <div class="tagline">Oregon Jewish history and Holocaust remembrance in the Pearl District.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> $10</span>
+      <span><strong>Visit:</strong> 1–2 hours</span>
+      <span>Founded 1989</span>
+    </div>
+    <div class="hours">Wed–Sun 11 AM – 4 PM · closed Mon–Tue</div>
+    <div class="desc">Founded in 1989, OJMCHE preserves and shares Oregon Jewish history alongside Holocaust education. It is the only museum in Oregon dedicated to both subjects, with core exhibitions on Oregon Jewish stories and the Holocaust complemented by rotating art and history shows.</div>
+    <div class="addr">724 NW Davis St, Portland, OR 97209</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_4.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_4.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Oregon_Jewish_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>oregon-jewish-museum-and-center-for-holocaust-education</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="oregon-rail-heritage-center">
+  <div class="rank">#8</div>
+  <div class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/6/67/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" alt="Oregon Rail Heritage Center" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Oregon Rail Heritage Center</h2>
+    <div class="loc">Specialized · Portland, OR</div>
+    <div class="tagline">Portland's historic steam and diesel locomotives, next door to OMSI.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> Suggested donation for museum entry; train rides ticketed separately</span>
+      <span><strong>Visit:</strong> 1 hour</span>
+      <span>Founded 2012</span>
+    </div>
+    <div class="hours">Thu–Sun 1 PM – 5 PM (verify before visit)</div>
+    <div class="desc">Opened in 2012 just south of OMSI, the Oregon Rail Heritage Center houses the City of Portland's historic locomotive collection, including the operational SP 4449 and SP&S 700 steam engines. Vintage trolley rides on the adjacent Willamette Shore line run seasonally.</div>
+    <div class="addr">2250 SE Water Ave, Portland, OR 97214</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Nickel_Plate_Road_Alco_RSD-5_No._324_at_the_Oregon_Rail_Heritage_Center_-_May_2013_-_01.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Nickel_Plate_Road_Alco_RSD-5_No._324_at_the_Oregon_Rail_Heritage_Center_-_May_2013_-_01.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Rail_Heritage_Center_with_UP_caboose_in_front_%282016%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Rail_Heritage_Center_with_UP_caboose_in_front_%282016%29.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/SP%26S_700_on_turntable_at_Oregon_Rail_Heritage_Center%2C_May_2024.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Oregon_Rail_Heritage_Center" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>oregon-rail-heritage-center</code></span>
+    </div>
+  </div>
+</div>
+<div class="card card--missing" id="oregon-maritime-museum">
+  <div class="rank">#9</div>
+  <div class="hero"><div class="no-photo">No photo</div></div>
+  <div class="meta">
+    <h2>Oregon Maritime Museum</h2>
+    <div class="loc">Specialized · Portland, OR</div>
+    <div class="tagline">A museum aboard the last steam-powered sternwheel tug built in the U.S.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      
+      
+    </div>
+    <div class="hours"></div>
+    <div class="desc">The Oregon Maritime Museum is housed aboard the steam sternwheeler Portland, moored on the Willamette at Waterfront Park between the Morrison and Burnside bridges. Built in 1947 by Northwest Marine Iron Works, the Portland is believed to be the last steam-powered sternwheel tug built in the United States and is listed on the National Register of Historic Places.</div>
+    <div class="addr">Foot of SW Pine St at Tom McCall Waterfront Park, Portland, OR 97204</div>
+    
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Portland_(sternwheeler)" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>oregon-maritime-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="portland-chinatown-museum">
+  <div class="rank">#10</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg/1280px-Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Portland Chinatown Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Portland Chinatown Museum</h2>
+    <div class="loc">History · Portland, OR</div>
+    <div class="tagline">The story of Portland's Chinese immigrant community in historic Old Town Chinatown.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      
+      <span>Founded 2018</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Opened in 2018 in Portland's historic Old Town Chinatown, the Portland Chinatown Museum documents the experience of Chinese immigrants to Portland and the Pacific Northwest and shows work by contemporary Asian American artists. Docent-led tours of the neighborhood can be arranged by reservation.</div>
+    <div class="addr">127 NW 3rd Ave, Portland, OR 97209</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Portland_Chinatown_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>portland-chinatown-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card card--missing" id="architectural-heritage-center">
+  <div class="rank">#11</div>
+  <div class="hero"><div class="no-photo">No photo</div></div>
+  <div class="meta">
+    <h2>Architectural Heritage Center</h2>
+    <div class="loc">Specialized · Portland, OR</div>
+    <div class="tagline">A museum of Portland architectural salvage in the restored West's Block.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1 hour</span>
+      <span>Founded 2005</span>
+    </div>
+    <div class="hours">Thu–Sat 11 AM – 5 PM (verify before visit)</div>
+    <div class="desc">Run by the Bosco-Milligan Foundation, the Architectural Heritage Center occupies the restored 1880s West's Block on SE Grand. Its galleries display salvaged pieces of Portland buildings — stained glass, hardware, doors, light fixtures, and tiles — with a special focus on the Povey Brothers Studio art glass that defined turn-of-the-century Portland interiors.</div>
+    <div class="addr">701 SE Grand Ave, Portland, OR 97214</div>
+    
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Architectural_Heritage_Center" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>architectural-heritage-center</code></span>
+    </div>
+  </div>
+</div>
+<div class="card card--missing" id="starks-vacuum-museum">
+  <div class="rank">#12</div>
+  <div class="hero"><div class="no-photo">No photo</div></div>
+  <div class="meta">
+    <h2>Stark's Vacuum Museum</h2>
+    <div class="loc">Specialized · Portland, OR</div>
+    <div class="tagline">Over 100 vacuum cleaners from the late 1800s to the 1960s — inside a working vacuum store.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> Free</span>
+      <span><strong>Visit:</strong> 20–30 minutes</span>
+      
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Tucked into a corner of Stark's Vacuums on NE Grand, this free museum displays more than 100 vacuum cleaners dating from the late 1800s through the 1960s. Highlights include a 1930s cardboard model, a ceiling-mounted Duntley Pneumatic, an Electrolux on runners, and several hand-pumped vacuums.</div>
+    <div class="addr">107 NE Grand Ave, Portland, OR 97232</div>
+    
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Stark's_Vacuums" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>starks-vacuum-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="portland-police-museum">
+  <div class="rank">#13</div>
+  <div class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" alt="Portland Police Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Portland Police Museum</h2>
+    <div class="loc">Specialized · Portland, OR</div>
+    <div class="tagline">Free museum tracing the Portland Police Bureau's history, inside the Justice Center.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> Free</span>
+      <span><strong>Visit:</strong> 45 minutes</span>
+      
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Operated by the Portland Police Historical Society, this free museum inside the downtown Justice Center documents the Portland Police Bureau's history with uniforms, weapons, vehicles, and case artifacts. Photo ID is required to enter the building.</div>
+    <div class="addr">1111 SW 2nd Ave, Portland, OR 97204</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Museum_btn.png?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Museum_btn.png?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Portland_Police_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>portland-police-museum</code></span>
+    </div>
+  </div>
+</div>
+</main>
+</body>
+</html>

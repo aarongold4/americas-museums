@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nashville — Americas Museums draft</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f5f5f0; color: #222; line-height: 1.5; }
+  header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #ddd; padding: 16px 24px; }
+  header h1 { margin: 0; font-size: 20px; font-weight: 600; }
+  header .sub { font-size: 13px; color: #666; margin-top: 4px; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; padding: 24px; max-width: 1600px; margin: 0 auto; }
+  .card { position: relative; background: #fff; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; }
+  .card--missing { border-color: #d97706; background: #fffbeb; }
+  .img-err { background: repeating-linear-gradient(45deg, #fee, #fee 10px, #fdd 10px, #fdd 20px); }
+  .rank { position: absolute; top: 10px; left: 10px; z-index: 2; background: #003B95; color: white; padding: 4px 10px; border-radius: 12px; font-weight: 600; font-size: 13px; }
+  .hero { aspect-ratio: 16/9; background: #eee; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .no-photo { width:100%; height:100%; display:flex; align-items:center; justify-content:center; color:#c33; font-weight:600; background:#fff5f5; }
+  .meta { padding: 14px 16px; }
+  .meta h2 { margin: 0 0 4px; font-size: 16px; font-weight: 700; }
+  .loc { font-size: 12px; color: #555; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 8px; }
+  .tagline { font-size: 13.5px; color: #444; font-style: italic; margin-bottom: 10px; }
+  .facts { font-size: 12.5px; color: #333; margin-bottom: 8px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .hours { font-size: 12px; color: #666; margin-bottom: 8px; }
+  .desc { font-size: 13px; color: #333; margin-bottom: 10px; }
+  .addr { font-size: 11.5px; color: #777; margin-bottom: 8px; }
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 10px; }
+  .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; }
+  .src { font-size: 11.5px; color: #888; display: flex; justify-content: space-between; border-top: 1px dashed #eee; padding-top: 8px; }
+  .src a { color: #003B95; }
+  .slug code { background: #eee; padding: 1px 4px; border-radius: 2px; font-size: 11px; }
+  .warn { color: #d97706; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Nashville — 15 museum draft for review</h1>
+  <div class="sub">Build: 2026-12-06. Ordered as drafted. Any photo marked in amber has no hero image yet — the live site falls back to a discipline-colored swatch.</div>
+</header>
+<main>
+
+<div class="card " id="country-music-hall-of-fame-and-museum">
+  <div class="rank">#1</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Country_Music_Hall_of_Fame_2022a.jpg/1280px-Country_Music_Hall_of_Fame_2022a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Country Music Hall of Fame and Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Country Music Hall of Fame and Museum</h2>
+    <div class="loc">Specialized · Nashville, TN</div>
+    <div class="tagline">The Smithsonian of country music: plaques for every inductee, Hank Williams' Nudie suit, and the Hatch Show Print letterpress shop.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 2–3 hours</span>
+      <span>Founded 1967</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Chartered in 1964 and opened in 1967, the museum preserves and interprets the history of country music through its core 'Sing Me Back Home: A Journey Through Country Music' exhibition. Its downtown building, opened in 2001 and expanded in 2014, houses the Hall of Fame Rotunda, the ACM Gallery, and the working Hatch Show Print letterpress shop.</div>
+    <div class="addr">222 Rep. John Lewis Way S, Nashville, TN 37203</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_and_Museum_Rotunda.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_and_Museum_Rotunda.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Inside_Country_Music_Hall_of_Fame_and_museum_Exibits.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Inside_Country_Music_Hall_of_Fame_and_museum_Exibits.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_2022a.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_2022a.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Country_Music_Hall_of_Fame_and_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>country-music-hall-of-fame-and-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="frist-art-museum">
+  <div class="rank">#2</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Frist_Art_Museum.jpg/1280px-Frist_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Frist Art Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Frist Art Museum</h2>
+    <div class="loc">Art · Nashville, TN</div>
+    <div class="tagline">A non-collecting kunsthalle inside Nashville's 1934 Art Deco former main post office, rotating 12–15 shows a year.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1.5–2 hours</span>
+      <span>Founded 2001</span>
+    </div>
+    <div class="hours">Mon 10 AM – 5:30 PM · Thu 10 AM – 8 PM · Fri–Sat 10 AM – 5:30 PM · Sun 1 PM – 5:30 PM · closed Tue–Wed</div>
+    <div class="desc">Opened in April 2001 in the city's landmark Art Deco post office, the Frist is a non-collecting art museum that presents a rotating program of roughly 12–15 exhibitions per year drawn from major international and American collections. The hands-on Martin ArtQuest gallery makes it one of the city's most family-friendly art venues.</div>
+    <div class="addr">919 Broadway, Nashville, TN 37203</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Frist_Art_Museum.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Frist_Art_Museum.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/U.S._Post_Office_-_Nashville_02.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/U.S._Post_Office_-_Nashville_02.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Frist_Art_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>frist-art-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="the-parthenon">
+  <div class="rank">#3</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Parthenon_Nashville.png/1280px-Parthenon_Nashville.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="The Parthenon" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>The Parthenon</h2>
+    <div class="loc">Art · Nashville, TN</div>
+    <div class="tagline">A full-scale replica of the Athenian Parthenon housing Alan LeQuire's 42-foot gilded Athena Parthenos.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1–1.5 hours</span>
+      <span>Founded 1931</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Originally built in plaster for the 1897 Tennessee Centennial Exposition and rebuilt in concrete in 1931, Nashville's Parthenon is a full-scale replica of the ancient Athenian temple and serves as the city's art museum in Centennial Park. Inside stands Alan LeQuire's 42-foot gilded statue of Athena Parthenos, unveiled in 1990 and completed with color and gilding in 2002.</div>
+    <div class="addr">2500 West End Ave, Nashville, TN 37203</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Nashville_Parthenon_at_night_at_night_2024.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Nashville_Parthenon_at_night_at_night_2024.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Parthenon_Nashville.png?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Parthenon_Nashville.png?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Statues_%28center%29_at_Parthenon%2C_Nashville%2C_TN%2C_US.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Statues_%28center%29_at_Parthenon%2C_Nashville%2C_TN%2C_US.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Parthenon_(Nashville)" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>the-parthenon</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="johnny-cash-museum">
+  <div class="rank">#4</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Johnny_Cash_Museum%2C_Nashville.JPG/1280px-Johnny_Cash_Museum%2C_Nashville.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Johnny Cash Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Johnny Cash Museum</h2>
+    <div class="loc">Specialized · Nashville, TN</div>
+    <div class="tagline">The world's largest Johnny Cash collection, from the 'I Walk the Line' gold record to a wall of Cash's Martin guitars.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1–1.5 hours</span>
+      <span>Founded 2013</span>
+    </div>
+    <div class="hours">Open daily except Thanksgiving and Christmas</div>
+    <div class="desc">Opened in May 2013 by Bill and Shannon Miller, this downtown museum holds the largest and most comprehensive collection of Cash artifacts in the world. Exhibits trace his career from Sun Records through his Folsom and San Quentin prison concerts to the 'Hurt' video that closes the visit.</div>
+    <div class="addr">119 3rd Ave S, Nashville, TN 37201</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Johnny_Cash_Museum%2C_Nashville.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Johnny_Cash_Museum%2C_Nashville.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Johnny_Cash_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>johnny-cash-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="national-museum-of-african-american-music">
+  <div class="rank">#5</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg/1280px-National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="National Museum of African American Music" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>National Museum of African American Music</h2>
+    <div class="loc">Specialized · Nashville, TN</div>
+    <div class="tagline">The only museum dedicated to the full breadth of Black musical genres, from African roots through gospel, blues, jazz, R&B and hip-hop.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1.5–2 hours</span>
+      <span>Founded 2021</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Opened to the public in January 2021 inside the Fifth + Broadway development, NMAAM traces more than 50 musical genres rooted in or influenced by African Americans. Its signature 'Rivers of Rhythm' corridor branches into five chronological galleries after an introductory film in the Roots Theater.</div>
+    <div class="addr">510 Broadway, Nashville, TN 37203</div>
+    
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/National_Museum_of_African_American_Music" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>national-museum-of-african-american-music</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="tennessee-state-museum">
+  <div class="rank">#6</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/New_Tennessee_State_Museum.jpg/1280px-New_Tennessee_State_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Tennessee State Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Tennessee State Museum</h2>
+    <div class="loc">History · Nashville, TN</div>
+    <div class="tagline">Free state history museum covering Tennessee from prehistory through the 20th century, with Civil War flags, uniforms and weapons.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> Free</span>
+      <span><strong>Visit:</strong> 2 hours</span>
+      <span>Founded 1937</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Founded in 1937 and moved in October 2018 to a purpose-built facility at Bicentennial Capitol Mall, the Tennessee State Museum tells the state's story from prehistory onward, free of charge. Its holdings include a nationally significant Civil War collection and a hands-on children's gallery.</div>
+    <div class="addr">1000 Rosa L. Parks Blvd, Nashville, TN 37208</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/New_Tennessee_State_Museum.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/New_Tennessee_State_Museum.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Tennessee_State_Museum_2022i.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Tennessee_State_Museum_2022i.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Tennessee_State_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>tennessee-state-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="cheekwood-estate-and-gardens">
+  <div class="rank">#7</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/WTN_PeepHoles_082.JPG/1280px-WTN_PeepHoles_082.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Cheekwood Estate and Gardens" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Cheekwood Estate and Gardens</h2>
+    <div class="loc">Art · Nashville, TN</div>
+    <div class="tagline">A 1929 Georgian-style Cheek family estate reopened in 1960 as a 55-acre botanical garden and art museum.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 2–3 hours</span>
+      <span>Founded 1960</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">The 30,000-square-foot Georgian mansion was built in 1929 for the Maxwell House coffee heirs Leslie and Mabel Cheek and opened to the public in 1960 as a botanical garden and art museum. Today it combines formal gardens, woodland trails, the historic mansion and rotating art exhibitions on one of Nashville's most-visited cultural campuses.</div>
+    <div class="addr">1200 Forrest Park Dr, Nashville, TN 37205</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Polemonium_reptans_2009.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Polemonium_reptans_2009.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Reverie_%28Young_Woman_with_Violin_and_Rose%29_by_Theodore_Robinson.png?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Reverie_%28Young_Woman_with_Violin_and_Rose%29_by_Theodore_Robinson.png?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/WTN_PeepHoles_082.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/WTN_PeepHoles_082.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Cheekwood_Botanical_Garden_and_Museum_of_Art" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>cheekwood-estate-and-gardens</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="the-hermitage">
+  <div class="rank">#8</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Hermitage_by_Jim_Bowen.jpg/1280px-The_Hermitage_by_Jim_Bowen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="The Hermitage" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>The Hermitage</h2>
+    <div class="loc">History · Hermitage, TN</div>
+    <div class="tagline">President Andrew Jackson's 1,120-acre cotton plantation, mansion and tomb, preserved since 1889 by the Ladies' Hermitage Association.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 2–3 hours</span>
+      <span>Founded 1889</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Andrew Jackson acquired the land in 1804; the mansion was built 1819–1821 and rebuilt after an 1834 fire. The Ladies' Hermitage Association was formed in 1889 to preserve the property and today operates the restored mansion, gardens, Jackson's tomb, and interpretive exhibits on the lives of the enslaved people who lived and worked there.</div>
+    <div class="addr">4580 Rachel's Ln, Hermitage, TN 37076</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/EnslavedMemorialFlowerLaying-Hermitage.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/EnslavedMemorialFlowerLaying-Hermitage.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_Tornado_Damage_1998.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_Tornado_Damage_1998.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_plantation_stamp.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_plantation_stamp.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/The_Hermitage_(Nashville,_Tennessee)" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>the-hermitage</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="belle-meade-historic-site-and-winery">
+  <div class="rank">#9</div>
+  <div class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Belle_Meade_Plantation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" alt="Belle Meade Historic Site and Winery" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Belle Meade Historic Site and Winery</h2>
+    <div class="loc">History · Nashville, TN</div>
+    <div class="tagline">The 1853 Greek Revival mansion of the Harding and Jackson families, built on the land that produced Thoroughbred sire Bonnie Scotland.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1.5–2 hours</span>
+      <span>Founded 1807</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Founded in 1807 and expanded into the 1853 Greek Revival mansion that stands today, Belle Meade was one of the most famous Thoroughbred horse-breeding farms in 19th-century America. Now a 30-acre museum complex, it includes the mansion, original outbuildings, the on-site Belle Meade Winery, and the Belle Meade Meat and Three restaurant.</div>
+    <div class="addr">5025 Harding Pike, Nashville, TN 37205</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation_during_snowstorm_on_January_22%2C_2016.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation_during_snowstorm_on_January_22%2C_2016.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_horse_gravestone.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_horse_gravestone.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Belle_Meade_Plantation" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>belle-meade-historic-site-and-winery</code></span>
+    </div>
+  </div>
+</div>
+<div class="card card--missing" id="adventure-science-center">
+  <div class="rank">#10</div>
+  <div class="hero"><div class="no-photo">No photo</div></div>
+  <div class="meta">
+    <h2>Adventure Science Center</h2>
+    <div class="loc">Science · Nashville, TN</div>
+    <div class="tagline">Nashville's hands-on science museum: 175+ interactive exhibits, a 75-foot Adventure Tower, and the Sudekum Planetarium.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 2–3 hours</span>
+      <span>Founded 1945</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Founded in 1945 and located on the slope beneath Fort Negley just south of downtown, Adventure Science Center has more than 175 hands-on exhibits across biology, physics, perception and more. It is also home to the Sudekum Planetarium and the climbable six-story Adventure Tower.</div>
+    <div class="addr">800 Fort Negley Blvd, Nashville, TN 37203</div>
+    
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Adventure_Science_Center" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>adventure-science-center</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="belmont-mansion">
+  <div class="rank">#11</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mansion_Front_2010.JPG/1280px-Mansion_Front_2010.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Belmont Mansion" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Belmont Mansion</h2>
+    <div class="loc">History · Nashville, TN</div>
+    <div class="tagline">The 1853 Italianate summer villa of Adelicia Acklen, one of the wealthiest women in antebellum America, now a museum on the Belmont University campus.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1–1.5 hours</span>
+      <span>Founded 1853</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Built 1849–1853 as 'Belle Monte' for Adelicia and Joseph Acklen, Belmont Mansion is one of the largest and most lavishly decorated antebellum houses in the South. Today it is operated as a museum by the Belmont Mansion Association in partnership with Belmont University, with original Venetian glass and marble statuary still in place.</div>
+    <div class="addr">1900 Belmont Blvd, Nashville, TN 37212</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Entry_Hall%2C_Belmont_Mansion%2C_Nashville._Nov._2025.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Entry_Hall%2C_Belmont_Mansion%2C_Nashville._Nov._2025.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Belmont_Principal_Bedroom.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Belmont_Principal_Bedroom.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Belmont_library_with_uniforms_on_chairs.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Belmont_library_with_uniforms_on_chairs.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Belmont_Mansion_(Tennessee)" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>belmont-mansion</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="lane-motor-museum">
+  <div class="rank">#12</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lane_Motor_Museum.jpg/1280px-Lane_Motor_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Lane Motor Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Lane Motor Museum</h2>
+    <div class="loc">Specialized · Nashville, TN</div>
+    <div class="tagline">One of the largest collections of European cars in North America — microcars, amphibious vehicles, three-wheelers and a wall of Czech Tatras.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1.5–2 hours</span>
+      <span>Founded 2002</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Founded by Jeff Lane as a 501(c)(3) non-profit in October 2002, the Lane Motor Museum occupies the former Sunbeam Bread factory and specializes in European, Asian and unusual American vehicles that other museums overlook. The collection includes microcars, propeller-driven and amphibious vehicles, military vehicles and one of the world's largest holdings of Tatra automobiles.</div>
+    <div class="addr">702 Murfreesboro Pike, Nashville, TN 37210</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Lane_Motor_Museum.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Lane_Motor_Museum.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Line_of_four_Micro_Cars_%28Lane_Motor_Museum%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Line_of_four_Micro_Cars_%28Lane_Motor_Museum%29.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Lane_Motor_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>lane-motor-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="musicians-hall-of-fame-and-museum">
+  <div class="rank">#13</div>
+  <div class="hero"><img src="https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800" alt="Musicians Hall of Fame and Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Musicians Hall of Fame and Museum</h2>
+    <div class="loc">Specialized · Nashville, TN</div>
+    <div class="tagline">The only museum honoring the session players and side musicians behind the hits, across every genre and instrument.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1–1.5 hours</span>
+      <span>Founded 2006</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Founded in 2006, the Musicians Hall of Fame and Museum recognizes session players and side musicians across all genres and instruments. Since 2013 it has been located in the lower level of the Nashville Municipal Auditorium downtown; inductees are nominated by American Federation of Musicians members and other industry professionals.</div>
+    <div class="addr">401 Gay St, Nashville, TN 37219</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Musicians_Hall_of_Fame_and_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>musicians-hall-of-fame-and-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="patsy-cline-museum">
+  <div class="rank">#14</div>
+  <div class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" alt="Patsy Cline Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Patsy Cline Museum</h2>
+    <div class="loc">Specialized · Nashville, TN</div>
+    <div class="tagline">Costumes, letters and household artifacts tracing Patsy Cline from Winchester, Virginia to her 1963 Nashville plane-crash death.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1 hour</span>
+      <span>Founded 2017</span>
+    </div>
+    <div class="hours">Open daily except Thanksgiving and Christmas</div>
+    <div class="desc">Opened April 7, 2017 on the second floor above the Johnny Cash Museum, the Patsy Cline Museum collects the largest public display of Cline artifacts in the country. Highlights include stage costumes, handwritten letters, a recreated Nashville dining room, and a working Norge refrigerator from her home.</div>
+    <div class="addr">119 3rd Ave S, Nashville, TN 37201</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Fashion_designer_Barrie_Kaufman_stands_beside_reproduction_pieces_she_created_for_the_Patsy_Cline_exhibit%2C_Patsy_Cline_Museum_%282017%29.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/Patsy_Cline_at_the_Mint_Casino_in_Las_Vegas%2C_Nevada._Circa_1962.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Patsy_Cline_at_the_Mint_Casino_in_Las_Vegas%2C_Nevada._Circa_1962.jpg?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Patsy_Cline_Museum" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>patsy-cline-museum</code></span>
+    </div>
+  </div>
+</div>
+<div class="card " id="travellers-rest-historic-house-museum">
+  <div class="rank">#15</div>
+  <div class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg/1280px-Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" alt="Travellers Rest Historic House Museum" loading="lazy" onerror="this.parentElement.classList.add('img-err')"/></div>
+  <div class="meta">
+    <h2>Travellers Rest Historic House Museum</h2>
+    <div class="loc">History · Nashville, TN</div>
+    <div class="tagline">Judge John Overton's 1799 clapboard farmhouse, the oldest house open to the public in Nashville and headquarters of Confederate Gen. John Bell Hood in 1864.</div>
+    <div class="facts">
+      <span><strong>Admission:</strong> —</span>
+      <span><strong>Visit:</strong> 1 hour</span>
+      <span>Founded 1799</span>
+    </div>
+    <div class="hours"></div>
+    <div class="desc">Built by Judge John Overton in 1799 and expanded through the 19th century, Travellers Rest is the oldest house museum in Nashville. Overton was a close friend and political advisor of Andrew Jackson; the house also served as headquarters for Confederate Gen. John Bell Hood during the Battle of Nashville in December 1864 and has been restored and open as a museum since 1954.</div>
+    <div class="addr">636 Farrell Pkwy, Nashville, TN 37220</div>
+    <div class="gallery"><a href="https://en.wikipedia.org/wiki/Special:FilePath/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?width=800" loading="lazy" alt="thumb"/></a><a href="https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800" target="_blank" rel="noopener"><img src="https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800" loading="lazy" alt="thumb"/></a></div>
+    <div class="src">
+      <a href="https://en.wikipedia.org/wiki/Travellers_Rest_(Nashville,_Tennessee)" target="_blank" rel="noopener">Wikipedia</a>
+      <span class="slug">slug: <code>travellers-rest-historic-house-museum</code></span>
+    </div>
+  </div>
+</div>
+</main>
+</body>
+</html>

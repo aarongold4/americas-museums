@@ -1,0 +1,36 @@
+{
+  "name": "Travellers Rest Historic House Museum",
+  "short_name": "Travellers Rest",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "636 Farrell Pkwy, Nashville, TN 37220",
+  "lat": 36.07694,
+  "lng": -86.76369,
+  "discipline": "History",
+  "founded": 1799,
+  "visit_time": "1 hour",
+  "best_for": "Early-Tennessee history, Civil War buffs",
+  "tagline": "Judge John Overton's 1799 clapboard farmhouse, the oldest house open to the public in Nashville and headquarters of Confederate Gen. John Bell Hood in 1864.",
+  "description": "Built by Judge John Overton in 1799 and expanded through the 19th century, Travellers Rest is the oldest house museum in Nashville. Overton was a close friend and political advisor of Andrew Jackson; the house also served as headquarters for Confederate Gen. John Bell Hood during the Battle of Nashville in December 1864 and has been restored and open as a museum since 1954.",
+  "highlights": [
+    {
+      "location": "Main house",
+      "item": "1799 clapboard main block with 19th-century additions"
+    },
+    {
+      "location": "Permanent exhibits",
+      "item": "Displays on John Overton, the Overton plantation, and Nashville in the Civil War"
+    }
+  ],
+  "distance_landmark": "South Nashville off Franklin Pike",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 15,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg/1280px-Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Travellers Rest (Nashville, Tennessee)"
+}

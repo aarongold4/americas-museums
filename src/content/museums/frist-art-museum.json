@@ -1,0 +1,43 @@
+{
+  "name": "Frist Art Museum",
+  "short_name": "Frist",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "919 Broadway, Nashville, TN 37203",
+  "lat": 36.15694,
+  "lng": -86.78167,
+  "discipline": "Art",
+  "founded": 2001,
+  "hours_summary": "Mon 10 AM – 5:30 PM · Thu 10 AM – 8 PM · Fri–Sat 10 AM – 5:30 PM · Sun 1 PM – 5:30 PM · closed Tue–Wed",
+  "hours_today": "10 AM – 5:30 PM",
+  "visit_time": "1.5–2 hours",
+  "best_for": "Art lovers, families (ArtQuest), travelers between exhibitions",
+  "tagline": "A non-collecting kunsthalle inside Nashville's 1934 Art Deco former main post office, rotating 12–15 shows a year.",
+  "description": "Opened in April 2001 in the city's landmark Art Deco post office, the Frist is a non-collecting art museum that presents a rotating program of roughly 12–15 exhibitions per year drawn from major international and American collections. The hands-on Martin ArtQuest gallery makes it one of the city's most family-friendly art venues.",
+  "highlights": [
+    {
+      "location": "Upper level",
+      "item": "Martin ArtQuest interactive family gallery"
+    },
+    {
+      "location": "Exterior",
+      "item": "1934 Art Deco former U.S. Post Office building by Marr & Holman"
+    },
+    {
+      "location": "Entrance plaza",
+      "item": "Will Ryman's 'The Rose on 65th Street' sculpture (2012)"
+    }
+  ],
+  "distance_landmark": "Downtown, next to Union Station",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 2,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Frist_Art_Museum.jpg/1280px-Frist_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Frist_Art_Museum.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/U.S._Post_Office_-_Nashville_02.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Frist Art Museum"
+}

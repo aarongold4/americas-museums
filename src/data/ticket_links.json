@@ -3,6 +3,10 @@
     "url": "https://www.getyourguide.com/s/?q=Adler+Planetarium+Chicago",
     "network": "getyourguide-search"
   },
+  "adventure-science-center": {
+    "url": "https://www.getyourguide.com/s/?q=Adventure+Science+Center+Nashville",
+    "network": "getyourguide-search"
+  },
   "african-american-museum-in-philadelphia": {
     "url": "https://www.getyourguide.com/s/?q=African+American+Museum+in+Philadelphia+Philadelphia",
     "network": "getyourguide-search"
@@ -37,6 +41,14 @@
   },
   "barnes-foundation": {
     "url": "https://www.getyourguide.com/s/?q=Barnes+Foundation+Philadelphia",
+    "network": "getyourguide-search"
+  },
+  "belle-meade-historic-site-and-winery": {
+    "url": "https://www.getyourguide.com/s/?q=Belle+Meade+Historic+Site+and+Winery+Nashville",
+    "network": "getyourguide-search"
+  },
+  "belmont-mansion": {
+    "url": "https://www.getyourguide.com/s/?q=Belmont+Mansion+Nashville",
     "network": "getyourguide-search"
   },
   "boston-childrens-museum": {
@@ -75,6 +87,10 @@
     "url": "https://www.getyourguide.com/s/?q=Center+for+Wooden+Boats+Seattle",
     "network": "getyourguide-search"
   },
+  "cheekwood-estate-and-gardens": {
+    "url": "https://www.getyourguide.com/s/?q=Cheekwood+Estate+and+Gardens+Nashville",
+    "network": "getyourguide-search"
+  },
   "chicago-history-museum": {
     "url": "https://www.getyourguide.com/s/?q=Chicago+History+Museum+Chicago",
     "network": "getyourguide-search"
@@ -93,6 +109,10 @@
   },
   "cooper-hewitt-smithsonian-design-museum": {
     "url": "https://www.getyourguide.com/s/?q=Cooper+Hewitt%2C+Smithsonian+Design+Museum+New+York",
+    "network": "getyourguide-search"
+  },
+  "country-music-hall-of-fame-and-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Country+Music+Hall+of+Fame+and+Museum+Nashville",
     "network": "getyourguide-search"
   },
   "de-young-museum": {
@@ -129,6 +149,10 @@
   },
   "frick-collection": {
     "url": "https://www.getyourguide.com/s/?q=Frick+Collection+New+York",
+    "network": "getyourguide-search"
+  },
+  "frist-art-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Frist+Art+Museum+Nashville",
     "network": "getyourguide-search"
   },
   "frye-art-museum": {
@@ -199,12 +223,20 @@
     "url": "https://www.getyourguide.com/s/?q=John+F.+Kennedy+Presidential+Library+and+Museum+Boston",
     "network": "getyourguide-search"
   },
+  "johnny-cash-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Johnny+Cash+Museum+Nashville",
+    "network": "getyourguide-search"
+  },
   "klondike-gold-rush-national-historical-park": {
     "url": "https://www.getyourguide.com/s/?q=Klondike+Gold+Rush+National+Historical+Park+Seattle",
     "network": "getyourguide-search"
   },
   "la-brea-tar-pits-and-museum": {
     "url": "https://www.getyourguide.com/s/?q=La+Brea+Tar+Pits+and+Museum+Los+Angeles",
+    "network": "getyourguide-search"
+  },
+  "lane-motor-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Lane+Motor+Museum+Nashville",
     "network": "getyourguide-search"
   },
   "legion-of-honor": {
@@ -275,6 +307,10 @@
     "url": "https://www.getyourguide.com/s/?q=Museum+of+the+African+Diaspora+San+Francisco",
     "network": "getyourguide-search"
   },
+  "musicians-hall-of-fame-and-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Musicians+Hall+of+Fame+and+Museum+Nashville",
+    "network": "getyourguide-search"
+  },
   "mutter-museum": {
     "url": "https://www.getyourguide.com/s/?q=M%C3%BCtter+Museum+Philadelphia",
     "network": "getyourguide-search"
@@ -301,6 +337,10 @@
   },
   "national-museum-of-african-american-history-and-culture": {
     "url": "https://www.getyourguide.com/s/?q=National+Museum+of+African+American+History+and+Culture+Washington",
+    "network": "getyourguide-search"
+  },
+  "national-museum-of-african-american-music": {
+    "url": "https://www.getyourguide.com/s/?q=National+Museum+of+African+American+Music+Nashville",
     "network": "getyourguide-search"
   },
   "national-museum-of-american-history": {
@@ -365,6 +405,10 @@
   },
   "pacific-science-center": {
     "url": "https://www.getyourguide.com/s/?q=Pacific+Science+Center+Seattle",
+    "network": "getyourguide-search"
+  },
+  "patsy-cline-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Patsy+Cline+Museum+Nashville",
     "network": "getyourguide-search"
   },
   "peabody-museum-of-archaeology-and-ethnology": {
@@ -443,8 +487,24 @@
     "url": "https://www.getyourguide.com/s/?q=Tenement+Museum+New+York",
     "network": "getyourguide-search"
   },
+  "tennessee-state-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Tennessee+State+Museum+Nashville",
+    "network": "getyourguide-search"
+  },
   "the-broad": {
     "url": "https://www.getyourguide.com/s/?q=The+Broad+Los+Angeles",
+    "network": "getyourguide-search"
+  },
+  "the-hermitage": {
+    "url": "https://www.getyourguide.com/s/?q=The+Hermitage+Hermitage",
+    "network": "getyourguide-search"
+  },
+  "the-parthenon": {
+    "url": "https://www.getyourguide.com/s/?q=The+Parthenon+Nashville",
+    "network": "getyourguide-search"
+  },
+  "travellers-rest-historic-house-museum": {
+    "url": "https://www.getyourguide.com/s/?q=Travellers+Rest+Historic+House+Museum+Nashville",
     "network": "getyourguide-search"
   },
   "united-states-holocaust-memorial-museum": {

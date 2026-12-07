@@ -1,0 +1,41 @@
+{
+  "name": "The Hermitage",
+  "short_name": "The Hermitage",
+  "city": "Hermitage",
+  "state": "TN",
+  "address": "4580 Rachel's Ln, Hermitage, TN 37076",
+  "lat": 36.21497,
+  "lng": -86.61297,
+  "discipline": "History",
+  "founded": 1889,
+  "visit_time": "2–3 hours",
+  "best_for": "History buffs, presidential-home tourists",
+  "tagline": "President Andrew Jackson's 1,120-acre cotton plantation, mansion and tomb, preserved since 1889 by the Ladies' Hermitage Association.",
+  "description": "Andrew Jackson acquired the land in 1804; the mansion was built 1819–1821 and rebuilt after an 1834 fire. The Ladies' Hermitage Association was formed in 1889 to preserve the property and today operates the restored mansion, gardens, Jackson's tomb, and interpretive exhibits on the lives of the enslaved people who lived and worked there.",
+  "highlights": [
+    {
+      "location": "Mansion",
+      "item": "Restored 1837 Greek Revival Jackson home"
+    },
+    {
+      "location": "Garden",
+      "item": "Andrew and Rachel Jackson's tomb"
+    },
+    {
+      "location": "Visitor Center",
+      "item": "Exhibition on slave life at the plantation"
+    }
+  ],
+  "distance_landmark": "~15 miles east of downtown Nashville",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 8,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Hermitage_by_Jim_Bowen.jpg/1280px-The_Hermitage_by_Jim_Bowen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/EnslavedMemorialFlowerLaying-Hermitage.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_Tornado_Damage_1998.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_plantation_stamp.JPG?width=800"
+  ],
+  "photo_credit": "via Wikipedia / The Hermitage (Nashville, Tennessee)"
+}

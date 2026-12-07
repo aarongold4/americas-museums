@@ -1,0 +1,37 @@
+{
+  "name": "Belmont Mansion",
+  "short_name": "Belmont Mansion",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "1900 Belmont Blvd, Nashville, TN 37212",
+  "lat": 36.13583,
+  "lng": -86.79472,
+  "discipline": "History",
+  "founded": 1853,
+  "visit_time": "1–1.5 hours",
+  "best_for": "Architecture and Gilded Age history enthusiasts",
+  "tagline": "The 1853 Italianate summer villa of Adelicia Acklen, one of the wealthiest women in antebellum America, now a museum on the Belmont University campus.",
+  "description": "Built 1849–1853 as 'Belle Monte' for Adelicia and Joseph Acklen, Belmont Mansion is one of the largest and most lavishly decorated antebellum houses in the South. Today it is operated as a museum by the Belmont Mansion Association in partnership with Belmont University, with original Venetian glass and marble statuary still in place.",
+  "highlights": [
+    {
+      "location": "Grand Salon",
+      "item": "Marble statues commissioned from American sculptors in Rome"
+    },
+    {
+      "location": "Throughout the house",
+      "item": "Original Venetian glass in windows, doors and transoms"
+    }
+  ],
+  "distance_landmark": "On the Belmont University campus",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 11,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mansion_Front_2010.JPG/1280px-Mansion_Front_2010.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Entry_Hall%2C_Belmont_Mansion%2C_Nashville._Nov._2025.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Belmont_Principal_Bedroom.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Belmont_library_with_uniforms_on_chairs.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Belmont Mansion (Tennessee)"
+}

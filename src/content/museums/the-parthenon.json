@@ -1,0 +1,41 @@
+{
+  "name": "The Parthenon",
+  "short_name": "Parthenon",
+  "city": "Nashville",
+  "state": "TN",
+  "address": "2500 West End Ave, Nashville, TN 37203",
+  "lat": 36.1495,
+  "lng": -86.8133,
+  "discipline": "Art",
+  "founded": 1931,
+  "visit_time": "1–1.5 hours",
+  "best_for": "First-time visitors, families, art and classics fans",
+  "tagline": "A full-scale replica of the Athenian Parthenon housing Alan LeQuire's 42-foot gilded Athena Parthenos.",
+  "description": "Originally built in plaster for the 1897 Tennessee Centennial Exposition and rebuilt in concrete in 1931, Nashville's Parthenon is a full-scale replica of the ancient Athenian temple and serves as the city's art museum in Centennial Park. Inside stands Alan LeQuire's 42-foot gilded statue of Athena Parthenos, unveiled in 1990 and completed with color and gilding in 2002.",
+  "highlights": [
+    {
+      "location": "Naos (main hall)",
+      "item": "Athena Parthenos, 42-foot statue by Alan LeQuire (unveiled 1990, gilded 2002)"
+    },
+    {
+      "location": "Lower-level galleries",
+      "item": "Cowan Collection of 63 American paintings (donated 1927–1929)"
+    },
+    {
+      "location": "Exterior",
+      "item": "Full-scale concrete replica of the Athenian Parthenon with plaster casts of the Elgin Marbles"
+    }
+  ],
+  "distance_landmark": "In Centennial Park, Midtown",
+  "affiliate": {
+    "network": "none"
+  },
+  "city_rank": 3,
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Parthenon_Nashville.png/1280px-Parthenon_Nashville.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "gallery_images": [
+    "https://en.wikipedia.org/wiki/Special:FilePath/Nashville_Parthenon_at_night_at_night_2024.jpg?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Parthenon_Nashville.png?width=800",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Statues_%28center%29_at_Parthenon%2C_Nashville%2C_TN%2C_US.jpg?width=800"
+  ],
+  "photo_credit": "via Wikipedia / Parthenon (Nashville)"
+}

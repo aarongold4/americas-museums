@@ -7,7 +7,7 @@
   "lng": -122.66099,
   "discipline": "Specialized",
   "admission_from": 0,
-  "admission_text": "free",
+  "admission_text": "free (inside Stark's Vacuum store)",
   "visit_time": "20–30 minutes",
   "best_for": "Oddities seekers, design history buffs",
   "tagline": "Over 100 vacuum cleaners from the late 1800s to the 1960s — inside a working vacuum store.",
@@ -27,5 +27,9 @@
   "google_place_id": "ChIJ61g82z2hlVQRbvJy9dK7Ll0",
   "rating_google": 4.4,
   "review_count_google": 31,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "hours_today": "9 AM – 5 PM",
+  "hours_summary": "Mon–Sat 9 AM – 5 PM · Sun 10 AM – 5 PM",
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/Stark%27s,_Portland,_Oregon,_2016_(cropped).jpg?width=1200",
+  "photo_credit": "via Wikipedia / Stark's Vacuum Museum"
 }

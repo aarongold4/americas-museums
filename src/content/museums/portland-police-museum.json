@@ -38,5 +38,7 @@
   "google_place_id": "ChIJp3fX0Q8KlVQRoVq4ICk17vY",
   "rating_google": 4.1,
   "review_count_google": 35,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "hours_today": "closed Mondays",
+  "hours_summary": "Tue–Fri 10 AM – 3 PM · closed Sat–Mon"
 }

@@ -32,5 +32,7 @@
   },
   "google_place_id": "ChIJWwSkVn2AhYARUQfWE_EJ9ZQ",
   "business_status": "CLOSED_TEMPORARILY",
-  "city_rank": 12
+  "city_rank": 12,
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/Cartoon_Art_Museum.jpeg?width=1200",
+  "photo_credit": "via Wikipedia / Cartoon Art Museum (former location)"
 }

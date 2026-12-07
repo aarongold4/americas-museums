@@ -46,5 +46,7 @@
   "google_place_id": "ChIJrWtL6lAE9YgRQ2CYdWX6Mko",
   "rating_google": 4.7,
   "review_count_google": 228,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/William_Breman_Jewish_Heritage_Museum.jpg?width=1200",
+  "photo_credit": "via Wikipedia / William Breman Jewish Heritage & Holocaust Museum"
 }

@@ -17,5 +17,11 @@
   "google_place_id": "ChIJSfBYBQcKlVQRgiG3UDwzVYw",
   "rating_google": 3.7,
   "review_count_google": 102,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "admission_from": 10,
+  "admission_text": "general admission",
+  "hours_today": "closed Mondays",
+  "hours_summary": "Wed, Fri, Sat 11 AM – 4 PM · closed Sun–Tue, Thu",
+  "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/Sternwheel_steam_tug_Portland_after_passing_under_Steel_Bridge.jpg?width=1200",
+  "photo_credit": "via Wikipedia / Portland (1947 tugboat)"
 }

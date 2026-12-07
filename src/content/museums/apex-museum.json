@@ -24,5 +24,7 @@
   },
   "google_place_id": "ChIJp3TRAYkD9YgROwWFdqNufKg",
   "business_status": "OPERATIONAL",
-  "city_rank": 10
+  "city_rank": 10,
+  "hero_image": "https://static.wixstatic.com/media/f4240e_9bf8bce620e64f8da283d310ced33bdd~mv2.jpg/v1/fit/w_2500,h_1330,al_c/f4240e_9bf8bce620e64f8da283d310ced33bdd~mv2.jpg",
+  "photo_credit": "via apexmuseum.org"
 }

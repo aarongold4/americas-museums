@@ -63,8 +63,11 @@ def main():
         with open(mf) as f:
             m = json.load(f)
         slug = mf.stem
-        # Resume: skip if already has place_id
-        if m.get("google_place_id"):
+        # Resume: skip if already has both place_id AND rating (fully populated)
+        # Museums with place_id but no rating still need a fetch — the old
+        # version of this script wrote rating_google (wrong field) and left
+        # rating empty, so re-fetch those via Place Details.
+        if m.get("google_place_id") and m.get("rating"):
             continue
         name = m["name"]
         city = m.get("city", "")
@@ -88,13 +91,16 @@ def main():
             addr = best.get("formattedAddress", "")
 
             m["google_place_id"] = pid
-            # Also refresh live rating/reviews/status if present
+            # Write real Google data directly to the fields the UI reads (0-5 scale)
             if rating is not None:
-                m["rating_google"] = rating
+                m["rating"] = rating
             if reviews is not None:
-                m["review_count_google"] = reviews
+                m["review_count"] = reviews
             if status:
                 m["business_status"] = status
+            # Drop legacy _google-suffixed fields if present
+            m.pop("rating_google", None)
+            m.pop("review_count_google", None)
 
             with open(mf, "w") as f:
                 json.dump(m, f, indent=2, ensure_ascii=False)

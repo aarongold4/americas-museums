@@ -1,0 +1,655 @@
+{
+  "run_at": "2026-12-07",
+  "auto_fixed": [
+    {
+      "slug": "african-american-museum-in-philadelphia",
+      "name": "African American Museum in Philadelphia",
+      "changes": [
+        "reviews 1,523 -> 1,524"
+      ]
+    },
+    {
+      "slug": "american-museum-of-natural-history",
+      "name": "American Museum of Natural History",
+      "changes": [
+        "reviews 27,422 -> 27,436"
+      ]
+    },
+    {
+      "slug": "art-institute-of-chicago",
+      "name": "Art Institute of Chicago",
+      "changes": [
+        "reviews 38,925 -> 38,946"
+      ]
+    },
+    {
+      "slug": "asian-art-museum-of-san-francisco",
+      "name": "Asian Art Museum of San Francisco",
+      "changes": [
+        "reviews 4,408 -> 4,409"
+      ]
+    },
+    {
+      "slug": "atlanta-history-center",
+      "name": "Atlanta History Center",
+      "changes": [
+        "reviews 1,255 -> 1,257"
+      ]
+    },
+    {
+      "slug": "boston-childrens-museum",
+      "name": "Boston Children's Museum",
+      "changes": [
+        "reviews 6,823 -> 6,827"
+      ]
+    },
+    {
+      "slug": "brooklyn-museum",
+      "name": "Brooklyn Museum",
+      "changes": [
+        "reviews 10,575 -> 10,576"
+      ]
+    },
+    {
+      "slug": "burke-museum-of-natural-history-and-culture",
+      "name": "Burke Museum of Natural History and Culture",
+      "changes": [
+        "reviews 1,218 -> 1,219"
+      ]
+    },
+    {
+      "slug": "cable-car-museum",
+      "name": "Cable Car Museum",
+      "changes": [
+        "reviews 7,282 -> 7,283"
+      ]
+    },
+    {
+      "slug": "california-academy-of-sciences",
+      "name": "California Academy of Sciences",
+      "changes": [
+        "reviews 6,664 -> 6,666"
+      ]
+    },
+    {
+      "slug": "chicago-history-museum",
+      "name": "Chicago History Museum",
+      "changes": [
+        "reviews 2,865 -> 2,866"
+      ]
+    },
+    {
+      "slug": "chihuly-garden-and-glass",
+      "name": "Chihuly Garden and Glass",
+      "changes": [
+        "reviews 25,511 -> 25,513"
+      ]
+    },
+    {
+      "slug": "cooper-hewitt-smithsonian-design-museum",
+      "name": "Cooper Hewitt, Smithsonian Design Museum",
+      "changes": [
+        "reviews 3,191 -> 3,192"
+      ]
+    },
+    {
+      "slug": "de-young-museum",
+      "name": "de Young Museum",
+      "changes": [
+        "reviews 10,032 -> 10,036"
+      ]
+    },
+    {
+      "slug": "dusable-black-history-museum",
+      "name": "DuSable Black History Museum",
+      "changes": [
+        "reviews 2,217 -> 2,216"
+      ]
+    },
+    {
+      "slug": "eastern-state-penitentiary",
+      "name": "Eastern State Penitentiary",
+      "changes": [
+        "reviews 2,584 -> 2,585"
+      ]
+    },
+    {
+      "slug": "exploratorium",
+      "name": "Exploratorium",
+      "changes": [
+        "reviews 8,878 -> 8,879"
+      ]
+    },
+    {
+      "slug": "field-museum",
+      "name": "Field Museum",
+      "changes": [
+        "reviews 32,600 -> 32,607"
+      ]
+    },
+    {
+      "slug": "frick-collection",
+      "name": "Frick Collection",
+      "changes": [
+        "reviews 5,303 -> 5,305"
+      ]
+    },
+    {
+      "slug": "getty-center",
+      "name": "Getty Center",
+      "changes": [
+        "reviews 37,942 -> 37,946"
+      ]
+    },
+    {
+      "slug": "getty-villa",
+      "name": "Getty Villa",
+      "changes": [
+        "reviews 12,156 -> 12,158"
+      ]
+    },
+    {
+      "slug": "harvard-art-museums",
+      "name": "Harvard Art Museums",
+      "changes": [
+        "reviews 3,955 -> 3,956"
+      ]
+    },
+    {
+      "slug": "high-museum-of-art",
+      "name": "High Museum of Art",
+      "changes": [
+        "reviews 6,268 -> 6,270"
+      ]
+    },
+    {
+      "slug": "hirshhorn-museum-and-sculpture-garden",
+      "name": "Hirshhorn Museum and Sculpture Garden",
+      "changes": [
+        "reviews 6,364 -> 6,366"
+      ]
+    },
+    {
+      "slug": "huntington-library",
+      "name": "Huntington Library, Art Museum, and Botanical Gardens",
+      "changes": [
+        "reviews 8,679 -> 8,683"
+      ]
+    },
+    {
+      "slug": "institute-of-contemporary-art-boston",
+      "name": "Institute of Contemporary Art Boston",
+      "changes": [
+        "reviews 4,579 -> 4,581"
+      ]
+    },
+    {
+      "slug": "intrepid-sea-air-and-space-museum",
+      "name": "Intrepid Sea, Air & Space Museum",
+      "changes": [
+        "reviews 47,954 -> 47,959"
+      ]
+    },
+    {
+      "slug": "isabella-stewart-gardner-museum",
+      "name": "Isabella Stewart Gardner Museum",
+      "changes": [
+        "reviews 11,571 -> 11,574"
+      ]
+    },
+    {
+      "slug": "john-f-kennedy-presidential-library-and-museum",
+      "name": "John F. Kennedy Presidential Library and Museum",
+      "changes": [
+        "reviews 1,359 -> 1,360"
+      ]
+    },
+    {
+      "slug": "legion-of-honor",
+      "name": "Legion of Honor",
+      "changes": [
+        "reviews 5,356 -> 5,358"
+      ]
+    },
+    {
+      "slug": "los-angeles-county-museum-of-art",
+      "name": "Los Angeles County Museum of Art",
+      "changes": [
+        "reviews 21,379 -> 21,385"
+      ]
+    },
+    {
+      "slug": "met-cloisters",
+      "name": "The Met Cloisters",
+      "changes": [
+        "reviews 9,288 -> 9,290"
+      ]
+    },
+    {
+      "slug": "metropolitan-museum-of-art",
+      "name": "Metropolitan Museum of Art",
+      "changes": [
+        "reviews 95,857 -> 95,877"
+      ]
+    },
+    {
+      "slug": "mit-museum",
+      "name": "MIT Museum",
+      "changes": [
+        "reviews 4,168 -> 4,169"
+      ]
+    },
+    {
+      "slug": "museum-of-contemporary-art-chicago",
+      "name": "Museum of Contemporary Art Chicago",
+      "changes": [
+        "reviews 6,769 -> 6,768"
+      ]
+    },
+    {
+      "slug": "museum-of-contemporary-art-los-angeles",
+      "name": "Museum of Contemporary Art Los Angeles",
+      "changes": [
+        "reviews 2,605 -> 2,606"
+      ]
+    },
+    {
+      "slug": "museum-of-fine-arts-boston",
+      "name": "Museum of Fine Arts, Boston",
+      "changes": [
+        "reviews 20,375 -> 20,381"
+      ]
+    },
+    {
+      "slug": "museum-of-flight",
+      "name": "Museum of Flight",
+      "changes": [
+        "reviews 18,893 -> 18,896"
+      ]
+    },
+    {
+      "slug": "museum-of-modern-art",
+      "name": "Museum of Modern Art",
+      "changes": [
+        "reviews 61,991 -> 62,005"
+      ]
+    },
+    {
+      "slug": "museum-of-science-boston",
+      "name": "Museum of Science Boston",
+      "changes": [
+        "reviews 23,782 -> 23,785"
+      ]
+    },
+    {
+      "slug": "national-hellenic-museum",
+      "name": "National Hellenic Museum",
+      "changes": [
+        "reviews 196 -> 197"
+      ]
+    },
+    {
+      "slug": "national-museum-of-african-american-history-and-culture",
+      "name": "National Museum of African American History and Culture",
+      "changes": [
+        "reviews 31,210 -> 31,212"
+      ]
+    },
+    {
+      "slug": "national-museum-of-american-history",
+      "name": "National Museum of American History",
+      "changes": [
+        "reviews 28,346 -> 28,352"
+      ]
+    },
+    {
+      "slug": "national-museum-of-mexican-art",
+      "name": "National Museum of Mexican Art",
+      "changes": [
+        "reviews 3,912 -> 3,913"
+      ]
+    },
+    {
+      "slug": "national-museum-of-natural-history",
+      "name": "National Museum of Natural History",
+      "changes": [
+        "reviews 59,398 -> 59,413"
+      ]
+    },
+    {
+      "slug": "national-museum-of-the-american-indian",
+      "name": "National Museum of the American Indian",
+      "changes": [
+        "reviews 11,424 -> 11,428"
+      ]
+    },
+    {
+      "slug": "national-nordic-museum",
+      "name": "National Nordic Museum",
+      "changes": [
+        "reviews 2,458 -> 2,460"
+      ]
+    },
+    {
+      "slug": "national-portrait-gallery",
+      "name": "National Portrait Gallery",
+      "changes": [
+        "reviews 13,820 -> 13,823"
+      ]
+    },
+    {
+      "slug": "natural-history-museum-of-la-county",
+      "name": "Natural History Museum of Los Angeles County",
+      "changes": [
+        "reviews 14,925 -> 14,926"
+      ]
+    },
+    {
+      "slug": "new-england-aquarium",
+      "name": "New England Aquarium",
+      "changes": [
+        "reviews 29,276 -> 29,277"
+      ]
+    },
+    {
+      "slug": "new-york-historical-society",
+      "name": "New-York Historical Society",
+      "changes": [
+        "reviews 820 -> 821"
+      ]
+    },
+    {
+      "slug": "norton-simon-museum",
+      "name": "Norton Simon Museum",
+      "changes": [
+        "reviews 3,563 -> 3,564"
+      ]
+    },
+    {
+      "slug": "penn-museum",
+      "name": "Penn Museum",
+      "changes": [
+        "reviews 3,016 -> 3,017"
+      ]
+    },
+    {
+      "slug": "petersen-automotive-museum",
+      "name": "Petersen Automotive Museum",
+      "changes": [
+        "reviews 14,316 -> 14,319"
+      ]
+    },
+    {
+      "slug": "philadelphia-museum-of-art",
+      "name": "Philadelphia Museum of Art",
+      "changes": [
+        "reviews 23,847 -> 23,851"
+      ]
+    },
+    {
+      "slug": "please-touch-museum",
+      "name": "Please Touch Museum",
+      "changes": [
+        "reviews 7,442 -> 7,443"
+      ]
+    },
+    {
+      "slug": "san-francisco-museum-of-modern-art",
+      "name": "San Francisco Museum of Modern Art",
+      "changes": [
+        "reviews 16,806 -> 16,813"
+      ]
+    },
+    {
+      "slug": "solomon-r-guggenheim-museum",
+      "name": "Solomon R. Guggenheim Museum",
+      "changes": [
+        "reviews 27,152 -> 27,161"
+      ]
+    },
+    {
+      "slug": "the-broad",
+      "name": "The Broad",
+      "changes": [
+        "reviews 18,502 -> 18,506"
+      ]
+    },
+    {
+      "slug": "uss-constitution-museum",
+      "name": "USS Constitution Museum",
+      "changes": [
+        "reviews 8,605 -> 8,607"
+      ]
+    },
+    {
+      "slug": "whitney-museum-of-american-art",
+      "name": "Whitney Museum of American Art",
+      "changes": [
+        "reviews 15,443 -> 15,446"
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "slug": "cartoon-art-museum",
+      "name": "Cartoon Art Museum",
+      "kind": "closure",
+      "detail": "Google reports business_status=CLOSED_TEMPORARILY"
+    },
+    {
+      "slug": "contemporary-jewish-museum",
+      "name": "Contemporary Jewish Museum",
+      "kind": "closure",
+      "detail": "Google reports business_status=CLOSED_TEMPORARILY"
+    },
+    {
+      "slug": "la-brea-tar-pits-and-museum",
+      "name": "La Brea Tar Pits and Museum",
+      "kind": "closure",
+      "detail": "Google reports business_status=CLOSED_TEMPORARILY"
+    }
+  ],
+  "unreachable": [
+    "wing-luke-museum",
+    "world-of-coca-cola"
+  ],
+  "missing_place_id": [
+    {
+      "slug": "adventure-science-center",
+      "name": "Adventure Science Center"
+    },
+    {
+      "slug": "architectural-heritage-center",
+      "name": "Architectural Heritage Center"
+    },
+    {
+      "slug": "austin-nature-and-science-center",
+      "name": "Austin Nature & Science Center"
+    },
+    {
+      "slug": "belle-meade-historic-site-and-winery",
+      "name": "Belle Meade Historic Site and Winery"
+    },
+    {
+      "slug": "belmont-mansion",
+      "name": "Belmont Mansion"
+    },
+    {
+      "slug": "blanton-museum-of-art",
+      "name": "Blanton Museum of Art"
+    },
+    {
+      "slug": "bullock-texas-state-history-museum",
+      "name": "Bullock Texas State History Museum"
+    },
+    {
+      "slug": "cheekwood-estate-and-gardens",
+      "name": "Cheekwood Estate and Gardens"
+    },
+    {
+      "slug": "country-music-hall-of-fame-and-museum",
+      "name": "Country Music Hall of Fame and Museum"
+    },
+    {
+      "slug": "frist-art-museum",
+      "name": "Frist Art Museum"
+    },
+    {
+      "slug": "george-washington-carver-museum-austin",
+      "name": "George Washington Carver Museum, Cultural and Genealogy Center"
+    },
+    {
+      "slug": "harry-ransom-center",
+      "name": "Harry Ransom Center"
+    },
+    {
+      "slug": "japanese-american-museum-of-oregon",
+      "name": "Japanese American Museum of Oregon"
+    },
+    {
+      "slug": "johnny-cash-museum",
+      "name": "Johnny Cash Museum"
+    },
+    {
+      "slug": "lane-motor-museum",
+      "name": "Lane Motor Museum"
+    },
+    {
+      "slug": "lbj-presidential-library",
+      "name": "LBJ Presidential Library"
+    },
+    {
+      "slug": "mexic-arte-museum",
+      "name": "Mexic-Arte Museum"
+    },
+    {
+      "slug": "musicians-hall-of-fame-and-museum",
+      "name": "Musicians Hall of Fame and Museum"
+    },
+    {
+      "slug": "national-museum-of-african-american-music",
+      "name": "National Museum of African American Music"
+    },
+    {
+      "slug": "neill-cochran-house-museum",
+      "name": "Neill-Cochran House Museum"
+    },
+    {
+      "slug": "oregon-historical-society-museum",
+      "name": "Oregon Historical Society Museum"
+    },
+    {
+      "slug": "oregon-jewish-museum-and-center-for-holocaust-education",
+      "name": "Oregon Jewish Museum and Center for Holocaust Education"
+    },
+    {
+      "slug": "oregon-maritime-museum",
+      "name": "Oregon Maritime Museum"
+    },
+    {
+      "slug": "oregon-museum-of-science-and-industry",
+      "name": "Oregon Museum of Science and Industry"
+    },
+    {
+      "slug": "oregon-rail-heritage-center",
+      "name": "Oregon Rail Heritage Center"
+    },
+    {
+      "slug": "patsy-cline-museum",
+      "name": "Patsy Cline Museum"
+    },
+    {
+      "slug": "pittock-mansion",
+      "name": "Pittock Mansion"
+    },
+    {
+      "slug": "portland-art-museum",
+      "name": "Portland Art Museum"
+    },
+    {
+      "slug": "portland-chinatown-museum",
+      "name": "Portland Chinatown Museum"
+    },
+    {
+      "slug": "portland-police-museum",
+      "name": "Portland Police Museum"
+    },
+    {
+      "slug": "starks-vacuum-museum",
+      "name": "Stark's Vacuum Museum"
+    },
+    {
+      "slug": "tennessee-state-museum",
+      "name": "Tennessee State Museum"
+    },
+    {
+      "slug": "texas-capitol-visitors-center",
+      "name": "Texas Capitol Visitors Center"
+    },
+    {
+      "slug": "texas-science-and-natural-history-museum",
+      "name": "Texas Science and Natural History Museum"
+    },
+    {
+      "slug": "the-breman-museum",
+      "name": "The Breman Museum"
+    },
+    {
+      "slug": "the-contemporary-austin",
+      "name": "The Contemporary Austin"
+    },
+    {
+      "slug": "the-hermitage",
+      "name": "The Hermitage"
+    },
+    {
+      "slug": "the-parthenon",
+      "name": "The Parthenon"
+    },
+    {
+      "slug": "thinkery",
+      "name": "Thinkery"
+    },
+    {
+      "slug": "travellers-rest-historic-house-museum",
+      "name": "Travellers Rest Historic House Museum"
+    },
+    {
+      "slug": "umlauf-sculpture-garden-and-museum",
+      "name": "Umlauf Sculpture Garden and Museum"
+    },
+    {
+      "slug": "world-forestry-center-discovery-museum",
+      "name": "World Forestry Center Discovery Museum"
+    }
+  ],
+  "rerank_changes": [
+    "Adventure Science Center (Nashville): rank -> 1",
+    "Patsy Cline Museum (Nashville): rank -> 2",
+    "Travellers Rest Historic House Museum (Nashville): rank -> 3",
+    "Belle Meade Historic Site and Winery (Nashville): rank -> 4",
+    "Lane Motor Museum (Nashville): rank -> 5",
+    "Country Music Hall of Fame and Museum (Nashville): rank -> 6",
+    "The Hermitage (Nashville): rank -> 7",
+    "National Museum of African American Music (Nashville): rank -> 8",
+    "Tennessee State Museum (Nashville): rank -> 9",
+    "Johnny Cash Museum (Nashville): rank -> 10",
+    "The Parthenon (Nashville): rank -> 12",
+    "Cheekwood Estate and Gardens (Nashville): rank -> 13",
+    "Musicians Hall of Fame and Museum (Nashville): rank -> 14",
+    "Frist Art Museum (Nashville): rank -> 15",
+    "Stark's Vacuum Museum (Portland): rank -> 1",
+    "Japanese American Museum of Oregon (Portland): rank -> 2",
+    "Oregon Museum of Science and Industry (Portland): rank -> 3",
+    "Oregon Maritime Museum (Portland): rank -> 4",
+    "Oregon Historical Society Museum (Portland): rank -> 5",
+    "Portland Police Museum (Portland): rank -> 6",
+    "Pittock Mansion (Portland): rank -> 7",
+    "Portland Chinatown Museum (Portland): rank -> 8",
+    "Architectural Heritage Center (Portland): rank -> 9",
+    "World Forestry Center Discovery Museum (Portland): rank -> 10",
+    "Portland Art Museum (Portland): rank -> 11",
+    "Oregon Jewish Museum and Center for Holocaust Education (Portland): rank -> 12",
+    "Oregon Rail Heritage Center (Portland): rank -> 13"
+  ]
+}

@@ -40,5 +40,9 @@
   "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/LBJ_Presidential_LIbrary_-_UT_Austin_%2854984753236%29.jpg?width=1000",
   "gallery_images": [],
   "photo_credit": "via Wikimedia Commons / Lyndon Baines Johnson Library and Museum",
-  "city_rank": 1
+  "city_rank": 1,
+  "google_place_id": "ChIJ-WVL_5C1RIYRfDHlppbnLYE",
+  "rating_google": 4.7,
+  "review_count_google": 1611,
+  "business_status": "OPERATIONAL"
 }

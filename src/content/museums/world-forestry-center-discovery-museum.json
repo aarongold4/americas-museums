@@ -41,5 +41,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/World_Forestry_Center.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Forestry_Building_at_Lewis_and_Clark_Exposition.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / World Forestry Center"
+  "photo_credit": "via Wikipedia / World Forestry Center",
+  "google_place_id": "ChIJgzHm2SsKlVQRuYdO0b0lVV0",
+  "rating_google": 4.5,
+  "review_count_google": 443,
+  "business_status": "OPERATIONAL"
 }

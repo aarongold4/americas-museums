@@ -53,5 +53,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_Mark_Building_-_Oregon.JPG?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum_interior_%28September_2013%29_-_1.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / Portland Art Museum"
+  "photo_credit": "via Wikipedia / Portland Art Museum",
+  "google_place_id": "ChIJRWYlJxsKlVQRbcha0Cf-cO0",
+  "rating_google": 4.6,
+  "review_count_google": 6625,
+  "business_status": "OPERATIONAL"
 }

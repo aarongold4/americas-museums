@@ -37,5 +37,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/The_thinkery_austin_2014.jpg?width=800"
   ],
   "photo_credit": "via Wikipedia / Thinkery",
-  "city_rank": 4
+  "city_rank": 4,
+  "google_place_id": "ChIJgarVmgi1RIYRpz5iYeJkXlA",
+  "rating_google": 4.6,
+  "review_count_google": 5749,
+  "business_status": "OPERATIONAL"
 }

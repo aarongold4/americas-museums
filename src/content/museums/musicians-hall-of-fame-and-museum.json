@@ -25,5 +25,9 @@
   "admission_from": 28,
   "admission_text": "general admission",
   "hours_today": "10 AM – 5 PM",
-  "hours_summary": "Mon–Sat 10 AM – 5 PM · closed Sun"
+  "hours_summary": "Mon–Sat 10 AM – 5 PM · closed Sun",
+  "google_place_id": "ChIJL7O-21dmZIgRaAWY7QV7RIo",
+  "rating_google": 4.7,
+  "review_count_google": 2588,
+  "business_status": "OPERATIONAL"
 }

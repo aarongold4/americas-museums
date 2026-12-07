@@ -43,5 +43,9 @@
   },
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Neill_cochran_house_2007.jpg/1280px-Neill_cochran_house_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "photo_credit": "via Wikimedia Commons / Neill–Cochran House",
-  "city_rank": 7
+  "city_rank": 7,
+  "google_place_id": "ChIJ2wjADHq1RIYRTKOxK9Dl3ag",
+  "rating_google": 4.6,
+  "review_count_google": 244,
+  "business_status": "OPERATIONAL"
 }

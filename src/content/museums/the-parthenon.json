@@ -41,5 +41,9 @@
   "admission_from": 15,
   "admission_text": "general admission",
   "hours_today": "9 AM – 4:30 PM",
-  "hours_summary": "Mon–Sat 9 AM – 4:30 PM · Sun 12:30 – 4:30 PM"
+  "hours_summary": "Mon–Sat 9 AM – 4:30 PM · Sun 12:30 – 4:30 PM",
+  "google_place_id": "ChIJ5Y_y1kthZIgRpuE6xnvT9HA",
+  "rating_google": 4.6,
+  "review_count_google": 15685,
+  "business_status": "OPERATIONAL"
 }

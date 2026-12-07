@@ -41,5 +41,9 @@
   "admission_from": 30,
   "admission_text": "general admission (mansion + grounds)",
   "hours_today": "9 AM – 4 PM (grounds until 5 PM)",
-  "hours_summary": "daily 9 AM – 4 PM · grounds close 5 PM"
+  "hours_summary": "daily 9 AM – 4 PM · grounds close 5 PM",
+  "google_place_id": "ChIJf2rnpoJqZIgRQyx--6HBumM",
+  "rating_google": 4.7,
+  "review_count_google": 6104,
+  "business_status": "OPERATIONAL"
 }

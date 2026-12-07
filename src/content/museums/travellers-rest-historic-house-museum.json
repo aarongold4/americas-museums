@@ -36,5 +36,9 @@
   "admission_from": 15,
   "admission_text": "guided house tour",
   "hours_today": "closed Mondays",
-  "hours_summary": "Tue–Sat 10 AM – 4:30 PM · closed Sun–Mon"
+  "hours_summary": "Tue–Sat 10 AM – 4:30 PM · closed Sun–Mon",
+  "google_place_id": "ChIJ17iLURJlZIgR2K2VosOpUvs",
+  "rating_google": 4.6,
+  "review_count_google": 343,
+  "business_status": "OPERATIONAL"
 }

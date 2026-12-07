@@ -33,5 +33,9 @@
   },
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg/1280px-Mosasaur_Texas_Science_and_Natural_History_Museum_Austin_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "photo_credit": "via Wikimedia Commons / Texas Science and Natural History Museum",
-  "city_rank": 9
+  "city_rank": 9,
+  "google_place_id": "ChIJvSqruJq1RIYRFmf-PjEvpC8",
+  "rating_google": 4.5,
+  "review_count_google": 1081,
+  "business_status": "OPERATIONAL"
 }

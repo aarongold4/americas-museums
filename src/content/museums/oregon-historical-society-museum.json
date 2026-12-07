@@ -37,5 +37,9 @@
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Sovereign_Hotel_Oregon_Historical_Society_-_Portland_Oregon.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Oregon Historical Society"
+  "photo_credit": "via Wikipedia / Oregon Historical Society",
+  "google_place_id": "ChIJ6TC9kRoKlVQRLZcXaqdZ4aE",
+  "rating_google": 4.6,
+  "review_count_google": 396,
+  "business_status": "OPERATIONAL"
 }

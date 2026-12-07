@@ -38,5 +38,9 @@
   },
   "hero_image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Umlauf_garden1_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "photo_credit": "via Wikimedia Commons / Umlauf Sculpture Garden and Museum",
-  "city_rank": 11
+  "city_rank": 11,
+  "google_place_id": "ChIJg1OPKz21RIYRK7eNU47JTDk",
+  "rating_google": 4.5,
+  "review_count_google": 1375,
+  "business_status": "OPERATIONAL"
 }

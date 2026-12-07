@@ -34,5 +34,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Police_museum_-_Portland%2C_Oregon_%28cropped%29.JPG?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Museum_btn.png?width=800"
   ],
-  "photo_credit": "via Wikipedia / Portland Police Museum"
+  "photo_credit": "via Wikipedia / Portland Police Museum",
+  "google_place_id": "ChIJp3fX0Q8KlVQRoVq4ICk17vY",
+  "rating_google": 4.1,
+  "review_count_google": 35,
+  "business_status": "OPERATIONAL"
 }

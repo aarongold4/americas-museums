@@ -13,5 +13,9 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 4
+  "city_rank": 4,
+  "google_place_id": "ChIJSfBYBQcKlVQRgiG3UDwzVYw",
+  "rating_google": 3.7,
+  "review_count_google": 102,
+  "business_status": "OPERATIONAL"
 }

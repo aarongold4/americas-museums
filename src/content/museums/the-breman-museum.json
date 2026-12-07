@@ -42,5 +42,9 @@
     }
   ],
   "distance_landmark": "In Midtown, near MARTA Arts Center station",
-  "city_rank": 13
+  "city_rank": 13,
+  "google_place_id": "ChIJrWtL6lAE9YgRQ2CYdWX6Mko",
+  "rating_google": 4.7,
+  "review_count_google": 228,
+  "business_status": "OPERATIONAL"
 }

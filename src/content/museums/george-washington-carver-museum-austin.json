@@ -39,5 +39,9 @@
   },
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Washington_Carver_Museum_Austin_TX.jpg/1280px-George_Washington_Carver_Museum_Austin_TX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "photo_credit": "via Wikimedia Commons / George Washington Carver Museum and Cultural Center",
-  "city_rank": 5
+  "city_rank": 5,
+  "google_place_id": "ChIJS3s0r-i0RIYRTEM4gAvkanA",
+  "rating_google": 4.7,
+  "review_count_google": 572,
+  "business_status": "OPERATIONAL"
 }

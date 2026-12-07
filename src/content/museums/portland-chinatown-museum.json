@@ -19,5 +19,9 @@
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Portland%2C_Oregon%2C_US_-_August_2025_-_510_%28cropped%29.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Portland Chinatown Museum"
+  "photo_credit": "via Wikipedia / Portland Chinatown Museum",
+  "google_place_id": "ChIJo2eUuAAKlVQRLBf2Y1wAlss",
+  "rating_google": 4.9,
+  "review_count_google": 95,
+  "business_status": "OPERATIONAL"
 }

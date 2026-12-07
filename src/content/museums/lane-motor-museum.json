@@ -47,5 +47,9 @@
   "admission_from": 15,
   "admission_text": "adult general admission",
   "hours_today": "10 AM – 5 PM",
-  "hours_summary": "Mon, Thu–Sun 10 AM – 5 PM · closed Tue–Wed"
+  "hours_summary": "Mon, Thu–Sun 10 AM – 5 PM · closed Tue–Wed",
+  "google_place_id": "ChIJeSyP_K5oZIgRIWnykjaj0og",
+  "rating_google": 4.8,
+  "review_count_google": 3723,
+  "business_status": "OPERATIONAL"
 }

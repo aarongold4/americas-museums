@@ -48,5 +48,9 @@
   "admission_from": 32,
   "admission_text": "general admission (ages 13+)",
   "hours_today": "9 AM – 5 PM",
-  "hours_summary": "Mon–Sun 9 AM – 5 PM"
+  "hours_summary": "Mon–Sun 9 AM – 5 PM",
+  "google_place_id": "ChIJS2U0MVxmZIgRZw7MYMgQuKU",
+  "rating_google": 4.6,
+  "review_count_google": 20916,
+  "business_status": "OPERATIONAL"
 }

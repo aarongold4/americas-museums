@@ -33,5 +33,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Belmont_Principal_Bedroom.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Belmont_library_with_uniforms_on_chairs.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Belmont Mansion (Tennessee)"
+  "photo_credit": "via Wikipedia / Belmont Mansion (Tennessee)",
+  "admission_from": 18,
+  "admission_text": "general admission (self-guided)",
+  "hours_today": "10 AM – 4:30 PM",
+  "hours_summary": "Mon–Sat 10 AM – 4:30 PM · Sun 11 AM – 4:30 PM"
 }

@@ -21,5 +21,9 @@
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Musicians Hall of Fame and Museum"
+  "photo_credit": "via Wikipedia / Musicians Hall of Fame and Museum",
+  "admission_from": 28,
+  "admission_text": "general admission",
+  "hours_today": "10 AM – 5 PM",
+  "hours_summary": "Mon–Sat 10 AM – 5 PM · closed Sun"
 }

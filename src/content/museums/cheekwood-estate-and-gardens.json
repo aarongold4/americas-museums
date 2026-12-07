@@ -40,5 +40,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Reverie_%28Young_Woman_with_Violin_and_Rose%29_by_Theodore_Robinson.png?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/WTN_PeepHoles_082.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / Cheekwood Botanical Garden and Museum of Art"
+  "photo_credit": "via Wikipedia / Cheekwood Botanical Garden and Museum of Art",
+  "admission_from": 20,
+  "admission_text": "gardens only (gardens + mansion from $26)",
+  "hours_today": "9 AM – 3:30 PM · Holiday LIGHTS 4:30 – 10 PM",
+  "hours_summary": "Tue–Sun 9 AM – 3:30 PM · closed Mon daytime · Holiday LIGHTS nightly through Jan 3"
 }

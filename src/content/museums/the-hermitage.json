@@ -1,7 +1,7 @@
 {
   "name": "The Hermitage",
   "short_name": "The Hermitage",
-  "city": "Hermitage",
+  "city": "Nashville",
   "state": "TN",
   "address": "4580 Rachel's Ln, Hermitage, TN 37076",
   "lat": 36.21497,
@@ -37,5 +37,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_Tornado_Damage_1998.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Hermitage_plantation_stamp.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / The Hermitage (Nashville, Tennessee)"
+  "photo_credit": "via Wikipedia / The Hermitage (Nashville, Tennessee)",
+  "admission_from": 30,
+  "admission_text": "general admission (mansion + grounds)",
+  "hours_today": "9 AM – 4 PM (grounds until 5 PM)",
+  "hours_summary": "daily 9 AM – 4 PM · grounds close 5 PM"
 }

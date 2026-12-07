@@ -8,7 +8,7 @@
   "lng": -86.78167,
   "discipline": "Art",
   "founded": 2001,
-  "hours_summary": "Mon 10 AM – 5:30 PM · Thu 10 AM – 8 PM · Fri–Sat 10 AM – 5:30 PM · Sun 1 PM – 5:30 PM · closed Tue–Wed",
+  "hours_summary": "Mon/Fri/Sat 10 AM – 5:30 PM · Thu 10 AM – 8 PM · Sun 1 – 5:30 PM · closed Tue–Wed",
   "hours_today": "10 AM – 5:30 PM",
   "visit_time": "1.5–2 hours",
   "best_for": "Art lovers, families (ArtQuest), travelers between exhibitions",
@@ -39,5 +39,7 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/U.S._Post_Office_-_Nashville_02.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Frist Art Museum"
+  "photo_credit": "via Wikipedia / Frist Art Museum",
+  "admission_from": 20,
+  "admission_text": "general admission (free under 19)"
 }

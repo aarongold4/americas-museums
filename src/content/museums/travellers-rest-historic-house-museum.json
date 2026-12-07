@@ -32,5 +32,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/HistoricPlacesNationalRegisterPlaque.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / Travellers Rest (Nashville, Tennessee)"
+  "photo_credit": "via Wikipedia / Travellers Rest (Nashville, Tennessee)",
+  "admission_from": 15,
+  "admission_text": "guided house tour",
+  "hours_today": "closed Mondays",
+  "hours_summary": "Tue–Sat 10 AM – 4:30 PM · closed Sun–Mon"
 }

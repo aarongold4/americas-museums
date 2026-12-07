@@ -37,5 +37,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_Plantation_during_snowstorm_on_January_22%2C_2016.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Belle_Meade_horse_gravestone.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / Belle Meade Plantation"
+  "photo_credit": "via Wikipedia / Belle Meade Plantation",
+  "admission_from": 24,
+  "admission_text": "grounds only (mansion tour from $32)",
+  "hours_today": "9 AM – 5 PM",
+  "hours_summary": "daily 9 AM – 5 PM"
 }

@@ -44,5 +44,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Inside_Country_Music_Hall_of_Fame_and_museum_Exibits.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_2022a.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Country Music Hall of Fame and Museum"
+  "photo_credit": "via Wikipedia / Country Music Hall of Fame and Museum",
+  "admission_from": 32,
+  "admission_text": "general admission (ages 13+)",
+  "hours_today": "9 AM – 5 PM",
+  "hours_summary": "Mon–Sun 9 AM – 5 PM"
 }

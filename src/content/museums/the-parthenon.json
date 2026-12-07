@@ -37,5 +37,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Parthenon_Nashville.png?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Statues_%28center%29_at_Parthenon%2C_Nashville%2C_TN%2C_US.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Parthenon (Nashville)"
+  "photo_credit": "via Wikipedia / Parthenon (Nashville)",
+  "admission_from": 15,
+  "admission_text": "general admission",
+  "hours_today": "9 AM – 4:30 PM",
+  "hours_summary": "Mon–Sat 9 AM – 4:30 PM · Sun 12:30 – 4:30 PM"
 }

@@ -9,7 +9,7 @@
   "discipline": "History",
   "founded": 1937,
   "admission_from": 0,
-  "admission_text": "free",
+  "admission_text": "free general admission",
   "visit_time": "2 hours",
   "best_for": "Tennessee history, families, free-day travelers",
   "tagline": "Free state history museum covering Tennessee from prehistory through the 20th century, with Civil War flags, uniforms and weapons.",
@@ -45,5 +45,7 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/New_Tennessee_State_Museum.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Tennessee_State_Museum_2022i.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Tennessee State Museum"
+  "photo_credit": "via Wikipedia / Tennessee State Museum",
+  "hours_today": "closed Mondays",
+  "hours_summary": "Tue–Sat 10 AM – 5 PM · Sun 1 – 5 PM · closed Mon"
 }

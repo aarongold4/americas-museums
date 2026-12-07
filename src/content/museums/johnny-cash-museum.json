@@ -8,7 +8,7 @@
   "lng": -86.77583,
   "discipline": "Specialized",
   "founded": 2013,
-  "hours_summary": "Open daily except Thanksgiving and Christmas",
+  "hours_summary": "Mon–Sun 9 AM – 7 PM",
   "visit_time": "1–1.5 hours",
   "best_for": "Johnny Cash fans, Sun Records fans",
   "tagline": "The world's largest Johnny Cash collection, from the 'I Walk the Line' gold record to a wall of Cash's Martin guitars.",
@@ -36,5 +36,8 @@
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Johnny_Cash_Museum%2C_Nashville.JPG?width=800"
   ],
-  "photo_credit": "via Wikipedia / Johnny Cash Museum"
+  "photo_credit": "via Wikipedia / Johnny Cash Museum",
+  "admission_from": 28,
+  "admission_text": "general admission (plus tax)",
+  "hours_today": "9 AM – 7 PM"
 }

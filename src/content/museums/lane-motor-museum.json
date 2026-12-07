@@ -43,5 +43,9 @@
     "https://en.wikipedia.org/wiki/Special:FilePath/Lane_Motor_Museum.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Line_of_four_Micro_Cars_%28Lane_Motor_Museum%29.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Lane Motor Museum"
+  "photo_credit": "via Wikipedia / Lane Motor Museum",
+  "admission_from": 15,
+  "admission_text": "adult general admission",
+  "hours_today": "10 AM – 5 PM",
+  "hours_summary": "Mon, Thu–Sun 10 AM – 5 PM · closed Tue–Wed"
 }

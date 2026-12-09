@@ -33,6 +33,7 @@ jobs:
         run: python3 scripts/weekly_audit.py
 
       - name: Commit auto-fixes
+        id: commit
         run: |
           git config user.name "Weekly Audit Bot"
           git config user.email "actions@github.com"
@@ -48,6 +49,7 @@ jobs:
               git rebase origin/main || { git rebase --abort; exit 1; }
               if git push origin main; then
                 echo "pushed on attempt $i"
+                echo "committed=true" >> "$GITHUB_OUTPUT"
                 exit 0
               fi
               sleep 5
@@ -57,3 +59,12 @@ jobs:
           else
             echo "No changes to commit."
           fi
+
+      - name: Trigger deploy
+        if: steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # GITHUB_TOKEN pushes don't fire the push trigger (anti-loop), so
+          # dispatch deploy.yml directly on the new HEAD.
+          gh workflow run deploy.yml --ref main

@@ -113,8 +113,11 @@ INTERIOR_RE = re.compile(
     r"ceiling|detail|interior|gallery_(?:floor|wall)|wall|close.?up|"
     r"specimen|skeleton|fossil|artifact|sculpture|painting|portrait_of|"
     r"statue|bust|exhibit_|installation|turrell|barylamda|dinosaur|"
+    r"cave_bear|mammoth|mastodon|tyrannosaurus|t.?rex|triceratops|"
+    r"saber.?tooth|dire_wolf|fmnh_[A-Z]|amnh_[A-Z]|"
     r"propaganda|antisemit|antisemitism|anti.?jew|yellow_star|yellow_badge|"
     r"hate|nazi|holocaust_victims|ghetto|deportation|pogrom|camp_|"
+    r"arbeit_macht_frei|arbeit macht frei|concentration_camp|"
     r"ambrotype|daguerreotype|woodcut|engraving|lithograph|postcard|"
     r"document|manuscript|book_cover|page_1|lcf_",
     re.I,
@@ -173,7 +176,10 @@ def commons_info(filename):
 
 def score_photo(filename, info):
     """Higher is better. -1 means disqualified."""
-    if JUNK_RE.search(filename):
+    # Wikipedia's API returns titles with spaces; Commons URLs use underscores.
+    # Normalize to underscores so regex patterns match both.
+    name_norm = filename.replace(" ", "_")
+    if JUNK_RE.search(name_norm):
         return -1
     mime = (info.get("mime") or "").lower()
     if not mime.startswith("image/"):
@@ -192,10 +198,10 @@ def score_photo(filename, info):
     if 1.3 <= aspect <= 2.0:
         score += 1_000_000
     # big bonus for exterior / building keywords
-    if EXTERIOR_RE.search(filename):
+    if EXTERIOR_RE.search(name_norm):
         score += 5_000_000
     # heavy penalty for interior / specimen / artifact photos
-    if INTERIOR_RE.search(filename):
+    if INTERIOR_RE.search(name_norm):
         score -= 3_000_000
     return score
 

@@ -40,18 +40,32 @@ WIKI_TITLE = {
     "legion-of-honor": "Legion_of_Honor_(museum)",
 }
 
-# Hand-picked overrides. Written as (filename, credit).
+# Hand-picked overrides. Value is list of candidates tried in order.
+# Each is (filename, credit). First existing file wins.
 OVERRIDES = {
-    "national-portrait-gallery": (
-        "Frederick Douglass (circa 1879) (cropped).jpg",
-        "Frederick Douglass, ca. 1879, by George Kendall Warren · Public domain · via Wikimedia Commons",
-    ),
-    # USHMM: never ship the Auschwitz replica gate as the thumbnail hero —
-    # it reads poorly without context. Use the 14th Street facade instead.
-    "united-states-holocaust-memorial-museum": (
-        "USHMM 2007.jpg",
-        "via Wikimedia Commons",
-    ),
+    "national-portrait-gallery": [
+        ("Frederick Douglass (circa 1879) (cropped).jpg",
+         "Frederick Douglass, ca. 1879, by George Kendall Warren · Public domain · via Wikimedia Commons"),
+    ],
+    # USHMM: NEVER ship the Auschwitz replica gate as the hero thumbnail.
+    "united-states-holocaust-memorial-museum": [],  # falls through to picker; auschwitz files are blocked in JUNK_RE
+}
+
+# Commons categories to prefer over the Wikipedia article's image set.
+# Museum categories have more real exterior shots than the small set a
+# Wikipedia article uses, and the category contents are curated.
+COMMONS_CATEGORIES = {
+    "united-states-holocaust-memorial-museum": "United States Holocaust Memorial Museum",
+    "national-museum-of-african-american-music": "National Museum of African American Music",
+    "oregon-historical-society-museum": "Oregon Historical Society",
+    "field-museum": "Field Museum of Natural History (building)",
+    "art-institute-of-chicago": "Art Institute of Chicago (building)",
+    "legion-of-honor": "Palace of the Legion of Honor",
+    "de-young-museum": "M. H. de Young Memorial Museum",
+    "museum-of-pop-culture": "Museum of Pop Culture",
+    "museum-of-flight": "Museum of Flight",
+    "la-brea-tar-pits-and-museum": "La Brea Tar Pits",
+    "glbt-historical-society-museum": "GLBT Historical Society",
 }
 
 LOGO_RE = re.compile(r"logo|wordmark|svg$", re.I)
@@ -160,11 +174,21 @@ def score_photo(filename, info):
     return score
 
 
-def pick_hero(title):
-    files = wiki_page_images(title)
-    print(f"  {len(files)} images on page", flush=True)
+def commons_category_files(category):
+    """List files directly under a Commons category."""
+    api = (
+        "https://commons.wikimedia.org/w/api.php?action=query&format=json"
+        "&list=categorymembers&cmtype=file&cmlimit=100"
+        f"&cmtitle={urllib.parse.quote('Category:' + category)}"
+    )
+    data = http_get_json(api)
+    return [m["title"].replace("File:", "") for m in data.get("query", {}).get("categorymembers", [])]
+
+
+def rank_files(filenames):
+    """Score a list of Commons filenames and return the best (fn, info) or None."""
     candidates = []
-    for fn in files:
+    for fn in filenames:
         try:
             info = commons_info(fn)
         except Exception as e:
@@ -175,12 +199,31 @@ def pick_hero(title):
         s = score_photo(fn, info)
         if s > 0:
             candidates.append((s, fn, info))
-        time.sleep(0.5)  # polite
+        time.sleep(0.4)  # polite
     if not candidates:
         return None
     candidates.sort(key=lambda x: -x[0])
     _, fn, info = candidates[0]
     return {"file": fn, **info}
+
+
+def pick_hero(title, category=None):
+    """Pick best photo. When a Commons category is given, prefer it (museum
+    categories have more real exterior shots than Wikipedia's small image set).
+    Fall back to the Wikipedia article's images if the category comes up empty."""
+    if category:
+        try:
+            cat_files = commons_category_files(category)
+            print(f"  {len(cat_files)} files in Commons category '{category}'", flush=True)
+            pick = rank_files(cat_files)
+            if pick:
+                return pick
+            print(f"  no suitable photo in category, falling back to wiki page", flush=True)
+        except Exception as e:
+            print(f"  category lookup failed ({e}), falling back to wiki page", flush=True)
+    files = wiki_page_images(title)
+    print(f"  {len(files)} images on wiki page", flush=True)
+    return rank_files(files)
 
 
 def format_credit(info):
@@ -212,30 +255,34 @@ def main():
             continue
         print(f"\n=== {slug}", flush=True)
 
+        used_override = False
         if slug in OVERRIDES:
-            fn, credit = OVERRIDES[slug]
-            try:
-                info = commons_info(fn)
-            except Exception as e:
-                print(f"  override lookup failed: {e}", flush=True)
-                skipped += 1
-                continue
-            if not info or not info.get("url"):
-                print(f"  override file missing", flush=True)
-                skipped += 1
-                continue
-            d["hero_image"] = info["url"]
-            d["photo_credit"] = credit
-        else:
+            for fn, credit in OVERRIDES[slug]:
+                try:
+                    info = commons_info(fn)
+                except Exception as e:
+                    print(f"  override '{fn}' lookup failed: {e}", flush=True)
+                    continue
+                if info and info.get("url"):
+                    d["hero_image"] = info["url"]
+                    d["photo_credit"] = credit
+                    used_override = True
+                    print(f"  override ✓ {fn}", flush=True)
+                    break
+                else:
+                    print(f"  override '{fn}' missing on Commons", flush=True)
+
+        if not used_override:
             title = WIKI_TITLE.get(slug, d["name"].replace(" ", "_"))
+            category = COMMONS_CATEGORIES.get(slug)
             try:
-                pick = pick_hero(title)
+                pick = pick_hero(title, category=category)
             except Exception as e:
                 print(f"  wiki fetch failed: {e}", flush=True)
                 skipped += 1
                 continue
             if not pick:
-                print(f"  no suitable photo on wiki page", flush=True)
+                print(f"  no suitable photo found", flush=True)
                 skipped += 1
                 continue
             d["hero_image"] = pick["url"]

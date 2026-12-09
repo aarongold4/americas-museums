@@ -55,16 +55,36 @@ OVERRIDES = {
 # Museum categories have more real exterior shots than the small set a
 # Wikipedia article uses, and the category contents are curated.
 COMMONS_CATEGORIES = {
-    "united-states-holocaust-memorial-museum": "United States Holocaust Memorial Museum",
+    # USHMM's main category contains lots of exhibit/artifact photos (even
+    # antisemitic propaganda the museum displays); target the building-only
+    # subcategory instead. Fall through to the main category if it doesn't exist.
+    "united-states-holocaust-memorial-museum": [
+        "Exterior of United States Holocaust Memorial Museum",
+        "United States Holocaust Memorial Museum building",
+        "Buildings of the United States Holocaust Memorial Museum",
+    ],
     "national-museum-of-african-american-music": "National Museum of African American Music",
     "oregon-historical-society-museum": "Oregon Historical Society",
-    "field-museum": "Field Museum of Natural History (building)",
-    "art-institute-of-chicago": "Art Institute of Chicago (building)",
-    "legion-of-honor": "Palace of the Legion of Honor",
+    "field-museum": [
+        "Exterior of Field Museum of Natural History",
+        "Field Museum of Natural History (building)",
+        "Field Museum of Natural History",
+    ],
+    "art-institute-of-chicago": [
+        "Art Institute of Chicago (building)",
+        "Exterior of the Art Institute of Chicago",
+    ],
+    "legion-of-honor": [
+        "Exterior of Palace of the Legion of Honor",
+        "Palace of the Legion of Honor",
+    ],
     "de-young-museum": "M. H. de Young Memorial Museum",
     "museum-of-pop-culture": "Museum of Pop Culture",
     "museum-of-flight": "Museum of Flight",
-    "la-brea-tar-pits-and-museum": "La Brea Tar Pits",
+    "la-brea-tar-pits-and-museum": [
+        "La Brea Tar Pits",
+        "George C. Page Museum",
+    ],
     "glbt-historical-society-museum": "GLBT Historical Society",
 }
 
@@ -75,7 +95,9 @@ JUNK_RE = re.compile(
     r"svg$|\.pdf$|poster|brochure|document|letter|form|plaque|"
     # Specific inappropriate matches surfaced in earlier runs:
     r"auschwitz|birkenau|replica_of|arbeit_macht_frei|holocaust_victims|"
-    r"concentration_camp|gas_chamber|crematori",
+    r"concentration_camp|gas_chamber|crematori|propaganda|antisemit|"
+    r"anti.?jew|anti.?semit|yellow_star|yellow_badge|swastik|nazi_|_nazi|"
+    r"racial_|lynching|segregat|slave_|hate_|hate\.",
     re.I,
 )
 
@@ -90,7 +112,11 @@ EXTERIOR_RE = re.compile(
 INTERIOR_RE = re.compile(
     r"ceiling|detail|interior|gallery_(?:floor|wall)|wall|close.?up|"
     r"specimen|skeleton|fossil|artifact|sculpture|painting|portrait_of|"
-    r"statue|bust|exhibit_|installation|turrell",
+    r"statue|bust|exhibit_|installation|turrell|barylamda|dinosaur|"
+    r"propaganda|antisemit|antisemitism|anti.?jew|yellow_star|yellow_badge|"
+    r"hate|nazi|holocaust_victims|ghetto|deportation|pogrom|camp_|"
+    r"ambrotype|daguerreotype|woodcut|engraving|lithograph|postcard|"
+    r"document|manuscript|book_cover|page_1|lcf_",
     re.I,
 )
 
@@ -208,19 +234,23 @@ def rank_files(filenames):
 
 
 def pick_hero(title, category=None):
-    """Pick best photo. When a Commons category is given, prefer it (museum
-    categories have more real exterior shots than Wikipedia's small image set).
-    Fall back to the Wikipedia article's images if the category comes up empty."""
+    """Pick best photo. Try each Commons category in order (list or single string);
+    museum categories have more real exterior shots than the Wikipedia article's
+    small image set. Fall back to the Wikipedia article's images."""
+    cats = []
     if category:
+        cats = category if isinstance(category, list) else [category]
+    for cat in cats:
         try:
-            cat_files = commons_category_files(category)
-            print(f"  {len(cat_files)} files in Commons category '{category}'", flush=True)
-            pick = rank_files(cat_files)
-            if pick:
-                return pick
-            print(f"  no suitable photo in category, falling back to wiki page", flush=True)
+            cat_files = commons_category_files(cat)
+            print(f"  {len(cat_files)} files in Commons category '{cat}'", flush=True)
+            if cat_files:
+                pick = rank_files(cat_files)
+                if pick:
+                    return pick
         except Exception as e:
-            print(f"  category lookup failed ({e}), falling back to wiki page", flush=True)
+            print(f"  category '{cat}' lookup failed ({e})", flush=True)
+    print(f"  falling back to wiki page images", flush=True)
     files = wiki_page_images(title)
     print(f"  {len(files)} images on wiki page", flush=True)
     return rank_files(files)

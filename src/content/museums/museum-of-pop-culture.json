@@ -34,13 +34,13 @@
     "deep_link": "https://www.getyourguide.com/seattle/museum-of-pop-culture/?partner_id=PLACEHOLDER",
     "product_name": "Museum of Pop Culture entry"
   },
-  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Aerial_view_of_EMPSFM.jpg/1920px-Aerial_view_of_EMPSFM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Experiance_music_project_building_Seattle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Aerial_view_of_EMPSFM.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/EMPPano11.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/ExperienceMusicProject.jpg?width=800"
   ],
-  "photo_credit": "EMP|SFM · CC BY-SA 3.0 · via Wikimedia Commons",
+  "photo_credit": "Unknown authorUnknown author · Public domain · via Wikimedia Commons",
   "google_place_id": "ChIJY8p6-EYVkFQREthJEc0p6dE",
   "business_status": "OPERATIONAL",
   "city_rank": 3

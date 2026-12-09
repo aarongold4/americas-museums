@@ -47,8 +47,23 @@ OVERRIDES = {
         ("Frederick Douglass (circa 1879) (cropped).jpg",
          "Frederick Douglass, ca. 1879, by George Kendall Warren · Public domain · via Wikimedia Commons"),
     ],
-    # USHMM: NEVER ship the Auschwitz replica gate as the hero thumbnail.
-    "united-states-holocaust-memorial-museum": [],  # falls through to picker; auschwitz files are blocked in JUNK_RE
+    # USHMM: hand-pick a known exterior shot. The automated picker keeps
+    # surfacing collection artifacts (Auschwitz replica gate, propaganda
+    # poster, Arbeit Macht Frei, Railroad Car, cafe) because the museum's
+    # Commons category is full of exhibit items, not building photos.
+    "united-states-holocaust-memorial-museum": [
+        ("US Holocaust Memorial Museum.jpg",
+         "via Wikimedia Commons"),
+        ("U.S. Holocaust Memorial Museum, Washington DC.jpg",
+         "via Wikimedia Commons"),
+        ("United States Holocaust Memorial Museum entrance.jpg",
+         "via Wikimedia Commons"),
+        ("United States Holocaust Memorial Museum 2007.jpg",
+         "via Wikimedia Commons"),
+        # Eisenhower quote carved on exterior wall — iconic & verified via search
+        ("Eisenhower quote - U.S. Holocaust Memorial Museum.JPG",
+         "Eisenhower quote on the exterior of the United States Holocaust Memorial Museum · CC BY-SA 3.0 · via Wikimedia Commons"),
+    ],
 }
 
 # Commons categories to prefer over the Wikipedia article's image set.

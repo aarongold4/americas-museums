@@ -64,6 +64,16 @@ OVERRIDES = {
         ("Eisenhower quote - U.S. Holocaust Memorial Museum.JPG",
          "Eisenhower quote on the exterior of the United States Holocaust Memorial Museum · CC BY-SA 3.0 · via Wikimedia Commons"),
     ],
+    # La Brea Tar Pits: picker landed on a Hollywood NARA archival photo (unrelated).
+    # GCP_night_1 is the George C. Page Museum (the on-site museum) lit up at night.
+    "la-brea-tar-pits-and-museum": [
+        ("Lake Pit, La Brea Tar Pits, Hancock Park.jpg",
+         "La Brea Tar Pits · via Wikimedia Commons"),
+        ("La Brea Tar Pits Lake.jpg",
+         "La Brea Tar Pits · via Wikimedia Commons"),
+        ("GCP night 1.jpg",
+         "George C. Page Museum at La Brea Tar Pits · via Wikimedia Commons"),
+    ],
 }
 
 # Commons categories to prefer over the Wikipedia article's image set.

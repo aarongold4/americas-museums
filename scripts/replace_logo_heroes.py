@@ -108,6 +108,27 @@ EXTERIOR_RE = re.compile(
     re.I,
 )
 
+# Per-slug REQUIRED filename patterns. When set, only files whose underscore-
+# normalized name matches the pattern are eligible. Lets us pin picks to actual
+# building/exterior shots for museums whose categories contain lots of their
+# own collection objects (USHMM holds historical artifacts; Field holds
+# specimens; NMAAM's building shots live under its address).
+REQUIRE_NAME = {
+    "united-states-holocaust-memorial-museum": re.compile(
+        r"ushmm|us_holocaust|united_states_holocaust|holocaust_(?:memorial|museum)",
+        re.I,
+    ),
+    "field-museum": re.compile(
+        r"field_museum(?!_barylamda|_cave)",  # include "Field_Museum" but not specimen patterns
+        re.I,
+    ),
+    "national-museum-of-african-american-music": re.compile(
+        r"nmaam|african.?american.?music|fifth.and.broadway",
+        re.I,
+    ),
+}
+
+
 # Keywords that mark interior / artifact / specimen shots (negative).
 INTERIOR_RE = re.compile(
     r"ceiling|detail|interior|gallery_(?:floor|wall)|wall|close.?up|"
@@ -217,10 +238,14 @@ def commons_category_files(category):
     return [m["title"].replace("File:", "") for m in data.get("query", {}).get("categorymembers", [])]
 
 
-def rank_files(filenames):
-    """Score a list of Commons filenames and return the best (fn, info) or None."""
+def rank_files(filenames, require=None):
+    """Score a list of Commons filenames and return the best (fn, info) or None.
+    If `require` is a compiled regex, only files whose underscore-normalized
+    filename matches are eligible."""
     candidates = []
     for fn in filenames:
+        if require is not None and not require.search(fn.replace(" ", "_")):
+            continue
         try:
             info = commons_info(fn)
         except Exception as e:
@@ -239,10 +264,11 @@ def rank_files(filenames):
     return {"file": fn, **info}
 
 
-def pick_hero(title, category=None):
+def pick_hero(title, category=None, require=None):
     """Pick best photo. Try each Commons category in order (list or single string);
     museum categories have more real exterior shots than the Wikipedia article's
-    small image set. Fall back to the Wikipedia article's images."""
+    small image set. Fall back to the Wikipedia article's images.
+    `require` is a compiled regex — only files whose name matches are eligible."""
     cats = []
     if category:
         cats = category if isinstance(category, list) else [category]
@@ -251,15 +277,35 @@ def pick_hero(title, category=None):
             cat_files = commons_category_files(cat)
             print(f"  {len(cat_files)} files in Commons category '{cat}'", flush=True)
             if cat_files:
-                pick = rank_files(cat_files)
+                pick = rank_files(cat_files, require=require)
                 if pick:
                     return pick
         except Exception as e:
             print(f"  category '{cat}' lookup failed ({e})", flush=True)
+    # If a name requirement is set, also try a Commons search (broader than one category)
+    if require is not None:
+        try:
+            query = title.replace("_", " ") + " building exterior"
+            search_api = (
+                "https://commons.wikimedia.org/w/api.php?action=query&format=json"
+                "&generator=search&gsrnamespace=6&gsrlimit=30"
+                f"&gsrsearch={urllib.parse.quote(query + ' filemime:image/jpeg')}"
+                "&prop=imageinfo&iiprop=url"
+            )
+            data = http_get_json(search_api)
+            search_files = [p["title"].replace("File:", "")
+                           for p in data.get("query", {}).get("pages", {}).values()]
+            print(f"  {len(search_files)} files via Commons search '{query}'", flush=True)
+            if search_files:
+                pick = rank_files(search_files, require=require)
+                if pick:
+                    return pick
+        except Exception as e:
+            print(f"  Commons search failed: {e}", flush=True)
     print(f"  falling back to wiki page images", flush=True)
     files = wiki_page_images(title)
     print(f"  {len(files)} images on wiki page", flush=True)
-    return rank_files(files)
+    return rank_files(files, require=require)
 
 
 def format_credit(info):
@@ -311,8 +357,9 @@ def main():
         if not used_override:
             title = WIKI_TITLE.get(slug, d["name"].replace(" ", "_"))
             category = COMMONS_CATEGORIES.get(slug)
+            require = REQUIRE_NAME.get(slug)
             try:
-                pick = pick_hero(title, category=category)
+                pick = pick_hero(title, category=category, require=require)
             except Exception as e:
                 print(f"  wiki fetch failed: {e}", flush=True)
                 skipped += 1

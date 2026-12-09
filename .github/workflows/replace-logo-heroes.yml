@@ -27,13 +27,7 @@ jobs:
           git config user.email "actions@github.com"
           if [ -n "$(git status --porcelain)" ]; then
             git add -A
-            git commit -m "Replace logo hero images with real photos
-
-Pulled from each museum's Wikipedia article image list.
-Filters: JPEG only, landscape ≥ 900×600, no logos/seals/plans.
-
-Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>"
-            # Retry push with rebase on conflict
+            git commit -m "Replace logo hero images with real photos (JPEG, landscape, no seals/plans)"
             for attempt in 1 2 3; do
               git fetch origin main
               git rebase origin/main || git rebase --abort

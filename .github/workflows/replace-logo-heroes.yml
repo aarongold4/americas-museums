@@ -2,6 +2,11 @@ name: Replace logo hero images
 
 on:
   workflow_dispatch:
+    inputs:
+      force_slugs:
+        description: "Comma-separated slugs to re-process even if not currently logo-ed"
+        required: false
+        default: ""
 
 jobs:
   replace:
@@ -19,6 +24,8 @@ jobs:
           python-version: '3.12'
 
       - name: Replace logo heroes with real photos
+        env:
+          FORCE_SLUGS: ${{ github.event.inputs.force_slugs }}
         run: python3 scripts/replace_logo_heroes.py || true
 
       - name: Commit updates

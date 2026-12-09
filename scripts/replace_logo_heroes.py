@@ -40,11 +40,17 @@ WIKI_TITLE = {
     "legion-of-honor": "Legion_of_Honor_(museum)",
 }
 
-# Hand-picked overrides (Aaron explicitly asked). Written as (filename, credit).
+# Hand-picked overrides. Written as (filename, credit).
 OVERRIDES = {
     "national-portrait-gallery": (
         "Frederick Douglass (circa 1879) (cropped).jpg",
         "Frederick Douglass, ca. 1879, by George Kendall Warren · Public domain · via Wikimedia Commons",
+    ),
+    # USHMM: never ship the Auschwitz replica gate as the thumbnail hero —
+    # it reads poorly without context. Use the 14th Street facade instead.
+    "united-states-holocaust-memorial-museum": (
+        "USHMM 2007.jpg",
+        "via Wikimedia Commons",
     ),
 }
 
@@ -52,7 +58,25 @@ LOGO_RE = re.compile(r"logo|wordmark|svg$", re.I)
 JUNK_RE = re.compile(
     r"logo|wordmark|coat.of.arms|flag|seal|icon|emblem|signature|signage|map_of|"
     r"locator|loc_map|plan_of|floor.plan|floorplan|blueprint|diagram|chart|graph|"
-    r"svg$|\.pdf$|poster|brochure|document|letter|form|plaque",
+    r"svg$|\.pdf$|poster|brochure|document|letter|form|plaque|"
+    # Specific inappropriate matches surfaced in earlier runs:
+    r"auschwitz|birkenau|replica_of|arbeit_macht_frei|holocaust_victims|"
+    r"concentration_camp|gas_chamber|crematori",
+    re.I,
+)
+
+# Keywords that strongly suggest an exterior building shot (big positive).
+EXTERIOR_RE = re.compile(
+    r"exterior|facade|fassade|building|entrance|front|outside|aerial|"
+    r"from_(?:above|outside|the)|street|facing|wide_shot",
+    re.I,
+)
+
+# Keywords that mark interior / artifact / specimen shots (negative).
+INTERIOR_RE = re.compile(
+    r"ceiling|detail|interior|gallery_(?:floor|wall)|wall|close.?up|"
+    r"specimen|skeleton|fossil|artifact|sculpture|painting|portrait_of|"
+    r"statue|bust|exhibit_|installation|turrell",
     re.I,
 )
 
@@ -127,12 +151,12 @@ def score_photo(filename, info):
     # bonus for ideal landscape ratios (3:2 to 16:9)
     if 1.3 <= aspect <= 2.0:
         score += 1_000_000
-    # bonus for filenames that look like exterior/building shots
-    if re.search(
-        r"exterior|facade|fassade|building|entrance|front|outside|view|from_",
-        filename, re.I
-    ):
-        score += 500_000
+    # big bonus for exterior / building keywords
+    if EXTERIOR_RE.search(filename):
+        score += 5_000_000
+    # heavy penalty for interior / specimen / artifact photos
+    if INTERIOR_RE.search(filename):
+        score -= 3_000_000
     return score
 
 
@@ -172,13 +196,19 @@ def format_credit(info):
 
 
 def main():
+    import os
+    # FORCE_SLUGS=slug1,slug2 processes those specific slugs even if their hero
+    # isn't a logo (e.g. to re-run after the picker landed on a bad photo).
+    force = set((os.environ.get("FORCE_SLUGS") or "").split(","))
+    force.discard("")
+
     changed = 0
     skipped = 0
     for mf in sorted(MUSEUMS.glob("*.json")):
         slug = mf.stem
         d = json.load(open(mf))
         hero = d.get("hero_image") or ""
-        if not LOGO_RE.search(hero):
+        if not LOGO_RE.search(hero) and slug not in force:
             continue
         print(f"\n=== {slug}", flush=True)
 

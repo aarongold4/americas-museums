@@ -61,13 +61,13 @@
     "product_name": "Skip-the-line entry"
   },
   "distance_landmark": "0.2 mi from Millennium Park",
-  "hero_image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Art_Institute_of_Chicago_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Art_Institute%2C_Chicago_circa_1907_postcard_%28front%29.tiff/lossy-page1-1920px-Art_Institute%2C_Chicago_circa_1907_postcard_%28front%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Alapini_vina_%40_Art_Institute_of_Chicago_-_detail_of_black_schist_of_God_Vishnu_with_His_Consorts_Lakshmi_and_Sarasvati_-_Bangladesh_or_Eastern_India%2C_Pala_period%2C_10th-12th_century.jpg?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Art_Institute%2C_Chicago_circa_1907_postcard_%28front%29.tiff?width=800",
     "https://en.wikipedia.org/wiki/Special:FilePath/Art_Institute_of_Chicago_%2851575570710%29.jpg?width=800"
   ],
-  "photo_credit": "via Wikipedia / Art Institute of Chicago",
+  "photo_credit": "DAVIDSON BROS' REAL PHOTOGRAPHIC SERIES LONDON AND NEW YORK · Public domain · via Wikimedia Commons",
   "google_place_id": "ChIJlUbZ4qMsDogR3tCinMzzKUg",
   "business_status": "OPERATIONAL",
   "city_rank": 1

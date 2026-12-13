@@ -32,7 +32,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 15,
+  "city_rank": 9,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Frist_Art_Museum.jpg/1280px-Frist_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Frist_Art_Museum.jpg?width=800",
@@ -43,7 +43,7 @@
   "admission_from": 20,
   "admission_text": "general admission (free under 19)",
   "google_place_id": "ChIJEQk8r_VmZIgRm35FEOeHM-c",
-  "rating_google": 4.6,
-  "review_count_google": 4826,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.6,
+  "review_count": 4833
 }

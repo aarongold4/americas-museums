@@ -30,7 +30,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 7,
+  "city_rank": 5,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Hermitage_by_Jim_Bowen.jpg/1280px-The_Hermitage_by_Jim_Bowen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/EnslavedMemorialFlowerLaying-Hermitage.jpg?width=800",
@@ -43,7 +43,7 @@
   "hours_today": "9 AM – 4 PM (grounds until 5 PM)",
   "hours_summary": "daily 9 AM – 4 PM · grounds close 5 PM",
   "google_place_id": "ChIJf2rnpoJqZIgRQyx--6HBumM",
-  "rating_google": 4.7,
-  "review_count_google": 6104,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.7,
+  "review_count": 6106
 }

@@ -23,13 +23,13 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 1,
+  "city_rank": 12,
   "google_place_id": "ChIJ61g82z2hlVQRbvJy9dK7Ll0",
-  "rating_google": 4.4,
-  "review_count_google": 31,
   "business_status": "OPERATIONAL",
   "hours_today": "9 AM – 5 PM",
   "hours_summary": "Mon–Sat 9 AM – 5 PM · Sun 10 AM – 5 PM",
   "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/Stark%27s,_Portland,_Oregon,_2016_(cropped).jpg?width=1200",
-  "photo_credit": "via Wikipedia / Stark's Vacuum Museum"
+  "photo_credit": "via Wikipedia / Stark's Vacuum Museum",
+  "rating": 4.4,
+  "review_count": 31
 }

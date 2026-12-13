@@ -26,7 +26,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 11,
+  "city_rank": 13,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mansion_Front_2010.JPG/1280px-Mansion_Front_2010.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Entry_Hall%2C_Belmont_Mansion%2C_Nashville._Nov._2025.jpg?width=800",
@@ -39,7 +39,7 @@
   "hours_today": "10 AM – 4:30 PM",
   "hours_summary": "Mon–Sat 10 AM – 4:30 PM · Sun 11 AM – 4:30 PM",
   "google_place_id": "ChIJ0YlaaidkZIgRV6vFaASK5hI",
-  "rating_google": 4.6,
-  "review_count_google": 1260,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.6,
+  "review_count": 1262
 }

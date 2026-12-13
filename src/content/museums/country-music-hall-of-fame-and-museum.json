@@ -37,7 +37,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 6,
+  "city_rank": 1,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Country_Music_Hall_of_Fame_2022a.jpg/1280px-Country_Music_Hall_of_Fame_2022a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Country_Music_Hall_of_Fame_and_Museum_Rotunda.jpg?width=800",
@@ -50,7 +50,7 @@
   "hours_today": "9 AM – 5 PM",
   "hours_summary": "Mon–Sun 9 AM – 5 PM",
   "google_place_id": "ChIJS2U0MVxmZIgRZw7MYMgQuKU",
-  "rating_google": 4.6,
-  "review_count_google": 20916,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.6,
+  "review_count": 20940
 }

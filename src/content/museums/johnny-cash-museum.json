@@ -31,7 +31,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 10,
+  "city_rank": 3,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Johnny_Cash_Museum%2C_Nashville.JPG/1280px-Johnny_Cash_Museum%2C_Nashville.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Johnny_Cash_Museum%2C_Nashville.JPG?width=800"
@@ -41,7 +41,7 @@
   "admission_text": "general admission (plus tax)",
   "hours_today": "9 AM – 7 PM",
   "google_place_id": "ChIJVVVVVYVvZIgR9SLLnlliRbA",
-  "rating_google": 4.6,
-  "review_count_google": 11575,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.6,
+  "review_count": 11582
 }

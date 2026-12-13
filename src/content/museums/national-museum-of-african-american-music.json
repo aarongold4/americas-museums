@@ -30,7 +30,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 8,
+  "city_rank": 10,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg/1280px-National_Museum_of_African_American_Music_%28Nashville%2C_Tennessee%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "photo_credit": "via Wikipedia / National Museum of African American Music",
   "admission_from": 33,
@@ -38,7 +38,7 @@
   "hours_today": "12 PM – 5 PM",
   "hours_summary": "Tue–Sat 10 AM – 5 PM · Mon & Sun 12 – 5 PM",
   "google_place_id": "ChIJKS-GfklnZIgR7COi4RO7Ycc",
-  "rating_google": 4.9,
-  "review_count_google": 2200,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.9,
+  "review_count": 2206
 }

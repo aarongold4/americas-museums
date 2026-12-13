@@ -37,7 +37,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 5,
+  "city_rank": 7,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lane_Motor_Museum.jpg/1280px-Lane_Motor_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Lane_Motor_Museum.jpg?width=800",
@@ -49,7 +49,7 @@
   "hours_today": "10 AM – 5 PM",
   "hours_summary": "Mon, Thu–Sun 10 AM – 5 PM · closed Tue–Wed",
   "google_place_id": "ChIJeSyP_K5oZIgRIWnykjaj0og",
-  "rating_google": 4.8,
-  "review_count_google": 3723,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.8,
+  "review_count": 3725
 }

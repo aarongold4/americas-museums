@@ -39,7 +39,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 9,
+  "city_rank": 6,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/New_Tennessee_State_Museum.jpg/1280px-New_Tennessee_State_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/New_Tennessee_State_Museum.jpg?width=800",
@@ -49,7 +49,7 @@
   "hours_today": "closed Mondays",
   "hours_summary": "Tue–Sat 10 AM – 5 PM · Sun 1 – 5 PM · closed Mon",
   "google_place_id": "ChIJs8eMBlhmZIgRhwAFFFtMMag",
-  "rating_google": 4.8,
-  "review_count_google": 4048,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.8,
+  "review_count": 4056
 }

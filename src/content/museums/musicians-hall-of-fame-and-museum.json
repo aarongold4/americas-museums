@@ -16,7 +16,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 14,
+  "city_rank": 12,
   "hero_image": "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/MHOF.jpg?width=800"
@@ -27,7 +27,7 @@
   "hours_today": "10 AM – 5 PM",
   "hours_summary": "Mon–Sat 10 AM – 5 PM · closed Sun",
   "google_place_id": "ChIJL7O-21dmZIgRaAWY7QV7RIo",
-  "rating_google": 4.7,
-  "review_count_google": 2588,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.7,
+  "review_count": 2590
 }

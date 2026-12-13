@@ -20,7 +20,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 12,
+  "city_rank": 9,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg/1280px-Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Oregon_Jewish_Museum%2C_PDX%2C_2018_-_1.jpg?width=800",
@@ -28,7 +28,7 @@
   ],
   "photo_credit": "via Wikipedia / Oregon Jewish Museum",
   "google_place_id": "ChIJF3HsNPoJlVQR8P7RIY9M3uo",
-  "rating_google": 4.5,
-  "review_count_google": 130,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.5,
+  "review_count": 130
 }

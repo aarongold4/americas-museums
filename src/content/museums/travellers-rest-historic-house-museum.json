@@ -26,7 +26,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 3,
+  "city_rank": 15,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg/1280px-Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Travellers_Rest_Nashville_TN_2013-07-20_016.jpg?width=800",
@@ -38,7 +38,7 @@
   "hours_today": "closed Mondays",
   "hours_summary": "Tue–Sat 10 AM – 4:30 PM · closed Sun–Mon",
   "google_place_id": "ChIJ17iLURJlZIgR2K2VosOpUvs",
-  "rating_google": 4.6,
-  "review_count_google": 343,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.6,
+  "review_count": 343
 }

@@ -33,7 +33,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 13,
+  "city_rank": 4,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/WTN_PeepHoles_082.JPG/1280px-WTN_PeepHoles_082.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Polemonium_reptans_2009.jpg?width=800",
@@ -46,7 +46,7 @@
   "hours_today": "9 AM – 3:30 PM · Holiday LIGHTS 4:30 – 10 PM",
   "hours_summary": "Tue–Sun 9 AM – 3:30 PM · closed Mon daytime · Holiday LIGHTS nightly through Jan 3",
   "google_place_id": "ChIJa4wvovBiZIgRI6Lt_1xPLsI",
-  "rating_google": 4.7,
-  "review_count_google": 6254,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.7,
+  "review_count": 6260
 }

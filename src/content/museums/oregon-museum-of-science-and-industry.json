@@ -46,7 +46,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 3,
+  "city_rank": 2,
   "hero_image": "https://commons.wikimedia.org/wiki/Special:FilePath/OMSI_entrance_outside_-_Portland%2C_Oregon.JPG?width=800",
   "gallery_images": [
     "https://commons.wikimedia.org/wiki/Special:FilePath/Oregon_Museum_of_Science_and_Industry%2C_Portland_-_DPLA_-_93630c1149864fdad94962145a6c270c.jpg?width=800",
@@ -55,7 +55,7 @@
   ],
   "photo_credit": "via Wikimedia Commons: 'Oregon Museum of Science and Industry'",
   "google_place_id": "ChIJ0RKx6HIKlVQRTPj6J0hpdNA",
-  "rating_google": 4.5,
-  "review_count_google": 10831,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.5,
+  "review_count": 10842
 }

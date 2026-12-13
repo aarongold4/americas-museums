@@ -24,13 +24,13 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 9,
+  "city_rank": 10,
   "google_place_id": "ChIJ7-P4RqeglVQRzMGmXOmekMI",
-  "rating_google": 4.6,
-  "review_count_google": 70,
   "business_status": "OPERATIONAL",
   "admission_from": 10,
   "admission_text": "general admission (free for members, students, SNAP, military)",
   "hero_image": "https://images.squarespace-cdn.com/content/v1/64a739eb47e6870309d02137/1701730295837-4UEOGUS7A39H5CSMOJPS/AHC-ext-dusk-crop.jpg",
-  "photo_credit": "via visitahc.org"
+  "photo_credit": "via visitahc.org",
+  "rating": 4.6,
+  "review_count": 70
 }

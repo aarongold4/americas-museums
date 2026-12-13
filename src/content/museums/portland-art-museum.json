@@ -46,7 +46,7 @@
   "affiliate": {
     "network": "none"
   },
-  "city_rank": 11,
+  "city_rank": 3,
   "hero_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg/1280px-Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "gallery_images": [
     "https://en.wikipedia.org/wiki/Special:FilePath/Portland_Art_Museum%2C_Portland%2C_Oregon.jpg?width=800",
@@ -55,7 +55,7 @@
   ],
   "photo_credit": "via Wikipedia / Portland Art Museum",
   "google_place_id": "ChIJRWYlJxsKlVQRbcha0Cf-cO0",
-  "rating_google": 4.6,
-  "review_count_google": 6625,
-  "business_status": "OPERATIONAL"
+  "business_status": "OPERATIONAL",
+  "rating": 4.6,
+  "review_count": 6634
 }

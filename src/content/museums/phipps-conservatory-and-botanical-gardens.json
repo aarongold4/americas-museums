@@ -1,0 +1,50 @@
+{
+  "slug": "phipps-conservatory-and-botanical-gardens",
+  "name": "Phipps Conservatory and Botanical Gardens",
+  "short_name": "Phipps Conservatory",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "One Schenley Park, Pittsburgh, PA 15213",
+  "lat": 40.4387,
+  "lng": -79.9478,
+  "discipline": "Specialized",
+  "founded": 1893,
+  "admission_from": 19,
+  "admission_text": "adults from $19.95 (Value) up to $28.95 (Premium); children 2–18 $13.95–$15.95; seniors 62+ $20.95–$26.95; under 2 and members free",
+  "hours_summary": "Daily · 9:30 AM – 5 PM (extended until 10 PM during Holiday Magic and Summer Flower shows)",
+  "hours_today": "9:30 AM – 10 PM",
+  "visit_time": "2 hours",
+  "best_for": "Garden lovers and families",
+  "tagline": "A 14-room Victorian glasshouse in Schenley Park — holiday light shows, orchids, and a desert room.",
+  "description": "Opened in 1893 as a gift to the city from steel magnate Henry Phipps Jr., the Victorian glasshouse has grown into a 14-room conservatory with 23 outdoor gardens. Seasonal flower shows draw hundreds of thousands — the Winter Flower Show and Light Garden (\"Holiday Magic\") packs the house from Thanksgiving through early January.",
+  "highlights": [
+    {
+      "location": "Palm Court",
+      "item": "The 19th-century Victorian centerpiece under glass"
+    },
+    {
+      "location": "Desert Room",
+      "item": "Cacti and succulents from across the Americas"
+    },
+    {
+      "location": "Outdoor campus",
+      "item": "Center for Sustainable Landscapes — a net-zero certified building"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Weekday mornings carry the cheapest Value pricing; Fri–Sun evenings during flower shows are Premium."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Holiday Magic (Nov 20 – Jan 10) is a must — the glasshouse glows after dark."
+    }
+  ],
+  "distance_landmark": "In Schenley Park, across from the Phipps Run and up the hill from the Carnegie Museums",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

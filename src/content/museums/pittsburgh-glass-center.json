@@ -1,0 +1,50 @@
+{
+  "slug": "pittsburgh-glass-center",
+  "name": "Pittsburgh Glass Center",
+  "short_name": "PGC",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "5472 Penn Avenue, Pittsburgh, PA 15206",
+  "lat": 40.4642,
+  "lng": -79.9329,
+  "discipline": "Art",
+  "founded": 2001,
+  "admission_from": 0,
+  "admission_text": "free admission; suggested $10 donation",
+  "hours_summary": "Daily · 10 AM – 7 PM (closed Dec 25 – Jan 1 holiday week)",
+  "hours_today": "closed (holiday closure Dec 25 – Jan 1)",
+  "visit_time": "1 hour",
+  "best_for": "Design fans and anyone who wants to watch glass being blown",
+  "tagline": "Working glass studio, gallery, and school on Penn Avenue's arts corridor.",
+  "description": "A public-access hot shop, flame shop, and cold shop where visitors watch professional artists blow, cast, and sculpt glass through viewing windows. Rotating gallery exhibitions showcase contemporary studio-glass artists, and the on-site shop sells work by local makers.",
+  "highlights": [
+    {
+      "location": "Hot shop",
+      "item": "Live glassblowing demonstrations from working artists"
+    },
+    {
+      "location": "Gallery",
+      "item": "Rotating contemporary studio-glass exhibitions"
+    },
+    {
+      "location": "Shop",
+      "item": "Handmade glass by local and national artists for sale"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free — just drop in during open hours."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Closed Dec 25 – Jan 1 for the holidays."
+    }
+  ],
+  "distance_landmark": "In Garfield on the Penn Avenue arts corridor, east of downtown",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "childrens-museum-of-pittsburgh",
+  "name": "Children's Museum of Pittsburgh",
+  "short_name": "Children's Museum",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "10 Children's Way, Pittsburgh, PA 15212",
+  "lat": 40.4529,
+  "lng": -80.0064,
+  "discipline": "Children",
+  "founded": 1983,
+  "admission_from": 17,
+  "admission_text": "adults $19; kids 2–18 and seniors 60+ $17; under 2 free; $8 flat admission after 3:30 PM daily",
+  "hours_summary": "Thu–Sun · 10 AM – 5 PM",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Families with young kids",
+  "tagline": "Hands-on play across three historic North Side buildings, built for curious kids.",
+  "description": "A nationally recognized children's museum spread across the restored Old Post Office, the Buhl Planetarium building, and a connecting Koolhaas-designed atrium. Exhibits emphasize open-ended tinkering — water play, a working silkscreen studio, Mister Rogers' Neighborhood artifacts, and the MAKESHOP maker space.",
+  "highlights": [
+    {
+      "location": "Studio",
+      "item": "Working silkscreen and clay studios kids can use"
+    },
+    {
+      "location": "Waterplay",
+      "item": "Two-story water exhibit with fountains, troughs, and dams"
+    },
+    {
+      "location": "Nursery",
+      "item": "Mister Rogers' Neighborhood props and a Daniel Tiger area"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Reserve timed tickets online — walk-ups may wait."
+    },
+    {
+      "tag": "TIP",
+      "tone": "ok",
+      "text": "Admission drops to $8 after 3:30 PM — good value for shorter visits."
+    }
+  ],
+  "distance_landmark": "On Pittsburgh's North Side, steps from Allegheny Center and PNC Park",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

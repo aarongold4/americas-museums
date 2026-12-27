@@ -1,0 +1,50 @@
+{
+  "slug": "the-frick-pittsburgh",
+  "name": "The Frick Pittsburgh",
+  "short_name": "The Frick",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "7227 Reynolds St, Pittsburgh, PA 15208",
+  "lat": 40.4486,
+  "lng": -79.9023,
+  "discipline": "Specialized",
+  "founded": 1990,
+  "admission_from": 0,
+  "admission_text": "free general admission to grounds, Frick Art Museum permanent collection, and most of the Car and Carriage Museum; Clayton mansion tours ticketed separately",
+  "hours_summary": "Tue–Sun · 10 AM – 5 PM (grounds from 8 AM); closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "History and decorative-arts fans",
+  "tagline": "Henry Clay Frick's Pittsburgh estate — art, a Victorian mansion, and vintage cars on one leafy campus.",
+  "description": "The Frick Pittsburgh preserves industrialist Henry Clay Frick's East End estate, anchored by his family's Victorian mansion, Clayton. The site also includes the Frick Art Museum (European paintings and decorative arts), a Car and Carriage Museum, a greenhouse, and walking gardens.",
+  "highlights": [
+    {
+      "location": "Clayton",
+      "item": "Guided tour of the Fricks' 1870s mansion"
+    },
+    {
+      "location": "Car and Carriage Museum",
+      "item": "Vintage automobiles and horse-drawn carriages (free)"
+    },
+    {
+      "location": "Gardens and greenhouse",
+      "item": "Seasonal plantings on the 10-acre grounds"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "General site admission, the Frick Art Museum's permanent galleries, and most of the Car and Carriage Museum are free."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Reserve Clayton mansion tours ahead — they sell out and aren't included in free admission."
+    }
+  ],
+  "distance_landmark": "In Point Breeze, about 5 mi east of downtown Pittsburgh",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

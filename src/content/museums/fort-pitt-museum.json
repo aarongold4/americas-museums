@@ -1,0 +1,50 @@
+{
+  "slug": "fort-pitt-museum",
+  "name": "Fort Pitt Museum",
+  "short_name": "Fort Pitt",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "601 Commonwealth Place, Pittsburgh, PA 15222",
+  "lat": 40.4406,
+  "lng": -80.0096,
+  "discipline": "History",
+  "founded": 1969,
+  "admission_from": 6,
+  "admission_text": "adults $10; seniors 65+ $8; students $6; kids 17 and under free",
+  "hours_summary": "Daily · 10 AM – 5 PM",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "History buffs and families visiting the Point",
+  "tagline": "Two-floor museum inside a reconstructed bastion at the forks of the Ohio.",
+  "description": "A Heinz History Center satellite museum sitting inside the reconstructed Monongahela Bastion of 18th-century Fort Pitt. Exhibits cover the French and Indian War, the colonial frontier, and Pittsburgh's origins as the \"Gateway to the West,\" with artifacts, dioramas, and a full-scale trading post.",
+  "highlights": [
+    {
+      "location": "Second floor",
+      "item": "Full-scale re-created frontier trading post"
+    },
+    {
+      "location": "Main gallery",
+      "item": "Colonel Henry Bouquet and Forbes Expedition artifacts"
+    },
+    {
+      "location": "Grounds",
+      "item": "Adjacent Fort Pitt Block House — oldest building in Pittsburgh"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Pair with a walk around Point State Park's fountain and three-rivers overlook."
+    },
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Free for RAD Pass holders on third Thursdays and Sundays."
+    }
+  ],
+  "distance_landmark": "Inside Point State Park at the tip of downtown, where the Allegheny and Monongahela meet",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "carnegie-museum-of-art",
+  "name": "Carnegie Museum of Art",
+  "short_name": "CMOA",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "4400 Forbes Ave, Pittsburgh, PA 15213",
+  "lat": 40.4437,
+  "lng": -79.949,
+  "discipline": "Art",
+  "founded": 1895,
+  "admission_from": 20,
+  "admission_text": "adults $19.95; seniors 65+ $14.95; students/kids 3–18 $11.95; under 2 free; 50% off weekdays after 3 PM",
+  "hours_summary": "Wed–Mon · 10 AM – 5 PM; closed Tue",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Art lovers",
+  "tagline": "Andrew Carnegie's Oakland art museum, home of the long-running Carnegie International.",
+  "description": "Founded in 1895, Carnegie Museum of Art holds a wide collection of American and European painting, sculpture, decorative arts, and photography. Its Hall of Architecture — full-scale plaster casts of famous buildings — and its contemporary-art International survey are the signatures.",
+  "highlights": [
+    {
+      "location": "Hall of Architecture",
+      "item": "Full-scale plaster casts of world architecture"
+    },
+    {
+      "location": "Scaife Galleries",
+      "item": "Impressionist and Post-Impressionist paintings"
+    },
+    {
+      "location": "Heinz Architectural Center",
+      "item": "Rotating design and architecture shows"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "One ticket also covers Carnegie Museum of Natural History — plan a half-day for both."
+    },
+    {
+      "tag": "TIP",
+      "tone": "ok",
+      "text": "Weekday admission is 50% off after 3 PM."
+    }
+  ],
+  "distance_landmark": "In Oakland, next to the University of Pittsburgh campus",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

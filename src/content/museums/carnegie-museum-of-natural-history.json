@@ -1,0 +1,50 @@
+{
+  "slug": "carnegie-museum-of-natural-history",
+  "name": "Carnegie Museum of Natural History",
+  "short_name": "CMNH",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "4400 Forbes Ave, Pittsburgh, PA 15213",
+  "lat": 40.4436,
+  "lng": -79.95,
+  "discipline": "Natural History",
+  "founded": 1895,
+  "admission_from": 25,
+  "admission_text": "adults $25; seniors 65+ $20; students/kids 3–18 $15; under 2 free; $12 weekdays after 3 PM",
+  "hours_summary": "Wed–Mon · 10 AM – 5 PM; closed Tue",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–4 hours",
+  "best_for": "Families and dinosaur fans",
+  "tagline": "Home of the original Diplodocus carnegii and one of the country's great dinosaur halls.",
+  "description": "The Carnegie Museum of Natural History holds more than 22 million specimens, including the original Diplodocus carnegii skeleton that inspired Pittsburgh's famous Dippy statue. Visitors come for Dinosaurs in Their Time, Egyptian mummies, gems and minerals, and a walk-through Hall of African Wildlife.",
+  "highlights": [
+    {
+      "location": "Dinosaurs in Their Time",
+      "item": "Full-size T. rex and Diplodocus skeletons in reconstructed habitats"
+    },
+    {
+      "location": "Hillman Hall of Minerals and Gems",
+      "item": "Thousands of gems, minerals, and meteorites"
+    },
+    {
+      "location": "Walton Hall of Ancient Egypt",
+      "item": "Mummies and Nile-era artifacts"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "One ticket also covers the Carnegie Museum of Art next door."
+    },
+    {
+      "tag": "TIP",
+      "tone": "ok",
+      "text": "Buy timed-entry tickets online in advance — popular slots sell out."
+    }
+  ],
+  "distance_landmark": "In Oakland, 0.3 mi from the University of Pittsburgh",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

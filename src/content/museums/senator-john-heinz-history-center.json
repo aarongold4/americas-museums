@@ -1,0 +1,50 @@
+{
+  "slug": "senator-john-heinz-history-center",
+  "name": "Senator John Heinz History Center",
+  "short_name": "Heinz History Center",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "1212 Smallman St, Pittsburgh, PA 15222",
+  "lat": 40.4466,
+  "lng": -79.9922,
+  "discipline": "History",
+  "founded": 1879,
+  "admission_from": 11,
+  "admission_text": "adults (18–64) $20; seniors 65+ $18; students with ID $11; youth 6–17 free; under 6 free",
+  "hours_summary": "Daily · 10 AM – 5 PM; closed New Year's Day, Easter, Thanksgiving, Christmas",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "3–4 hours",
+  "best_for": "History buffs, sports fans, and families",
+  "tagline": "Pennsylvania's largest history museum — six floors in a restored Strip District ice house.",
+  "description": "The Heinz History Center, a Smithsonian affiliate, fills six floors with Western Pennsylvania history from pre-contact Indigenous life through the steel era to today. The building also contains the Western Pennsylvania Sports Museum, home to Franco Harris's Immaculate Reception cleats and a two-story Pittsburgh sports gallery.",
+  "highlights": [
+    {
+      "location": "Western Pennsylvania Sports Museum",
+      "item": "Franco Harris's Immaculate Reception cleats and Terrible Towel history"
+    },
+    {
+      "location": "Pittsburgh: A Tradition of Innovation",
+      "item": "From the Jeep's invention to Mister Rogers' Neighborhood set"
+    },
+    {
+      "location": "Great Hall",
+      "item": "The Smithsonian-caliber six-story atrium"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Kids ages 17 and under get in free — a rare perk among big-city history museums."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Allow three hours minimum; a Smithsonian affiliate has more than you can see in one visit."
+    }
+  ],
+  "distance_landmark": "In the Strip District, half a mile east of downtown",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

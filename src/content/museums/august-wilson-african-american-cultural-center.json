@@ -1,0 +1,50 @@
+{
+  "slug": "august-wilson-african-american-cultural-center",
+  "name": "August Wilson African American Cultural Center",
+  "short_name": "August Wilson Center",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "980 Liberty Avenue, Pittsburgh, PA 15222",
+  "lat": 40.4433,
+  "lng": -79.9957,
+  "discipline": "Art",
+  "founded": 2009,
+  "admission_from": 0,
+  "admission_text": "free gallery admission; ticketed performances and events priced separately",
+  "hours_summary": "Thu–Fri 3 – 6 PM · Sat–Sun 1 – 5 PM",
+  "hours_today": "1 PM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Art lovers exploring Black culture in Pittsburgh",
+  "tagline": "Downtown cultural center celebrating African American art, performance, and the Hill District's own August Wilson.",
+  "description": "A 65,000-square-foot Cultural District institution named for Pittsburgh-born playwright August Wilson. Rotating galleries showcase contemporary Black artists, while the building also hosts a 486-seat theater for music, dance, and spoken-word programming.",
+  "highlights": [
+    {
+      "location": "Main gallery",
+      "item": "Rotating exhibitions by contemporary African American artists"
+    },
+    {
+      "location": "Lobby",
+      "item": "Architecture echoing the hull of a Middle Passage ship"
+    },
+    {
+      "location": "Theater",
+      "item": "486-seat performance hall hosting jazz, dance, and spoken-word"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Gallery visits are free — only performances are ticketed."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Check the calendar — galleries close briefly between exhibitions."
+    }
+  ],
+  "distance_landmark": "In the Cultural District on Liberty Ave, near Heinz Hall and the Benedum Center",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

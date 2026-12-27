@@ -1,0 +1,50 @@
+{
+  "slug": "kamin-science-center",
+  "name": "Kamin Science Center",
+  "short_name": "Kamin Science Center",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "1 Allegheny Ave, Pittsburgh, PA 15212",
+  "lat": 40.4458,
+  "lng": -80.017,
+  "discipline": "Science",
+  "founded": 1991,
+  "admission_from": 15,
+  "admission_text": "adults/teens $25; seniors 65+ $20; kids 3–12 $15; under 2 free; half-price promotions run periodically",
+  "hours_summary": "Daily · 10 AM – 5 PM (closed most Tuesdays Labor Day–Memorial Day); Rangos Giant Cinema has separate showtimes",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "3–4 hours",
+  "best_for": "Families and curious kids",
+  "tagline": "Four Carnegie Museums sibling on the North Shore — planetarium, giant screen, and the USS Requin submarine.",
+  "description": "Formerly the Carnegie Science Center and renamed in 2024, Kamin Science Center stretches across five floors of interactive exhibits plus a Buhl Planetarium, the Rangos Giant Cinema, and the WWII-era USS Requin submarine moored outside. About 500,000 visitors a year come for hands-on physics, robots, and the SportsWorks hall next door.",
+  "highlights": [
+    {
+      "location": "Riverfront",
+      "item": "USS Requin — a Cold War-era diesel-electric submarine you can tour"
+    },
+    {
+      "location": "Rangos Giant Cinema",
+      "item": "Four-story domed screen"
+    },
+    {
+      "location": "Buhl Planetarium",
+      "item": "Full-dome shows under the heirs of 1939's Buhl"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Combo tickets with the USS Requin and Rangos cinema save money if you want everything."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Closed most Tuesdays from Labor Day through Memorial Day — check the calendar."
+    }
+  ],
+  "distance_landmark": "On the North Shore, next to Acrisure Stadium",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

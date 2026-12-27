@@ -1,0 +1,50 @@
+{
+  "slug": "kaplan-feldman-holocaust-museum",
+  "name": "St. Louis Kaplan Feldman Holocaust Museum",
+  "short_name": "Kaplan Feldman Holocaust Museum",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "36 Millstone Campus Dr, St. Louis, MO 63146",
+  "lat": 38.685,
+  "lng": -90.4062,
+  "discipline": "History",
+  "founded": 1995,
+  "admission_from": 12,
+  "admission_text": "adults $12; seniors (65+), college students, and veterans $10; youth (10–17) $6; under 10 free",
+  "hours_summary": "Wed–Sun · 10 AM – 4:30 PM",
+  "hours_today": "10 AM – 4:30 PM",
+  "visit_time": "1.5–2 hours",
+  "best_for": "History and human-rights learners",
+  "tagline": "An immersive museum preserving Holocaust history through survivor testimony and over 300 artifacts.",
+  "description": "Originally founded in 1995 and reopened in a major new building in 2022, the Kaplan Feldman Holocaust Museum tells the story of the Holocaust through more than 300 artifacts, immersive environments, and the first-person testimonies of St. Louis-area survivors. Galleries trace Jewish life before the war, the rise of Nazism, the camps, and liberation, closing with contemporary lessons on human rights.",
+  "highlights": [
+    {
+      "location": "Main gallery",
+      "item": "Over 300 artifacts and local survivor testimonies"
+    },
+    {
+      "location": "Immersive theater",
+      "item": "Dimensions in Testimony interactive survivor exhibit"
+    },
+    {
+      "location": "Reflection space",
+      "item": "Memorial to the six million and names-reading area"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Last ticket is sold at 3:40 PM — allow at least 90 minutes."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Recommended for ages 11 and up due to subject matter."
+    }
+  ],
+  "distance_landmark": "On the Millstone Campus in Creve Coeur, in west St. Louis County",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

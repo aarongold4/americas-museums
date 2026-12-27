@@ -1,0 +1,49 @@
+{
+  "slug": "city-museum",
+  "name": "City Museum",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "750 N 16th St, St. Louis, MO 63103",
+  "lat": 38.6336,
+  "lng": -90.1958,
+  "discipline": "Children",
+  "founded": 1997,
+  "admission_from": 21,
+  "admission_text": "daily tickets from $21; kids 2 and under free. Hours and prices vary by date — check the official calendar.",
+  "hours_summary": "Typically Wed–Sun (closed Mon–Tue); Fri–Sat until 9 PM. Hours vary by date.",
+  "hours_today": "10 AM – 6 PM",
+  "visit_time": "3–5 hours",
+  "best_for": "Families, adventurous kids, and playful adults",
+  "tagline": "A 600,000-sq-ft urban playground built from reclaimed industrial salvage.",
+  "description": "Part funhouse, part surrealist sculpture, City Museum occupies the former International Shoe Company warehouse and invites visitors to crawl, climb, and slide through its reclaimed-material mazes. Highlights include a rooftop Ferris wheel, two aircraft fuselages, and the 10-story Enchanted Caves.",
+  "highlights": [
+    {
+      "location": "Rooftop",
+      "item": "Ferris wheel, a school bus hanging over the edge, and open-air views"
+    },
+    {
+      "location": "MonstroCity",
+      "item": "Outdoor jungle gym of planes, cranes, and twin castle turrets"
+    },
+    {
+      "location": "Enchanted Caves",
+      "item": "10-story cavern of handmade slides and sculpture"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Wear long sleeves, long pants, and close-toed shoes — a lot of climbing on metal and concrete."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Hours change date by date — verify on citymuseum.org before you go."
+    }
+  ],
+  "distance_landmark": "In Downtown West, 0.4 mi from the Civic Center MetroLink stop",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

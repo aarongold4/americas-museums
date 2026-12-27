@@ -1,0 +1,50 @@
+{
+  "slug": "scott-joplin-house-state-historic-site",
+  "name": "Scott Joplin House State Historic Site",
+  "short_name": "Scott Joplin House",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "2658 Delmar Blvd, St. Louis, MO 63103",
+  "lat": 38.6371,
+  "lng": -90.2149,
+  "discipline": "History",
+  "founded": 1983,
+  "admission_from": 7,
+  "admission_text": "adults (18–64) $7; seniors (65+) and youth (6–17) $5; under 6 free with a paid adult",
+  "hours_summary": "Nov–Feb: Thu–Sat 10 AM – 4 PM, Sun 12 – 4 PM; Mar–Oct also Tue–Wed",
+  "hours_today": "12 PM – 4 PM",
+  "visit_time": "1 hour",
+  "best_for": "Music lovers and ragtime fans",
+  "tagline": "The 1902 flat where ragtime composer Scott Joplin lived — a player piano still taps out his melodies.",
+  "description": "This modest second-floor flat on Delmar Boulevard is the only surviving residence of ragtime composer Scott Joplin, who rented here in 1902 while writing some of his best-known works. Guided tours walk through period-furnished rooms while an authentic player piano performs Joplin's compositions; adjoining galleries interpret his life and the ragtime era.",
+  "highlights": [
+    {
+      "location": "Joplin's flat",
+      "item": "Authentic player piano performing Joplin rags during tours"
+    },
+    {
+      "location": "Museum galleries",
+      "item": "Exhibits on Joplin's life, \"Maple Leaf Rag,\" and the ragtime era"
+    },
+    {
+      "location": "The Rosebud",
+      "item": "Reconstruction of Tom Turpin's famous Rosebud Café"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Tours leave on the hour — plan arrival a few minutes ahead."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Winter schedule (Nov–Feb) runs Thu–Sun only."
+    }
+  ],
+  "distance_landmark": "In midtown, just east of Saint Louis University",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

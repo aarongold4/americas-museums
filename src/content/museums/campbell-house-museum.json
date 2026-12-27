@@ -1,0 +1,50 @@
+{
+  "slug": "campbell-house-museum",
+  "name": "Campbell House Museum",
+  "short_name": "Campbell House",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "1508 Locust St, St. Louis, MO 63103",
+  "lat": 38.6311,
+  "lng": -90.2014,
+  "discipline": "History",
+  "founded": 1943,
+  "admission_from": 10,
+  "admission_text": "$10 general admission with guided tour; children 12 and under free",
+  "hours_summary": "Wed–Sat 10 AM – 4 PM; Sun 12 – 4 PM; by appointment Mon–Tue",
+  "hours_today": "12 PM – 4 PM",
+  "visit_time": "1 hour",
+  "best_for": "History buffs and Victorian architecture fans",
+  "tagline": "An 1851 mansion filled with the original possessions of fur trader Robert Campbell's family.",
+  "description": "Built in 1851 as the first house in the exclusive Lucas Place neighborhood, the Campbell House was home to fur trader Robert Campbell and his family from 1854 to 1938. The museum preserves hundreds of original Campbell possessions — furniture, paintings, clothing, letters, and carriages — restored to match detailed 1880s interior photographs.",
+  "highlights": [
+    {
+      "location": "Parlors",
+      "item": "Original Campbell family furniture in rooms restored from 1885 photographs"
+    },
+    {
+      "location": "Carriage house",
+      "item": "The family's original carriages and horse tack"
+    },
+    {
+      "location": "Archives",
+      "item": "Robert Campbell's fur-trade correspondence and family letters"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Visits are by guided tour only — allow about 60 minutes."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Monday and Tuesday visits by appointment only."
+    }
+  ],
+  "distance_landmark": "In downtown's Lucas Place district, near the Central Library",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

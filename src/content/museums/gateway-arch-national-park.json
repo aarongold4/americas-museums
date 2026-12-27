@@ -1,0 +1,50 @@
+{
+  "slug": "gateway-arch-national-park",
+  "name": "Museum at the Gateway Arch",
+  "short_name": "Gateway Arch",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "11 N 4th St, St. Louis, MO 63102",
+  "lat": 38.6247,
+  "lng": -90.1848,
+  "discipline": "History",
+  "founded": 2018,
+  "admission_from": 0,
+  "admission_text": "museum free; tram to the top sold separately (about $15–$19 adult)",
+  "hours_summary": "Daily 9 AM – 6 PM (Fri–Sat until 8 PM Memorial Day–Labor Day); closed Thanksgiving, Christmas, New Year's Day",
+  "hours_today": "9 AM – 6 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "First-time visitors and families",
+  "tagline": "A free underground museum beneath the nation's tallest monument — tram to the top sold separately.",
+  "description": "Opened in 2018, the 150,000-sq-ft museum under the Arch traces westward expansion, St. Louis's role as the \"Gateway to the West,\" and Eero Saarinen's winning 1947 design competition. The museum itself is free; the four-minute tram ride to the 630-foot observation deck is ticketed separately.",
+  "highlights": [
+    {
+      "location": "Observation Deck (top)",
+      "item": "630-foot views over St. Louis and the Mississippi River"
+    },
+    {
+      "location": "Museum galleries",
+      "item": "Six themed exhibits on westward expansion and Arch construction"
+    },
+    {
+      "location": "Old Courthouse (across the park)",
+      "item": "Site of the Dred Scott trials"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Book tram tickets online in advance — walk-up slots sell out on weekends and holidays."
+    },
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "The museum itself is free; only the tram, movies, and riverboats are ticketed."
+    }
+  ],
+  "distance_landmark": "On the Mississippi riverfront in Downtown St. Louis, 0.3 mi from the Arch–Laclede's Landing MetroLink stop",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

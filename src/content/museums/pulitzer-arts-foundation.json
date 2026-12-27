@@ -1,0 +1,50 @@
+{
+  "slug": "pulitzer-arts-foundation",
+  "name": "Pulitzer Arts Foundation",
+  "short_name": "The Pulitzer",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "3716 Washington Blvd, St. Louis, MO 63108",
+  "lat": 38.6392,
+  "lng": -90.2381,
+  "discipline": "Art",
+  "founded": 2001,
+  "admission_from": 0,
+  "admission_text": "always free; free parking on-site",
+  "hours_summary": "Thu–Sun 10 AM – 5 PM (Fri until 9 PM on First Fridays); closed Mon–Wed",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Architecture lovers and modern art fans",
+  "tagline": "Tadao Ando's serene concrete-and-water building — a quiet counterpoint to CAM next door.",
+  "description": "The Pulitzer's 2001 Tadao Ando–designed home — a long concrete volume wrapped around a reflecting pool — is as much the draw as the art inside. Exhibitions pair historical and contemporary work, often with artist commissions that respond to the architecture.",
+  "highlights": [
+    {
+      "location": "Main Hall",
+      "item": "Tadao Ando's reflecting pool and poured-concrete architecture"
+    },
+    {
+      "location": "Lower galleries",
+      "item": "Light-controlled spaces for rotating exhibitions"
+    },
+    {
+      "location": "Outdoor campus",
+      "item": "Richard Serra's \"Joe\" steel sculpture"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission and parking are both free."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Open only Thursday through Sunday — don't show up Mon–Wed."
+    }
+  ],
+  "distance_landmark": "In Grand Center arts district, next door to the Contemporary Art Museum St. Louis",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

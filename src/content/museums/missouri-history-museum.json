@@ -1,0 +1,50 @@
+{
+  "slug": "missouri-history-museum",
+  "name": "Missouri History Museum",
+  "short_name": "MHM",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "5700 Lindell Blvd, St. Louis, MO 63112",
+  "lat": 38.6446,
+  "lng": -90.2854,
+  "discipline": "History",
+  "founded": 1866,
+  "admission_from": 0,
+  "admission_text": "always free (some special exhibits may be ticketed)",
+  "hours_summary": "Sun · Tue · Wed · Sat 10 AM – 5 PM; Thu–Fri 10 AM – 8 PM; closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2 hours",
+  "best_for": "History buffs and Lewis & Clark fans",
+  "tagline": "Free galleries on St. Louis, the 1904 World's Fair, and Lewis & Clark at Forest Park's north entrance.",
+  "description": "Run by the Missouri Historical Society since 1866, the museum occupies the 1913 Jefferson Memorial Building — the nation's first memorial to Thomas Jefferson. Core exhibits cover the 1904 World's Fair, the Louisiana Purchase, and St. Louis's civil rights history.",
+  "highlights": [
+    {
+      "location": "Seeking St. Louis gallery",
+      "item": "City history from Native American settlement to today"
+    },
+    {
+      "location": "1904 World's Fair gallery",
+      "item": "Artifacts and ephemera from the Louisiana Purchase Exposition"
+    },
+    {
+      "location": "Jefferson Memorial Building",
+      "item": "The nation's first memorial to Thomas Jefferson (1913)"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Always free, supported by the regional cultural tax district."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Thursdays and Fridays stay open until 8 PM — easier to combine with dinner."
+    }
+  ],
+  "distance_landmark": "At Forest Park's north entrance on Lindell Blvd, 0.6 mi from the Forest Park–DeBaliviere MetroLink stop",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "national-blues-museum",
+  "name": "National Blues Museum",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "615 Washington Ave, St. Louis, MO 63101",
+  "lat": 38.6303,
+  "lng": -90.192,
+  "discipline": "Specialized",
+  "founded": 2016,
+  "admission_from": 15,
+  "admission_text": "adults $15; seniors 65+ $12; children 5–17 $10; under 5 free",
+  "hours_summary": "Mar–Dec: Wed–Sun 11 AM – 3 PM; Jan–Feb: Fri–Sun 11 AM – 3 PM; closed Mon–Tue",
+  "hours_today": "11 AM – 3 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Music fans and blues/history travelers",
+  "tagline": "The nation's only museum devoted to the blues — on Washington Avenue downtown.",
+  "description": "Opened in 2016, the National Blues Museum tells the story of the blues as the foundation of American popular music. Interactive stations let visitors mix their own blues tracks, and galleries trace the music from the Mississippi Delta through Chicago, Memphis, and St. Louis.",
+  "highlights": [
+    {
+      "location": "Legends Room",
+      "item": "Instruments and ephemera from blues pioneers"
+    },
+    {
+      "location": "Mix-your-own-blues station",
+      "item": "Interactive recording booth"
+    },
+    {
+      "location": "Performance space",
+      "item": "Regular live music in the museum's Lumière Place Legends Room"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Short daily window — only 11 AM to 3 PM — and closed Mon–Tue year-round."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Check the calendar for live performances; many are included with admission."
+    }
+  ],
+  "distance_landmark": "On Washington Avenue downtown, 0.3 mi from the Convention Center MetroLink stop",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

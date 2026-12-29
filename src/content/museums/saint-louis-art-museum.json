@@ -1,0 +1,50 @@
+{
+  "slug": "saint-louis-art-museum",
+  "name": "Saint Louis Art Museum",
+  "short_name": "SLAM",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "1 Fine Arts Dr, St. Louis, MO 63110",
+  "lat": 38.6392,
+  "lng": -90.2947,
+  "discipline": "Art",
+  "founded": 1879,
+  "admission_from": 0,
+  "admission_text": "always free (some special exhibitions ticketed)",
+  "hours_summary": "Tue–Sun · 10 AM – 5 PM (Fri until 9 PM); closed Mon",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Art lovers of every era",
+  "tagline": "Encyclopedic art museum in Forest Park — free every day since 1904.",
+  "description": "Housed in Cass Gilbert's 1904 World's Fair Palace of Fine Arts, SLAM holds more than 34,000 works spanning five millennia. Strengths include the world's largest public collection of Max Beckmann, major Oceanic holdings, and pre-Columbian artifacts — all free, thanks to the region's cultural tax district.",
+  "highlights": [
+    {
+      "location": "Modern & Contemporary galleries",
+      "item": "World's largest public collection of Max Beckmann"
+    },
+    {
+      "location": "Arts of Oceania",
+      "item": "Monumental Melanesian and Polynesian works"
+    },
+    {
+      "location": "Sculpture Hall",
+      "item": "Cass Gilbert's original Beaux-Arts interior"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "General admission is free every day — only some special exhibitions are ticketed."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Friday evenings run until 9 PM — lower-crowd option for a weekend trip."
+    }
+  ],
+  "distance_landmark": "In Forest Park atop Art Hill, 0.3 mi from the Forest Park–DeBaliviere MetroLink stop",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

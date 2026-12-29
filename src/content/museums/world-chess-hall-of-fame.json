@@ -1,0 +1,50 @@
+{
+  "slug": "world-chess-hall-of-fame",
+  "name": "World Chess Hall of Fame",
+  "short_name": "World Chess HoF",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "4652 Maryland Ave, St. Louis, MO 63108",
+  "lat": 38.6443,
+  "lng": -90.2611,
+  "discipline": "Specialized",
+  "founded": 1984,
+  "admission_from": 0,
+  "admission_text": "free; suggested donation $3/person or $5/family",
+  "hours_summary": "Sun 12 – 5 PM; Mon–Tue 10 AM – 5 PM; Wed–Fri 10 AM – 9 PM; Sat 10 AM – 5 PM",
+  "hours_today": "12 PM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Chess players, art lovers, and curious families",
+  "tagline": "Home of the U.S. and World Chess Halls of Fame, with a 14-foot chess piece out front.",
+  "description": "Housed in a Central West End mansion across from the Saint Louis Chess Club, the World Chess Hall of Fame celebrates the game's greatest players and its deep ties to art and culture. Rotating exhibits pair historic chess artifacts with contemporary art, and the free galleries sit beneath the world's largest chess piece — a Guinness-certified 14-foot king on the sidewalk outside.",
+  "highlights": [
+    {
+      "location": "Entrance plaza",
+      "item": "World's largest chess piece — a 14-foot-6-inch king"
+    },
+    {
+      "location": "U.S. Chess Hall of Fame",
+      "item": "Inductee plaques for Bobby Fischer, Paul Morphy, and more"
+    },
+    {
+      "location": "Rotating galleries",
+      "item": "Art-meets-chess exhibitions across three floors"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is free — donations welcome."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Pair with a visit to the Saint Louis Chess Club directly across the street."
+    }
+  ],
+  "distance_landmark": "In the Central West End, across from the Saint Louis Chess Club",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

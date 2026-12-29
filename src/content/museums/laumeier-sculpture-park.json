@@ -1,0 +1,50 @@
+{
+  "slug": "laumeier-sculpture-park",
+  "name": "Laumeier Sculpture Park",
+  "short_name": "Laumeier",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "12580 Rott Rd, St. Louis, MO 63127",
+  "lat": 38.551,
+  "lng": -90.412,
+  "discipline": "Art",
+  "founded": 1976,
+  "admission_from": 0,
+  "admission_text": "free admission to the park; Aronson Fine Arts Center has separate hours",
+  "hours_summary": "Daily · 7 AM – 30 minutes past sunset",
+  "hours_today": "7 AM – shortly after sunset",
+  "visit_time": "1–3 hours",
+  "best_for": "Art lovers, hikers, and families",
+  "tagline": "A free 105-acre outdoor museum where monumental sculpture meets wooded hiking trails.",
+  "description": "One of the country's largest and oldest sculpture parks, Laumeier has engaged visitors with art and nature since 1976. More than 70 large-scale works — including pieces by Mark di Suvero, Beverly Pepper, and Alexander Liberman — are sited across 105 acres of meadows and woodland, free to wander daily from dawn to dusk.",
+  "highlights": [
+    {
+      "location": "Front lawn",
+      "item": "Mark di Suvero's monumental \"Bornibus\""
+    },
+    {
+      "location": "Central meadow",
+      "item": "Alexander Liberman's towering red \"The Way\""
+    },
+    {
+      "location": "Woodland trails",
+      "item": "1.4-mile hiking loop with site-specific installations"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Park entry and parking are free every day."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Wear walking shoes — the terrain is hilly and partly unpaved."
+    }
+  ],
+  "distance_landmark": "In St. Louis County near Sunset Hills, about 20 minutes southwest of downtown",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

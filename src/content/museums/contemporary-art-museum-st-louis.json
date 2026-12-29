@@ -1,0 +1,50 @@
+{
+  "slug": "contemporary-art-museum-st-louis",
+  "name": "Contemporary Art Museum St. Louis",
+  "short_name": "CAM",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "3750 Washington Blvd, St. Louis, MO 63108",
+  "lat": 38.6395,
+  "lng": -90.2385,
+  "discipline": "Art",
+  "founded": 1980,
+  "admission_from": 0,
+  "admission_text": "always free; no tickets required",
+  "hours_summary": "Wed · Fri–Sun 10 AM – 5 PM; Thu 10 AM – 7 PM; closed Mon–Tue",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1 hour",
+  "best_for": "Contemporary art fans and Grand Center visitors",
+  "tagline": "A non-collecting kunsthalle showing rotating contemporary exhibitions — always free.",
+  "description": "A non-collecting institution, CAM mounts rotating exhibitions of living artists inside Brad Cloepfil's 2003 concrete-and-steel building in Grand Center. Programming spans emerging and mid-career artists, with an emphasis on commissioned installations.",
+  "highlights": [
+    {
+      "location": "Main Galleries",
+      "item": "Rotating mid-career and emerging-artist exhibitions"
+    },
+    {
+      "location": "Front Room",
+      "item": "Street-visible project space"
+    },
+    {
+      "location": "Cloepfil-designed building",
+      "item": "Brad Cloepfil's 2003 sawtooth-roofed structure"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Admission is always free; no ticket required."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Pair with the Pulitzer Arts Foundation across the street for a full afternoon."
+    }
+  ],
+  "distance_landmark": "In Grand Center arts district, directly across Washington Blvd from the Pulitzer Arts Foundation",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

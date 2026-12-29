@@ -1,0 +1,50 @@
+{
+  "slug": "saint-louis-science-center",
+  "name": "Saint Louis Science Center",
+  "short_name": "SLSC",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "5050 Oakland Ave, St. Louis, MO 63110",
+  "lat": 38.6291,
+  "lng": -90.2706,
+  "discipline": "Science",
+  "founded": 1959,
+  "admission_from": 0,
+  "admission_text": "free general admission; OMNIMAX, planetarium shows and special exhibitions ticketed separately",
+  "hours_summary": "Sun 11 AM – 4:30 PM; Mon · Wed–Sat 9:30 AM – 4:30 PM; closed Tue",
+  "hours_today": "11 AM – 4:30 PM",
+  "visit_time": "2–4 hours",
+  "best_for": "Families and curious kids",
+  "tagline": "One of a handful of free science centers in the U.S. — with an OMNIMAX dome and a landmark planetarium.",
+  "description": "Spanning Forest Park via a pedestrian bridge over Highway 40, the Science Center combines hands-on exhibits, a four-story OMNIMAX theater, and the James S. McDonnell Planetarium (a 1963 HOK landmark). Free general admission makes it a staple for families across the region.",
+  "highlights": [
+    {
+      "location": "James S. McDonnell Planetarium",
+      "item": "Iconic hyperboloid building and star shows"
+    },
+    {
+      "location": "Highway 40 bridge",
+      "item": "Live radar gun to clock passing traffic"
+    },
+    {
+      "location": "OMNIMAX Theater",
+      "item": "Four-story domed screen"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "General admission is free; pay only for OMNIMAX, planetarium shows, and traveling exhibits."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Closed Tuesdays — plan around it."
+    }
+  ],
+  "distance_landmark": "At Forest Park's southeast corner, connected to the planetarium by a pedestrian bridge over I-64",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "soldiers-memorial-military-museum",
+  "name": "Soldiers Memorial Military Museum",
+  "short_name": "Soldiers Memorial",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "1315 Chestnut St, St. Louis, MO 63103",
+  "lat": 38.629,
+  "lng": -90.2,
+  "discipline": "Military",
+  "founded": 1938,
+  "admission_from": 0,
+  "admission_text": "always free",
+  "hours_summary": "Tue–Sun · 10 AM – 5 PM",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Veterans and military history fans",
+  "tagline": "A free downtown memorial honoring St. Louisans who served, from the Civil War through today.",
+  "description": "Dedicated in 1936 and opened in 1938, Soldiers Memorial is a cenotaph and museum operated by the Missouri Historical Society. After a major 2018 renovation, its galleries use artifacts, letters, uniforms, and media to tell the stories of St. Louis service members from the Civil War through modern conflicts.",
+  "highlights": [
+    {
+      "location": "Memorial Hall",
+      "item": "Marble cenotaph honoring St. Louisans who died in World War I"
+    },
+    {
+      "location": "North Gallery",
+      "item": "Rotating exhibits on 20th- and 21st-century military history"
+    },
+    {
+      "location": "Court of Honor",
+      "item": "Outdoor memorials to all branches of service"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Always free admission, run by the Missouri Historical Society."
+    },
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Pair with a walk through Memorial Plaza across Chestnut Street."
+    }
+  ],
+  "distance_landmark": "Downtown, two blocks west of City Hall",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

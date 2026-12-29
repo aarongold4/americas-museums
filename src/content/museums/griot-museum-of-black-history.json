@@ -1,0 +1,50 @@
+{
+  "slug": "griot-museum-of-black-history",
+  "name": "The Griot Museum of Black History",
+  "short_name": "Griot Museum",
+  "city": "St. Louis",
+  "state": "MO",
+  "address": "2505 St. Louis Ave, St. Louis, MO 63106",
+  "lat": 38.6529,
+  "lng": -90.2093,
+  "discipline": "History",
+  "founded": 1997,
+  "admission_from": 10,
+  "admission_text": "adults (13+) $10; children ages 5–12 $5",
+  "hours_summary": "Tue–Sat · 10 AM – 5 PM",
+  "hours_today": "closed",
+  "visit_time": "1–2 hours",
+  "best_for": "History buffs and families exploring Black heritage",
+  "tagline": "St. Louis's first museum dedicated to Black history, told through life-size wax figures and immersive exhibits.",
+  "description": "Founded in 1997, the Griot is St. Louis's first cultural institution devoted to preserving and sharing Black history and culture. Life-size wax figures of Josephine Baker, Dr. Martin Luther King Jr., and other luminaries anchor exhibits alongside artifacts, oral histories, and the outdoor Asaase III sculpture.",
+  "highlights": [
+    {
+      "location": "Main gallery",
+      "item": "Life-size wax figures of Josephine Baker and Dr. Martin Luther King Jr."
+    },
+    {
+      "location": "Permanent exhibit",
+      "item": "Replica of a slave ship hold illustrating the Middle Passage"
+    },
+    {
+      "location": "Outdoor courtyard",
+      "item": "Asaase III sculpture"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Last admission is at 4 PM — arrive by 3 for a full visit."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Closed Sundays and Mondays."
+    }
+  ],
+  "distance_landmark": "In the St. Louis Place / Ville neighborhood, just north of downtown",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

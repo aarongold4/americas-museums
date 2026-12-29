@@ -1,0 +1,50 @@
+{
+  "slug": "bicycle-heaven-museum",
+  "name": "Bicycle Heaven Museum",
+  "short_name": "Bicycle Heaven",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "1800 Preble Avenue, Pittsburgh, PA 15233",
+  "lat": 40.4561,
+  "lng": -80.0322,
+  "discipline": "Specialized",
+  "founded": 2011,
+  "admission_from": 10,
+  "admission_text": "$15 per person (ages 5+); $13 seniors 65+ and military; $10 per person for groups of 5+; kids 4 and under free",
+  "hours_summary": "Daily · 10 AM – 5 PM",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Cyclists, pop-culture fans, and quirky-museum hunters",
+  "tagline": "The world's largest bicycle museum — and working bike shop — in an old North Side warehouse.",
+  "description": "Craig Morrow's labor of love packs thousands of vintage bikes, parts, memorabilia, and pop-culture ephemera into a cavernous riverside industrial space. Expect to see the Pee-wee Herman bike from the film, Bowden Spacelanders, early-1900s wooden-wheel bikes, and walls of banana seats.",
+  "highlights": [
+    {
+      "location": "Main hall",
+      "item": "Pee-wee Herman's bicycle from the 1985 film"
+    },
+    {
+      "location": "Spacelander gallery",
+      "item": "Rare 1960 Bowden Spacelander fiberglass bikes"
+    },
+    {
+      "location": "Memorabilia wall",
+      "item": "Thousands of vintage pedals, head badges, and race posters"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Pay at the door — no online reservations needed."
+    },
+    {
+      "tag": "TIP",
+      "tone": "ok",
+      "text": "Free on-site parking in the industrial-park lot."
+    }
+  ],
+  "distance_landmark": "On the North Side, along the Ohio River below the West End Bridge",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

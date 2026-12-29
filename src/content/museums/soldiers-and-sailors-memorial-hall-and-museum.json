@@ -1,0 +1,50 @@
+{
+  "slug": "soldiers-and-sailors-memorial-hall-and-museum",
+  "name": "Soldiers & Sailors Memorial Hall and Museum",
+  "short_name": "Soldiers & Sailors",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "4141 Fifth Avenue, Pittsburgh, PA 15213",
+  "lat": 40.4442,
+  "lng": -79.9554,
+  "discipline": "Military",
+  "founded": 1910,
+  "admission_from": 5,
+  "admission_text": "adults $15; seniors 55+ $10; kids 5–17 and college students $5; military and veterans free",
+  "hours_summary": "Mon–Sat · 10 AM – 4 PM; closed Sun",
+  "hours_today": "closed",
+  "visit_time": "1–2 hours",
+  "best_for": "Veterans and military history fans",
+  "tagline": "A Beaux-Arts memorial hall and museum honoring every U.S. conflict since the Civil War.",
+  "description": "Modeled on the Mausoleum at Halicarnassus, this 1910 Oakland landmark was built to honor Allegheny County Civil War veterans and has since expanded to every American conflict. Galleries display uniforms, weapons, medals, and personal effects spanning the Civil War through Iraq and Afghanistan.",
+  "highlights": [
+    {
+      "location": "Main hall",
+      "item": "Grand 2,500-seat auditorium under a 65-foot dome"
+    },
+    {
+      "location": "Galleries",
+      "item": "Civil War, WWI, WWII, Korea, Vietnam, and modern-conflict exhibits"
+    },
+    {
+      "location": "Memorial room",
+      "item": "Walls inscribed with names of local war dead"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "FREE",
+      "tone": "ok",
+      "text": "Active-duty military and veterans enter free with ID."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Closed Sundays — plan for a weekday or Saturday visit."
+    }
+  ],
+  "distance_landmark": "In Oakland, across from the University of Pittsburgh's Cathedral of Learning",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

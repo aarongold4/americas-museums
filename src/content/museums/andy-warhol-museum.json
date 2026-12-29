@@ -1,0 +1,50 @@
+{
+  "slug": "andy-warhol-museum",
+  "name": "The Andy Warhol Museum",
+  "short_name": "The Warhol",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "117 Sandusky St, Pittsburgh, PA 15212",
+  "lat": 40.4484,
+  "lng": -80.0024,
+  "discipline": "Art",
+  "founded": 1994,
+  "admission_from": 13,
+  "admission_text": "adults $25; seniors 65+ $13; students (with ID) $13; children 3–18 $13",
+  "hours_summary": "Sun–Mon 10 AM – 5 PM; Wed–Thu 10 AM – 5 PM; Fri 10 AM – 8 PM; Sat 10 AM – 5 PM; closed Tue",
+  "hours_today": "10 AM – 5 PM",
+  "visit_time": "2–3 hours",
+  "best_for": "Art and pop-culture fans",
+  "tagline": "North America's largest museum dedicated to a single artist — seven floors of Warhol on the North Shore.",
+  "description": "The Warhol holds the world's largest collection of Andy Warhol's art and archives — more than 12,000 works and over 4,000 hours of film and video. Seven floors trace his career from early Pittsburgh commercial art to the Factory years, the Marilyns, the Mao series, and the Silver Clouds installation.",
+  "highlights": [
+    {
+      "location": "Fourth Floor",
+      "item": "The famed Marilyn, Mao, and Jackie silkscreen series"
+    },
+    {
+      "location": "Silver Clouds room",
+      "item": "Walk-through installation of helium-filled mylar pillows"
+    },
+    {
+      "location": "Film and Video archive",
+      "item": "Rotating screenings from Warhol's Factory films"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Friday evenings run until 8 PM — easier timing and the quietest crowds."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Closed Tuesdays."
+    }
+  ],
+  "distance_landmark": "On the North Shore, two blocks from PNC Park and the Andy Warhol Bridge",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

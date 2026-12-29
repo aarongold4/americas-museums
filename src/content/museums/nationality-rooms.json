@@ -1,0 +1,50 @@
+{
+  "slug": "nationality-rooms",
+  "name": "Nationality Rooms",
+  "short_name": "Nationality Rooms",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "4200 Fifth Avenue, Pittsburgh, PA 15260",
+  "lat": 40.4442,
+  "lng": -79.9531,
+  "discipline": "Specialized",
+  "founded": 1926,
+  "admission_from": 6,
+  "admission_text": "adults $10; children and youth (up to 18) $6; tours by advance reservation",
+  "hours_summary": "Visitor Center: Sun 11 AM – 4 PM; Mon, Wed–Sat 9 AM – 4 PM; closed Tue",
+  "hours_today": "11 AM – 4 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Architecture lovers and anyone curious about Pittsburgh's immigrant roots",
+  "tagline": "30+ classroom-museums inside the Cathedral of Learning, each honoring a nationality that helped build Pittsburgh.",
+  "description": "A collection of more than 30 ornate classrooms on the first and third floors of Pitt's 42-story Cathedral of Learning, each designed to represent the heritage of a group that shaped the region. Student docents from the Quo Vadis group lead guided tours of rooms ranging from Austrian baroque to a traditional Japanese tea house.",
+  "highlights": [
+    {
+      "location": "First floor",
+      "item": "Chinese, African, and Early American heritage rooms"
+    },
+    {
+      "location": "Third floor",
+      "item": "Austrian, Irish, and Czechoslovak classroom gems"
+    },
+    {
+      "location": "Cathedral lobby",
+      "item": "The vaulted Commons Room — a cathedral-like Gothic hall"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Book tours 3–4 days ahead — self-guided visits aren't offered when tours run."
+    },
+    {
+      "tag": "WARNING",
+      "tone": "warn",
+      "text": "Rooms close when classes meet or during university breaks and holidays."
+    }
+  ],
+  "distance_landmark": "Inside the Cathedral of Learning on the University of Pittsburgh's Oakland campus",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}

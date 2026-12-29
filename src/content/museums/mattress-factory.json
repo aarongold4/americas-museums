@@ -1,0 +1,44 @@
+{
+  "slug": "mattress-factory",
+  "name": "Mattress Factory",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "address": "500 Sampsonia Way, Pittsburgh, PA 15212",
+  "lat": 40.4571,
+  "lng": -80.0122,
+  "discipline": "Art",
+  "founded": 1977,
+  "admission_from": 17,
+  "admission_text": "adults $22; seniors $20; students $17; members and kids under 6 free",
+  "hours_summary": "Wed–Sun · 11 AM – 6 PM; closed Mon–Tue",
+  "hours_today": "11 AM – 6 PM",
+  "visit_time": "1–2 hours",
+  "best_for": "Contemporary-art and installation fans",
+  "tagline": "Room-sized, site-specific contemporary art in a former Northside mattress warehouse.",
+  "description": "Founded by artist Barbara Luderowski in 1977, the Mattress Factory is an installation-only museum where every work was built on site, from Yayoi Kusama's early Infinity Mirror Room to James Turrell light pieces. Galleries fill two converted Central Northside buildings.",
+  "highlights": [
+    {
+      "location": "Permanent collection",
+      "item": "Yayoi Kusama's Infinity Dots Mirrored Room"
+    },
+    {
+      "location": "Upper floors",
+      "item": "James Turrell light installations"
+    },
+    {
+      "location": "Rotating floors",
+      "item": "Newly commissioned room-sized works"
+    }
+  ],
+  "tips": [
+    {
+      "tag": "TIP",
+      "tone": "info",
+      "text": "Check in at the Admissions Desk at 509 Jacksonia St. before exploring the main 500 Sampsonia Way building."
+    }
+  ],
+  "distance_landmark": "In the Central Northside, near the Mexican War Streets",
+  "business_status": "OPERATIONAL",
+  "gallery_images": [],
+  "badges": []
+}
